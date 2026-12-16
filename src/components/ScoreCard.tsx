@@ -206,9 +206,12 @@ export function ScoreCard({ match, showNumber, featured = false }: ScoreCardProp
                       {tb !== null && (
                         <sup style={{
                           position: 'absolute',
+                          // attaccato al proprio set: con -9 finiva quasi
+                          // sul set successivo, soprattutto sul telefono
                           top: -2,
-                          right: -9,
+                          right: -5,
                           fontSize: 8,
+                          lineHeight: 1,
                           fontFamily: "var(--font-sans)",
                           color: featured ? 'rgba(255,255,255,0.4)' : 'rgba(var(--ink-rgb),0.35)',
                           fontWeight: 400,
