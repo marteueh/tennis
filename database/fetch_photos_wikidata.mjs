@@ -102,7 +102,12 @@ const giocatori = await db`
   FROM players WHERE photo_url IS NULL ORDER BY id`
 console.log(`Giocatori senza foto: ${giocatori.length}`)
 
-const candidati = await wikidata()
+// L'interrogazione d'insieme a volte torna troncata (dal server di sicuro):
+// in quel caso si passa direttamente alla ricerca per nome.
+const candidati = await wikidata().catch((e) => {
+  console.log(`Interrogazione d'insieme non riuscita (${e.message}): solo ricerca per nome`)
+  return []
+})
 console.log(`Tennisti con foto su Wikidata: ${candidati.length}`)
 
 const perData = new Map()
@@ -136,6 +141,79 @@ for (const g of giocatori) {
   const qids = new Set(trovati.map((t) => t.qid))
   if (qids.size === 1 && !SCARTATE.has(g.slug)) abbinati.push({ ...g, wd: trovati[0] })
 }
+console.log(`Abbinati dall'interrogazione d'insieme: ${abbinati.length}`)
+
+/**
+ * Seconda passata, uno per uno: ricerca per nome su Wikidata e conferma con
+ * la data di nascita identica. Recupera chi non è registrato come «tennista»
+ * o non ha l'etichetta inglese. Solo giocatori con data di nascita nota.
+ */
+async function cercaPerNome(g) {
+  const q = `${g.first_name} ${g.last_name}`
+  const s = await fetch(
+    'https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&language=en&type=item&limit=7&search=' +
+      encodeURIComponent(q),
+    { headers: { 'User-Agent': UA } },
+  ).then((r) => r.json())
+  const ids = (s.search ?? []).map((x) => x.id)
+  if (ids.length === 0) return []
+  const e = await fetch(
+    'https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims|labels|sitelinks&languages=en&ids=' + ids.join('|'),
+    { headers: { 'User-Agent': UA } },
+  ).then((r) => r.json())
+  const trovati = []
+  for (const ent of Object.values(e.entities ?? {})) {
+    const nascite = (ent.claims?.P569 ?? []).map((c) => c.mainsnak?.datavalue?.value?.time?.slice(1, 11))
+    const foto = ent.claims?.P18?.[0]?.mainsnak?.datavalue?.value
+    const nome = ent.labels?.en?.value ?? ''
+    const n = norm(nome)
+    if (!nascite.includes(g.nascita) || !n.includes(norm(g.last_name)) || !n.includes(norm(g.first_name).slice(0, 3))) continue
+    // nessuna foto su Wikidata: si prova la foto libera della voce di Wikipedia
+    const file = foto ?? (await fotoDaWikipedia(ent.sitelinks ?? {}, g.last_name))
+    if (file) trovati.push({ qid: ent.id, nome, nascita: g.nascita, file })
+  }
+  return trovati
+}
+
+const LINGUE = ['en', 'it', 'de', 'fr', 'es', 'sv', 'nl', 'cs', 'pt', 'ca', 'pl', 'ru', 'hr', 'sk', 'fi', 'no', 'da']
+// nome del file con più persone («Muster e Bruguera», «Smith vs Jones»): scartato
+const PIU_PERSONE = /(\s(e|and|und|et|y|i|vs\.?|v\.?|contra|gegen)\s)|(\s-\s.*\s-\s)/i
+
+/** Foto libera (page_image_free) della voce del giocatore nelle Wikipedia principali. */
+async function fotoDaWikipedia(sitelinks, cognome) {
+  for (const l of LINGUE) {
+    const titolo = sitelinks[`${l}wiki`]?.title
+    if (!titolo) continue
+    try {
+      const d = await fetch(
+        `https://${l}.wikipedia.org/w/api.php?action=query&format=json&prop=pageprops&ppprop=page_image_free&redirects=1&titles=` +
+          encodeURIComponent(titolo),
+        { headers: { 'User-Agent': UA } },
+      ).then((r) => r.json())
+      const p = Object.values(d?.query?.pages ?? {})[0]
+      const file = p?.pageprops?.page_image_free?.replace(/_/g, ' ')
+      await attendi(150)
+      if (!file) continue
+      if (!norm(file).includes(norm(cognome))) continue // la foto deve nominare il giocatore
+      if (PIU_PERSONE.test(file)) continue
+      return file
+    } catch { /* lingua successiva */ }
+  }
+  return null
+}
+
+const giaAbbinati = new Set(abbinati.map((a) => a.id))
+const restanti = giocatori.filter((g) => g.nascita && !giaAbbinati.has(g.id) && !SCARTATE.has(g.slug))
+let perNomeTrovati = 0
+for (const [i, g] of restanti.entries()) {
+  try {
+    const t = await cercaPerNome(g)
+    if (new Set(t.map((x) => x.qid)).size === 1) { abbinati.push({ ...g, wd: t[0] }); perNomeTrovati++ }
+  } catch { /* errore di rete su un giocatore: si passa al successivo */ }
+  if ((i + 1) % 100 === 0) console.log(`  ricerca per nome: ${i + 1}/${restanti.length}`)
+  await attendi(250)
+}
+console.log(`Abbinati dalla ricerca per nome: ${perNomeTrovati}`)
 console.log(`Abbinati con certezza: ${abbinati.length}`)
 
 const accettati = []
