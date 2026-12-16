@@ -72,7 +72,7 @@ async function wikidata() {
 // 16/12/2026): foto di squadra, giocatore minuscolo, due persone, una borsa.
 const SCARTATE = new Set([
   'daniel-orsanic', 'michael-joyce', 'joseph-sirianni', 'alex-bogdanovic',
-  'fernando-dalla-fontana', 'roger-rasheed', 'slimane-saoudi',
+  'fernando-dalla-fontana', 'roger-rasheed', 'slimane-saoudi', 'jeff-simpson',
 ])
 
 const LICENZE_OK = /^(public domain|pd|cc0|cc[ -]by(-sa)?[ -]?\d|cc[ -]by(-sa)?$)/i
@@ -177,7 +177,7 @@ async function cercaPerNome(g) {
 
 const LINGUE = ['en', 'it', 'de', 'fr', 'es', 'sv', 'nl', 'cs', 'pt', 'ca', 'pl', 'ru', 'hr', 'sk', 'fi', 'no', 'da']
 // nome del file con più persone («Muster e Bruguera», «Smith vs Jones»): scartato
-const PIU_PERSONE = /(\s(e|and|und|et|y|i|vs\.?|v\.?|contra|gegen)\s)|(\s-\s.*\s-\s)/i
+const PIU_PERSONE = /(\s(e|and|und|et|y|i|vs\.?|v\.?|contra|gegen|with|met|mit|avec|con)\s)|(\s-\s.*\s-\s)/i
 
 /** Foto libera (page_image_free) della voce del giocatore nelle Wikipedia principali. */
 async function fotoDaWikipedia(sitelinks, cognome) {
