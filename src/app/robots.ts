@@ -1,10 +1,12 @@
 import type { MetadataRoute } from 'next'
-
-const BASE_URL = process.env.AUTH_URL ?? 'https://stopvolley.it'
+import { SITE_URL, indicizzabile } from '@/lib/site'
 
 export default function robots(): MetadataRoute.Robots {
+  if (!indicizzabile) {
+    return { rules: { userAgent: '*', disallow: '/' } }
+  }
   return {
     rules: { userAgent: '*', allow: '/' },
-    sitemap: `${BASE_URL}/sitemap.xml`,
+    sitemap: `${SITE_URL}/sitemap.xml`,
   }
 }

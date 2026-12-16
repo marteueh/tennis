@@ -7,6 +7,7 @@ import { Footer } from '@/components/Footer'
 import { AuthProvider } from '@/components/AuthProvider'
 import { Analytics } from '@/components/Analytics'
 import { CookieBanner } from '@/components/CookieBanner'
+import { SITE_URL, indicizzabile } from '@/lib/site'
 
 const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID ?? ''
 
@@ -51,7 +52,7 @@ export const metadata: Metadata = {
   },
   description:
     "Stopvolley è l'archivio del tennis 1980-2002: le partite degli Slam con statistiche, video storici e il racconto di ogni incontro.",
-  metadataBase: new URL(process.env.AUTH_URL ?? 'https://stopvolley.it'),
+  metadataBase: new URL(SITE_URL),
   openGraph: {
     siteName: 'Stopvolley',
     locale: 'it_IT',
@@ -61,8 +62,8 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
   },
   robots: {
-    index: true,
-    follow: true,
+    index: indicizzabile,
+    follow: indicizzabile,
   },
 }
 

@@ -5,7 +5,6 @@ export const metadata: Metadata = {
   title: 'Privacy e cookie',
   description:
     'Che cosa misura Stopvolley, con quali strumenti, per quanto tempo e come revocare il consenso.',
-  robots: { index: true, follow: true },
 }
 
 const TITOLO: React.CSSProperties = {
