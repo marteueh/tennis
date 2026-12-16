@@ -1,5 +1,7 @@
 import { ImageResponse } from '@vercel/og'
 import type { NextRequest } from 'next/server'
+import { readFile } from 'node:fs/promises'
+import path from 'node:path'
 
 /**
  * Generatore delle card Instagram.
@@ -14,7 +16,7 @@ import type { NextRequest } from 'next/server'
  *   /api/social?t=match&f=4x5&winner=Andre%20Agassi&loser=Pete%20Sampras&score=…&tourn=Australian%20Open&year=1995
  */
 
-export const runtime = 'edge'
+export const runtime = 'nodejs'
 
 const PAPER  = '#F3EEE3'
 const INK    = '#1C1A17'
@@ -28,10 +30,15 @@ const FORMATI: Record<string, { w: number; h: number }> = {
   '9x16': { w: 1080, h: 1920 },
 }
 
-async function fetchFont(url: string): Promise<ArrayBuffer | null> {
+/**
+ * I font si leggono dal disco, non via HTTP dal sito stesso: dietro il proxy
+ * Apache la richiesta all'indirizzo pubblico falliva, nessun font veniva
+ * caricato e la generazione dell'immagine si interrompeva (errore 502).
+ */
+async function caricaFont(nome: string): Promise<ArrayBuffer | null> {
   try {
-    const res = await fetch(url)
-    return res.ok ? res.arrayBuffer() : null
+    const b = await readFile(path.join(process.cwd(), 'public', 'fonts', nome))
+    return b.buffer.slice(b.byteOffset, b.byteOffset + b.byteLength) as ArrayBuffer
   } catch {
     return null
   }
@@ -57,9 +64,9 @@ export async function GET(req: NextRequest) {
   const round   = searchParams.get('round')  ?? ''
 
   const [bebasData, serifData, serifBoldData] = await Promise.all([
-    fetchFont(new URL('/fonts/BebasNeue-Regular.ttf', req.url).toString()),
-    fetchFont(new URL('/fonts/SourceSerif4-Regular.ttf', req.url).toString()),
-    fetchFont(new URL('/fonts/SourceSerif4-SemiBold.ttf', req.url).toString()),
+    caricaFont('BebasNeue-Regular.ttf'),
+    caricaFont('SourceSerif4-Regular.ttf'),
+    caricaFont('SourceSerif4-SemiBold.ttf'),
   ])
 
   const fonts = [
