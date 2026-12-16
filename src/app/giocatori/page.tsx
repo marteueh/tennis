@@ -1,7 +1,8 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
-import { getPlayersPaginated } from '@/lib/supabase'
+import { getPlayersPaginated, getPlayerCountries, type FiltriGiocatori } from '@/lib/supabase'
+import { nomePaese } from '@/lib/paesi'
 import type { Player } from '@/lib/types'
 
 export const metadata: Metadata = {
@@ -29,22 +30,109 @@ interface PageData {
   totalPages: number
 }
 
-async function getPlayerPage(search: string | undefined, page: number): Promise<PageData> {
+const ANNO_DA = 1980
+const ANNO_A = 2002
+const ANNI = Array.from({ length: ANNO_A - ANNO_DA + 1 }, (_, i) => ANNO_DA + i)
+const FASCE_RANK = [
+  { valore: 1, etichetta: 'Numero 1' },
+  { valore: 10, etichetta: 'Top 10' },
+  { valore: 50, etichetta: 'Top 50' },
+  { valore: 100, etichetta: 'Top 100' },
+]
+
+type Parametri = { q?: string; naz?: string; anno?: string; rank?: string; page?: string }
+
+/** Legge i filtri dall'indirizzo scartando i valori non validi. */
+function leggiFiltri(p: Parametri): FiltriGiocatori {
+  const search = p.q?.trim() || undefined
+  const paese = p.naz && /^[A-Z]{3}$/.test(p.naz) ? p.naz : undefined
+  const annoN = parseInt(p.anno ?? '', 10)
+  const anno = annoN >= ANNO_DA && annoN <= ANNO_A ? annoN : undefined
+  const rankN = parseInt(p.rank ?? '', 10)
+  const rankMax = FASCE_RANK.some((f) => f.valore === rankN) ? rankN : undefined
+  return { search, paese, anno, rankMax }
+}
+
+const filtriAttivi = (f: FiltriGiocatori) => Boolean(f.search || f.paese || f.anno || f.rankMax)
+
+/** Indirizzo della pagina con i filtri correnti (e la pagina indicata). */
+function urlGiocatori(f: FiltriGiocatori, pagina = 1) {
+  const params = new URLSearchParams()
+  if (f.search) params.set('q', f.search)
+  if (f.paese) params.set('naz', f.paese)
+  if (f.anno) params.set('anno', String(f.anno))
+  if (f.rankMax) params.set('rank', String(f.rankMax))
+  if (pagina > 1) params.set('page', String(pagina))
+  const qs = params.toString()
+  return qs ? `/giocatori?${qs}` : '/giocatori'
+}
+
+async function getPlayerPage(filtri: FiltriGiocatori, page: number): Promise<PageData> {
+  const conFiltri = filtriAttivi(filtri)
   try {
-    const res = await getPlayersPaginated({ search, page, pageSize: PAGE_SIZE })
-    if (res.data.length === 0 && !search) {
+    const res = await getPlayersPaginated({ ...filtri, page, pageSize: PAGE_SIZE })
+    if (res.data.length === 0 && !conFiltri) {
       return { data: MOCK_PLAYERS, total: MOCK_PLAYERS.length, page: 1, totalPages: 1 }
     }
     return { data: res.data, total: res.total, page: res.page, totalPages: res.totalPages }
   } catch {
-    return { data: search ? [] : MOCK_PLAYERS, total: search ? 0 : MOCK_PLAYERS.length, page: 1, totalPages: 1 }
+    return { data: conFiltri ? [] : MOCK_PLAYERS, total: conFiltri ? 0 : MOCK_PLAYERS.length, page: 1, totalPages: 1 }
   }
 }
 
-export default async function GiocatoriPage({ searchParams }: { searchParams: Promise<{ q?: string; page?: string }> }) {
-  const { q, page: pageRaw } = await searchParams
-  const page = Math.max(1, parseInt(pageRaw ?? '1', 10) || 1)
-  const { data: players, total, totalPages } = await getPlayerPage(q, page)
+async function getPaesi(): Promise<{ code: string; n: number }[]> {
+  try {
+    const paesi = await getPlayerCountries()
+    return paesi.sort((a, b) => nomePaese(a.code).localeCompare(nomePaese(b.code), 'it'))
+  } catch {
+    return []
+  }
+}
+
+/** Descrizione in chiaro dei filtri attivi, per la riga sotto il titolo. */
+function descriviFiltri(f: FiltriGiocatori) {
+  const parti: string[] = []
+  if (f.search) parti.push(`nome «${f.search}»`)
+  if (f.paese) parti.push(nomePaese(f.paese))
+  if (f.anno) parti.push(`in attività nel ${f.anno}`)
+  if (f.rankMax) parti.push(f.rankMax === 1 ? 'numeri 1' : `miglior ranking entro il ${f.rankMax}`)
+  return parti.join(' · ')
+}
+
+const CAMPO: React.CSSProperties = {
+  fontSize: 13,
+  padding: '9px 12px',
+  border: '1px solid rgba(var(--ink-rgb),0.18)',
+  borderRadius: 2,
+  color: 'var(--ink)',
+  background: '#FFFFFF',
+  fontFamily: 'var(--font-sans)',
+  minWidth: 0,
+  height: 40,
+  boxSizing: 'border-box',
+}
+
+const ETICHETTA: React.CSSProperties = {
+  display: 'flex',
+  flexDirection: 'column',
+  gap: 4,
+  fontFamily: 'var(--font-sans)',
+  fontSize: 10,
+  fontWeight: 500,
+  letterSpacing: '0.12em',
+  textTransform: 'uppercase',
+  color: 'var(--muted)',
+}
+
+export default async function GiocatoriPage({ searchParams }: { searchParams: Promise<Parametri> }) {
+  const parametri = await searchParams
+  const filtri = leggiFiltri(parametri)
+  const page = Math.max(1, parseInt(parametri.page ?? '1', 10) || 1)
+  const [{ data: players, total, totalPages }, paesi] = await Promise.all([
+    getPlayerPage(filtri, page),
+    getPaesi(),
+  ])
+  const conFiltri = filtriAttivi(filtri)
 
   return (
     <div className="max-w-7xl mx-auto px-6 py-12">
@@ -77,27 +165,90 @@ export default async function GiocatoriPage({ searchParams }: { searchParams: Pr
           Giocatori
         </h1>
         <p style={{ marginTop: 8, fontFamily: "var(--font-sans)", fontSize: 14, color: 'var(--muted)' }}>
-          {q
-            ? <>{total} risultat{total === 1 ? 'o' : 'i'} per <em style={{ color: 'var(--ink)' }}>&ldquo;{q}&rdquo;</em></>
+          {conFiltri
+            ? <>{total.toLocaleString('it-IT')} giocator{total === 1 ? 'e' : 'i'} · <span style={{ color: 'var(--ink)' }}>{descriviFiltri(filtri)}</span></>
             : <>I protagonisti del tennis 1980–2002 · {total.toLocaleString('it-IT')} giocatori in archivio</>
           }
         </p>
 
-        {/* Form ricerca */}
-        <form method="get" style={{ marginTop: 18 }}>
-          <input
-            type="text"
-            name="q"
-            defaultValue={q ?? ''}
-            placeholder="Cerca per nome o cognome…"
-            style={{
-              width: '100%', maxWidth: 360, fontSize: 13, padding: '9px 12px',
-              border: '1px solid rgba(var(--ink-rgb),0.18)', borderRadius: 2,
-              color: 'var(--ink)', fontFamily: "var(--font-sans)",
-            }}
-          />
+        {/* Ricerca e filtri: modulo GET, funziona anche senza JavaScript */}
+        <form
+          method="get"
+          action="/giocatori"
+          style={{
+            marginTop: 18,
+            display: 'grid',
+            gridTemplateColumns: 'repeat(auto-fill, minmax(min(170px, 100%), 1fr))',
+            gap: 12,
+            alignItems: 'end',
+            maxWidth: 960,
+          }}
+        >
+          <label style={ETICHETTA}>
+            Nome
+            <input type="text" name="q" defaultValue={filtri.search ?? ''} placeholder="Nome o cognome…" style={CAMPO} />
+          </label>
+          <label style={ETICHETTA}>
+            Nazionalità
+            <select name="naz" defaultValue={filtri.paese ?? ''} style={CAMPO}>
+              <option value="">Tutte</option>
+              {paesi.map((p) => (
+                <option key={p.code} value={p.code}>
+                  {nomePaese(p.code)} ({p.n})
+                </option>
+              ))}
+            </select>
+          </label>
+          <label style={ETICHETTA}>
+            In attività nel
+            <select name="anno" defaultValue={filtri.anno ? String(filtri.anno) : ''} style={CAMPO}>
+              <option value="">Qualsiasi anno</option>
+              {ANNI.map((a) => (
+                <option key={a} value={a}>{a}</option>
+              ))}
+            </select>
+          </label>
+          <label style={ETICHETTA}>
+            Miglior ranking
+            <select name="rank" defaultValue={filtri.rankMax ? String(filtri.rankMax) : ''} style={CAMPO}>
+              <option value="">Qualsiasi</option>
+              {FASCE_RANK.map((f) => (
+                <option key={f.valore} value={f.valore}>{f.etichetta}</option>
+              ))}
+            </select>
+          </label>
+          <div style={{ display: 'flex', gap: 10, alignItems: 'center' }}>
+            <button
+              type="submit"
+              style={{
+                ...CAMPO,
+                background: 'var(--accent)',
+                borderColor: 'var(--accent)',
+                color: '#FFFFFF',
+                fontWeight: 600,
+                letterSpacing: '0.06em',
+                textTransform: 'uppercase',
+                fontSize: 11,
+                cursor: 'pointer',
+              }}
+            >
+              Cerca
+            </button>
+            {conFiltri && (
+              <Link href="/giocatori" style={{ fontFamily: 'var(--font-sans)', fontSize: 12, color: 'var(--muted)' }}>
+                Azzera
+              </Link>
+            )}
+          </div>
         </form>
       </div>
+
+      {players.length === 0 && (
+        <p style={{ fontFamily: 'var(--font-sans)', fontSize: 14, color: 'var(--muted)', padding: '24px 0' }}>
+          Nessun giocatore corrisponde a questi filtri.{' '}
+          <Link href="/giocatori" style={{ color: 'var(--accent)' }}>Mostra tutti</Link>
+        </p>
+      )}
 
       <div
         id="risultati"
@@ -188,7 +339,7 @@ export default async function GiocatoriPage({ searchParams }: { searchParams: Pr
                           letterSpacing: '0.04em',
                         }}
                       >
-                        {player.country_code ?? ''} · {player.active_from ?? ''}–{player.active_to ?? ''}
+                        {nomePaese(player.country_code)} · {player.active_from ?? ''}–{player.active_to ?? ''}
                       </p>
                     </div>
                     {player.atp_peak_rank === 1 && (
@@ -243,20 +394,15 @@ export default async function GiocatoriPage({ searchParams }: { searchParams: Pr
 
       {/* Paginazione */}
       {totalPages > 1 && (
-        <Pagination currentPage={page} totalPages={totalPages} search={q} />
+        <Pagination currentPage={page} totalPages={totalPages} filtri={filtri} />
       )}
     </div>
   )
 }
 
-function Pagination({ currentPage, totalPages, search }: { currentPage: number; totalPages: number; search?: string }) {
-  function pageUrl(p: number) {
-    const params = new URLSearchParams()
-    if (search) params.set('q', search)
-    if (p > 1) params.set('page', String(p))
-    const qs = params.toString()
-    return (qs ? `/giocatori?${qs}` : '/giocatori') + '#risultati'
-  }
+function Pagination({ currentPage, totalPages, filtri }: { currentPage: number; totalPages: number; filtri: FiltriGiocatori }) {
+  const pageUrl = (p: number) => urlGiocatori(filtri, p) + '#risultati'
+
 
   // Costruisci elenco pagine con ellipsi
   const pages: (number | '…')[] = []

@@ -26,16 +26,30 @@ export async function getPlayers(params: { minSlams?: number; limit?: number; se
   `
 }
 
-export async function getPlayersPaginated(params: { search?: string; page?: number; pageSize?: number } = {}): Promise<{ data: Player[]; total: number; page: number; pageSize: number; totalPages: number }> {
+export interface FiltriGiocatori {
+  search?: string
+  /** codice paese a tre lettere (ITA, SWE…) */
+  paese?: string
+  /** anno compreso negli anni di attività del giocatore */
+  anno?: number
+  /** miglior ranking raggiunto non oltre questa posizione (1, 10, 50, 100) */
+  rankMax?: number
+}
+
+export async function getPlayersPaginated(params: FiltriGiocatori & { page?: number; pageSize?: number } = {}): Promise<{ data: Player[]; total: number; page: number; pageSize: number; totalPages: number }> {
   const db = getDb()
-  const { search, page = 1, pageSize = 60 } = params
+  const { search, paese, anno, rankMax, page = 1, pageSize = 60 } = params
   const term = search ? `%${search.toLowerCase()}%` : null
   const offset = (Math.max(1, page) - 1) * pageSize
 
+  // Ogni filtro vale solo se valorizzato: con NULL la condizione è sempre vera
   const rows = await db`
     SELECT *, COUNT(*) OVER()::int AS total_count
     FROM players
-    ${term ? db`WHERE LOWER(first_name || ' ' || last_name) LIKE ${term}` : db``}
+    WHERE (${term}::text IS NULL OR LOWER(first_name || ' ' || last_name) LIKE ${term})
+      AND (${paese ?? null}::text IS NULL OR country_code = ${paese ?? null})
+      AND (${anno ?? null}::int IS NULL OR (active_from <= ${anno ?? null} AND active_to >= ${anno ?? null}))
+      AND (${rankMax ?? null}::int IS NULL OR atp_peak_rank <= ${rankMax ?? null})
     ORDER BY
       grand_slams DESC NULLS LAST,
       atp_peak_rank ASC NULLS LAST,
@@ -45,6 +59,16 @@ export async function getPlayersPaginated(params: { search?: string; page?: numb
   const total = rows.length > 0 ? (rows[0] as { total_count: number }).total_count : 0
   const totalPages = Math.max(1, Math.ceil(total / pageSize))
   return { data: rows as unknown as Player[], total, page, pageSize, totalPages }
+}
+
+/** Paesi presenti in archivio, con il numero di giocatori di ciascuno. */
+export async function getPlayerCountries(): Promise<{ code: string; n: number }[]> {
+  const db = getDb()
+  const rows = await db`
+    SELECT country_code AS code, COUNT(*)::int AS n
+    FROM players WHERE country_code IS NOT NULL
+    GROUP BY country_code`
+  return rows as unknown as { code: string; n: number }[]
 }
 
 export async function getPlayerBySlug(slug: string): Promise<Player | null> {
