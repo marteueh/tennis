@@ -13,6 +13,14 @@ function parseSet(s: string): { w: number; l: number; tb: number | null } {
   return { w: isNaN(w) ? 0 : w, l: isNaN(l) ? 0 : l, tb: t !== null && !isNaN(t) ? t : null }
 }
 
+/**
+ * Colonne dei set nella scheda grande: larghezza e distanza fisse per le due
+ * righe (vincitore e sconfitto), così i set restano incolonnati; sul telefono
+ * si stringono per lasciare spazio ai nomi.
+ */
+const SET_W_FEATURED = 'clamp(16px, 5vw, 20px)'
+const SET_GAP_FEATURED = 'clamp(8px, 3vw, 16px)'
+
 interface ScoreCardProps {
   match: Match
   showNumber?: number
@@ -48,7 +56,7 @@ export function ScoreCard({ match, showNumber, featured = false }: ScoreCardProp
           <div style={{ width: 4, flexShrink: 0, background: isFinal ? 'var(--gold)' : 'rgba(var(--ink-rgb),0.12)' }} />
         )}
 
-        <div style={{ flex: 1, padding: featured ? '32px 36px' : '18px 20px', position: 'relative', minWidth: 0 }}>
+        <div style={{ flex: 1, padding: featured ? 'clamp(22px, 6vw, 32px) clamp(18px, 6vw, 36px)' : '18px 20px', position: 'relative', minWidth: 0 }}>
           {/* Numero partita decorativo */}
           {showNumber !== undefined && !featured && (
             <span
@@ -123,11 +131,11 @@ export function ScoreCard({ match, showNumber, featured = false }: ScoreCardProp
           {/* Players e score */}
           <div style={{ display: 'flex', flexDirection: 'column', gap: featured ? 14 : 6 }}>
             {/* Winner row */}
-            <div style={{ display: 'flex', alignItems: 'baseline', justifyContent: 'space-between', gap: 12, flexWrap: 'wrap' }}>
+            <div style={{ display: 'flex', alignItems: 'baseline', justifyContent: 'space-between', gap: 12 }}>
               <span
                 style={{
                   fontFamily: "var(--font-serif)",
-                  fontSize: featured ? 30 : 16,
+                  fontSize: featured ? 'clamp(22px, 6.5vw, 30px)' : 16,
                   fontWeight: 600,
                   color: featured ? '#FFFFFF' : 'var(--ink)',
                   lineHeight: 1.15,
@@ -136,7 +144,7 @@ export function ScoreCard({ match, showNumber, featured = false }: ScoreCardProp
               >
                 {winner ? `${winner.first_name} ${winner.last_name}` : 'N/D'}
               </span>
-              <div style={{ display: 'flex', gap: featured ? 16 : 10, flexShrink: 0 }}>
+              <div style={{ display: 'flex', gap: featured ? SET_GAP_FEATURED : 10, flexShrink: 0 }}>
                 {sets.map((s, i) => {
                   const { w, l } = parseSet(s)
                   const wonSet = w > l
@@ -145,10 +153,10 @@ export function ScoreCard({ match, showNumber, featured = false }: ScoreCardProp
                       key={i}
                       style={{
                         display: 'inline-block',
-                        minWidth: featured ? 20 : 14,
+                        minWidth: featured ? SET_W_FEATURED : 14,
                         textAlign: 'center',
                         fontFamily: "'Bebas Neue', Impact, sans-serif",
-                        fontSize: featured ? 30 : 20,
+                        fontSize: featured ? 'clamp(24px, 7vw, 30px)' : 20,
                         color: wonSet ? 'var(--accent)' : featured ? 'rgba(255,255,255,0.3)' : 'rgba(var(--ink-rgb),0.25)',
                         lineHeight: 1,
                         fontVariantNumeric: 'tabular-nums',
@@ -162,19 +170,20 @@ export function ScoreCard({ match, showNumber, featured = false }: ScoreCardProp
             </div>
 
             {/* Loser row */}
-            <div style={{ display: 'flex', alignItems: 'baseline', justifyContent: 'space-between', gap: 12, flexWrap: 'wrap' }}>
+            <div style={{ display: 'flex', alignItems: 'baseline', justifyContent: 'space-between', gap: 12 }}>
               <span
                 style={{
                   fontFamily: "var(--font-serif)",
-                  fontSize: featured ? 20 : 14,
+                  fontSize: featured ? 'clamp(17px, 4.8vw, 20px)' : 14,
                   fontWeight: 400,
                   color: featured ? 'rgba(255,255,255,0.45)' : 'rgba(var(--ink-rgb),0.5)',
                   lineHeight: 1.2,
+                  minWidth: 0,
                 }}
               >
                 {loser ? `${loser.first_name} ${loser.last_name}` : 'N/D'}
               </span>
-              <div style={{ display: 'flex', gap: featured ? 16 : 10, flexShrink: 0 }}>
+              <div style={{ display: 'flex', gap: featured ? SET_GAP_FEATURED : 10, flexShrink: 0 }}>
                 {sets.map((s, i) => {
                   const { w, l, tb } = parseSet(s)
                   const wonSet = l > w
@@ -183,7 +192,7 @@ export function ScoreCard({ match, showNumber, featured = false }: ScoreCardProp
                       key={i}
                       style={{
                         display: 'inline-block',
-                        minWidth: featured ? 20 : 14,
+                        minWidth: featured ? SET_W_FEATURED : 14,
                         textAlign: 'center',
                         position: 'relative',
                         fontFamily: "'Bebas Neue', Impact, sans-serif",
