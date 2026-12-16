@@ -40,7 +40,7 @@ export default async function AdminDashboard() {
     {
       href: '/admin/clerici',
       title: 'Clerici (estratti)',
-      desc: 'Estratti articoli Repubblica',
+      desc: 'Estratti articoli Clerici',
       stat: counts ? `${counts.matches_with_clerici} con estratto` : '—',
     },
   ]

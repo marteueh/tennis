@@ -8,7 +8,7 @@ import { getFeaturedMatches } from '@/lib/supabase'
 import type { Match } from '@/lib/types'
 
 export const metadata: Metadata = {
-  title: "Ace Chronicle — Tennis 1980-2002: statistiche, video e narrazione",
+  title: "Stopvolley — Archivio del tennis 1980-2002: statistiche, video e racconto",
   description:
     "Archivio completo del tennis 1980-2002. Statistiche, video storici e la voce di Gianni Clerici su ogni partita.",
 }

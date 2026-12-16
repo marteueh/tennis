@@ -1,28 +1,64 @@
 import type { Metadata } from 'next'
 import Script from 'next/script'
+import { Suspense } from 'react'
 import './globals.css'
 import { Navbar } from '@/components/Navbar'
 import { Footer } from '@/components/Footer'
 import { AuthProvider } from '@/components/AuthProvider'
+import { Analytics } from '@/components/Analytics'
+import { CookieBanner } from '@/components/CookieBanner'
 
-const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID ?? 'GTM-XXXXXXX'
+const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID ?? ''
+
+/**
+ * Il container si carica solo con un ID vero. Col vecchio placeholder
+ * "GTM-XXXXXXX" ogni pagina chiedeva a Google uno script inesistente:
+ * una richiesta fallita per visita e zero dati raccolti.
+ */
+const gtmAttivo = /^GTM-[A-Z0-9]{5,}$/.test(GTM_ID) && !/^GTM-X+$/.test(GTM_ID)
+
+/**
+ * Consent Mode v2: default negato, impostato PRIMA di gtm.js.
+ * Senza questo blocco GA4 scriverebbe cookie al primo caricamento, prima
+ * che l'utente abbia scelto. wait_for_update dà 500 ms al banner per
+ * comunicare una scelta già memorizzata senza perdere l'evento iniziale.
+ */
+const CONSENT_DEFAULT = `
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+window.gtag = gtag;
+gtag('consent', 'default', {
+  ad_storage: 'denied',
+  ad_user_data: 'denied',
+  ad_personalization: 'denied',
+  analytics_storage: 'denied',
+  functionality_storage: 'granted',
+  security_storage: 'granted',
+  wait_for_update: 500
+});
+var acConsent = null;
+try { acConsent = window.localStorage.getItem('ac_consent'); } catch (e) {}
+if (acConsent === 'granted') {
+  gtag('consent', 'update', { analytics_storage: 'granted' });
+}
+dataLayer.push({ event: 'consent_state', consentState: acConsent || 'pending' });
+`
 
 export const metadata: Metadata = {
   title: {
-    default: "Ace Chronicle — Tennis 1980-2002: statistiche, video e narrazione",
-    template: '%s | Ace Chronicle',
+    default: "Stopvolley — Archivio del tennis 1980-2002: statistiche, video e racconto",
+    template: '%s | Stopvolley',
   },
   description:
-    "Archivio completo del tennis 1980-2002. Statistiche, video storici e la voce di Gianni Clerici su ogni partita.",
-  metadataBase: new URL(process.env.AUTH_URL ?? 'https://acechronicle.it'),
+    "Stopvolley è l'archivio del tennis 1980-2002: le partite degli Slam con statistiche, video storici e il racconto di ogni incontro.",
+  metadataBase: new URL(process.env.AUTH_URL ?? 'https://stopvolley.it'),
   openGraph: {
-    siteName: 'Ace Chronicle',
+    siteName: 'Stopvolley',
     locale: 'it_IT',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    site: '@acechronicle',
   },
   robots: {
     index: true,
@@ -34,31 +70,50 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="it">
       <head>
-        {/* Google Tag Manager */}
-        <Script id="gtm-head" strategy="afterInteractive">
-          {`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-          new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-          j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-          'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-          })(window,document,'script','dataLayer','${GTM_ID}');`}
-        </Script>
+        {gtmAttivo && (
+          <>
+            {/* Consenso: deve girare prima del container, non dopo */}
+            <Script id="consent-default" strategy="beforeInteractive">
+              {CONSENT_DEFAULT}
+            </Script>
+
+            {/* Google Tag Manager */}
+            <Script id="gtm-head" strategy="afterInteractive">
+              {`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+              new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+              j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+              'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+              })(window,document,'script','dataLayer','${GTM_ID}');`}
+            </Script>
+          </>
+        )}
       </head>
       <body>
-        {/* GTM noscript fallback */}
-        <noscript>
-          <iframe
-            src={`https://www.googletagmanager.com/ns.html?id=${GTM_ID}`}
-            height="0"
-            width="0"
-            style={{ display: 'none', visibility: 'hidden' }}
-          />
-        </noscript>
+        {gtmAttivo && (
+          <noscript>
+            <iframe
+              src={`https://www.googletagmanager.com/ns.html?id=${GTM_ID}`}
+              height="0"
+              width="0"
+              style={{ display: 'none', visibility: 'hidden' }}
+            />
+          </noscript>
+        )}
 
         <AuthProvider>
           <Navbar />
           <main>{children}</main>
           <Footer />
         </AuthProvider>
+
+        {gtmAttivo && (
+          <>
+            <Suspense fallback={null}>
+              <Analytics />
+            </Suspense>
+            <CookieBanner />
+          </>
+        )}
       </body>
     </html>
   )

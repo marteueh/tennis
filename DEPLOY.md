@@ -1,6 +1,6 @@
-# Deploy in produzione — Ace Chronicle
+# Deploy in produzione — Stopvolley
 
-Guida operativa per Ace Chronicle in produzione e per gli aggiornamenti periodici.
+Guida operativa per Stopvolley (già Ace Chronicle) in produzione e per gli aggiornamenti periodici.
 
 **Stack di produzione (reale, verificato in deploy):**
 
@@ -11,7 +11,7 @@ Guida operativa per Ace Chronicle in produzione e per gli aggiornamenti periodic
 - **Web server**: Apache (gestito da KeyHelp) — reverse proxy verso Node.js su `127.0.0.1:3000`
 - **Node.js 20** + **PM2** (process manager, gira come utente `tennis`, non root)
 - **PostgreSQL 16** installato a livello di sistema (root) — il pannello KeyHelp/altri siti usano MariaDB, Postgres gira a fianco senza conflitti (porta 5432)
-- **Dominio attuale**: `tennis.customerserver083004.eurhosting.net` (sottodominio KeyHelp, HTTP, no SSL) — dominio definitivo `acechronicle.it` da collegare in seguito
+- **Dominio attuale**: `tennis.customerserver083004.eurhosting.net` (sottodominio KeyHelp, HTTP, no SSL) — dominio definitivo `stopvolley.it` da collegare in seguito
 
 ---
 
@@ -40,7 +40,7 @@ Guida operativa per Ace Chronicle in produzione e per gli aggiornamenti periodic
 - [x] **Server**: KeyHelp condiviso `217.114.212.30`, root SSH disponibile via chiave già configurata
 - [ ] **hCaptcha**: account su [hcaptcha.com](https://hcaptcha.com) — serve per la registrazione/commenti (non ancora configurato)
 - [ ] **SMTP**: credenziali per l'invio magic link Auth.js (non ancora configurato — login non funzionante finché manca)
-- [ ] **Dominio finale** `acechronicle.it`: da registrare/collegare (per ora si usa il sottodominio KeyHelp)
+- [ ] **Dominio finale** `stopvolley.it` (e `stopvolley.com` in redirect): da registrare/collegare (per ora si usa il sottodominio KeyHelp)
 
 ---
 
@@ -135,8 +135,8 @@ crontab -e
 1. **Rendere permanente il reverse proxy Apache** dal pannello KeyHelp (vedi punto 4 di "Cose non ovvie" sopra) — altrimenti si perde al primo salvataggio dominio da pannello.
 2. **SMTP**: senza queste variabili in `.env.local` sul server, il login con magic link non invia email. Compilare `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASSWORD`, `EMAIL_FROM`.
 3. **hCaptcha**: registrarsi su hcaptcha.com, aggiungere `NEXT_PUBLIC_HCAPTCHA_SITE_KEY` e `HCAPTCHA_SECRET`.
-4. **SSL**: il sito è solo HTTP ora. Da pannello KeyHelp, richiedere certificato Let's Encrypt per il dominio (dopo aver eventualmente collegato `acechronicle.it`).
-5. **Dominio definitivo** `acechronicle.it`: puntare i DNS al server (217.114.212.30) e aggiungere il dominio nel pannello KeyHelp per l'account `tennis`, poi aggiornare `AUTH_URL` in `.env.local` e riavviare con `pm2 restart`.
+4. **SSL**: il sito è solo HTTP ora. Da pannello KeyHelp, richiedere certificato Let's Encrypt per il dominio (dopo aver eventualmente collegato `stopvolley.it`).
+5. **Dominio definitivo** `stopvolley.it`: puntare i DNS al server (217.114.212.30) e aggiungere il dominio nel pannello KeyHelp per l'account `tennis`, poi aggiornare `AUTH_URL` in `.env.local` e riavviare con `pm2 restart`.
 6. **GTM / Beehiiv**: `NEXT_PUBLIC_GTM_ID` e `NEXT_PUBLIC_BEEHIIV_PUBLICATION_ID` ancora vuoti/placeholder.
 7. **Promuovere utente admin** (dopo il primo login con magic link, quindi dopo aver sistemato SMTP):
    ```bash

@@ -11,10 +11,10 @@ const ROUND_LABELS: Record<string, string> = {
   R32: '3° turno', R64: '2° turno', R128: '1° turno',
 }
 
-function getSourceStatus(m: AdminClericiRow): 'excerpt' | 'free' | 'repubblica' | 'search' | 'none' {
+function getSourceStatus(m: AdminClericiRow): 'excerpt' | 'free' | 'verificato' | 'search' | 'none' {
   if (m.clerici_excerpt_it) return 'excerpt'
   if (m.clerici_source?.startsWith('free:')) return 'free'
-  if (m.clerici_source === 'repubblica_verified') return 'repubblica'
+  if (m.clerici_source === 'repubblica_verified') return 'verificato'
   if (m.clerici_article_url) return 'search'
   return 'none'
 }
@@ -22,7 +22,7 @@ function getSourceStatus(m: AdminClericiRow): 'excerpt' | 'free' | 'repubblica' 
 const STATUS_CONFIG = {
   excerpt:    { label: 'Estratto',   color: '#16A34A', bg: 'rgba(34,197,94,0.1)',   border: 'rgba(34,197,94,0.25)',  leftBar: '#22C55E' },
   free:       { label: 'Libero',     color: '#0369A1', bg: 'rgba(14,165,233,0.1)',  border: 'rgba(14,165,233,0.25)', leftBar: '#0EA5E9' },
-  repubblica: { label: 'Repubblica', color: '#92400E', bg: 'rgba(var(--gold-rgb),0.12)', border: 'rgba(var(--gold-rgb),0.3)',  leftBar: 'var(--gold)' },
+  verificato: { label: 'Verificato', color: '#92400E', bg: 'rgba(var(--gold-rgb),0.12)', border: 'rgba(var(--gold-rgb),0.3)',  leftBar: 'var(--gold)' },
   search:     { label: 'Ricerca',    color: '#6B7280', bg: 'rgba(var(--ink-rgb),0.05)',   border: 'rgba(var(--ink-rgb),0.1)',   leftBar: '#D1D5DB' },
   none:       { label: 'Assente',    color: '#9CA3AF', bg: 'rgba(var(--ink-rgb),0.03)',   border: 'rgba(var(--ink-rgb),0.07)',  leftBar: '#E5E7EB' },
 }
@@ -40,14 +40,14 @@ export default async function AdminClericiPage() {
   const counts = {
     excerpt:    matches.filter(m => getSourceStatus(m) === 'excerpt').length,
     free:       matches.filter(m => getSourceStatus(m) === 'free').length,
-    repubblica: matches.filter(m => getSourceStatus(m) === 'repubblica').length,
+    verificato: matches.filter(m => getSourceStatus(m) === 'verificato').length,
     search:     matches.filter(m => getSourceStatus(m) === 'search').length,
     none:       matches.filter(m => getSourceStatus(m) === 'none').length,
   }
 
-  // Ordina: prima i più utili (repubblica → free → search → none → excerpt già fatto)
+  // Ordina: prima i più utili (verificato → free → search → none → excerpt già fatto)
   const ordered = [...matches].sort((a, b) => {
-    const order = { repubblica: 0, free: 1, search: 2, none: 3, excerpt: 4 }
+    const order = { verificato: 0, free: 1, search: 2, none: 3, excerpt: 4 }
     return order[getSourceStatus(a)] - order[getSourceStatus(b)]
   })
 
@@ -95,7 +95,6 @@ export default async function AdminClericiPage() {
 
       {counts.none > 0 && (
         <p style={{ fontSize: 12, color: '#9CA3AF', marginBottom: 20 }}>
-          Esegui <code style={{ background: '#F3F4F6', padding: '1px 6px', borderRadius: 3 }}>node database/search_clerici.mjs</code> per aggiornare la disponibilità su Repubblica e trovare articoli liberi.
         </p>
       )}
 
@@ -169,7 +168,7 @@ function MatchRow({ match: m }: { match: AdminClericiRow }) {
 
       <div style={{ padding: '0 18px 18px', borderTop: '1px solid rgba(var(--ink-rgb),0.05)' }}>
         {/* Link rapidi */}
-        {(status === 'repubblica' || status === 'free') && m.clerici_article_url && (
+        {(status === 'verificato' || status === 'free') && m.clerici_article_url && (
           <div style={{ paddingTop: 12, marginBottom: 12 }}>
             <a
               href={m.clerici_article_url}
@@ -182,7 +181,7 @@ function MatchRow({ match: m }: { match: AdminClericiRow }) {
                 background: cfg.bg, border: `1px solid ${cfg.border}`, borderRadius: 2,
               }}
             >
-              {status === 'repubblica' ? '📰 Apri su Repubblica (paywall) →' : `🔗 Apri articolo libero su ${domain} →`}
+              {status === 'verificato' ? 'Apri articolo verificato →' : `Apri articolo libero su ${domain} →`}
             </a>
           </div>
         )}
@@ -191,7 +190,7 @@ function MatchRow({ match: m }: { match: AdminClericiRow }) {
           <input type="hidden" name="id" value={m.id} />
 
           <Field label="URL articolo" name="clerici_article_url" defaultValue={m.clerici_article_url ?? ''} placeholder="https://…" type="url" />
-          <Field label="Fonte" name="clerici_source" defaultValue={m.clerici_source ?? ''} placeholder={`La Repubblica, ${m.match_date ?? m.year}`} />
+          <Field label="Fonte" name="clerici_source" defaultValue={m.clerici_source ?? ''} placeholder={`Testata, ${m.match_date ?? m.year}`} />
 
           <div>
             <label style={{ display: 'block', fontSize: 10, fontWeight: 500, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--muted)', marginBottom: 6 }}>

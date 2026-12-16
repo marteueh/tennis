@@ -5,6 +5,7 @@ import { notFound } from 'next/navigation'
 import { ScoreCard } from '@/components/ScoreCard'
 import { SectionDivider } from '@/components/SectionDivider'
 import { CulturalImpactSection } from '@/components/CulturalImpactCard'
+import { TrackPlayerView } from '@/components/ViewTrackers'
 import { getPlayerBySlug, getMatchesByPlayer, getCulturalImpactsForPlayer } from '@/lib/supabase'
 import type { Player, Match, CulturalImpact } from '@/lib/types'
 import { playerFullName, formatDuration } from '@/lib/utils'
@@ -18,7 +19,7 @@ const MOCK_PLAYER: Player = {
   bio_it: 'Pete Sampras è stato il dominatore assoluto del tennis degli anni \'90. Con 14 titoli del Grande Slam, sei Wimbledon consecutivi e una presenza in cima al ranking per sei stagioni consecutive, Sampras ha ridefinito il concetto di eccellenza nel tennis maschile. Il suo servizio era considerato il più letale della storia, il suo rovescio slice un\'opera d\'arte difensiva. Gianni Clerici lo chiamò "Pistol Pete", nome che rimase per sempre.',
   bio_en: null,
   bio_source: null,
-  clerici_url: 'https://ricerca.repubblica.it/ricerca/repubblica?query=Gianni+Clerici+Sampras',
+  clerici_url: null,
   photo_url: null,
   photo_credit: null,
 }
@@ -132,6 +133,8 @@ export default async function GiocatorePage({
 
   return (
     <div className="max-w-7xl mx-auto px-6 py-12">
+
+      <TrackPlayerView name={playerFullName(player)} slug={player.slug} />
 
       {/* Breadcrumb */}
       <nav style={{ marginBottom: 32, display: 'flex', gap: 8, alignItems: 'center' }}>
@@ -315,31 +318,6 @@ export default async function GiocatorePage({
               </div>
             )
           })()}
-
-          {/* Link Clerici */}
-          {player.clerici_url && (
-            <div
-              style={{
-                padding: '14px 18px',
-                background: 'rgba(var(--accent-rgb),0.05)',
-                border: '1px solid rgba(var(--accent-rgb),0.15)',
-                borderLeft: '3px solid var(--accent)',
-                marginBottom: 40,
-              }}
-            >
-              <p style={{ fontFamily: "var(--font-sans)", fontSize: 13, color: 'var(--ink)', marginBottom: 6 }}>
-                Gianni Clerici ha scritto di {playerFullName(player)} per oltre trent&#39;anni.
-              </p>
-              <a
-                href={player.clerici_url}
-                target="_blank"
-                rel="noopener noreferrer"
-                style={{ fontFamily: "var(--font-sans)", fontSize: 12, fontWeight: 500, color: 'var(--accent)', textDecoration: 'none' }}
-              >
-                Articoli di Clerici su La Repubblica →
-              </a>
-            </div>
-          )}
 
           <SectionDivider />
 

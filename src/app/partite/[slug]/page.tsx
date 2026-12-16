@@ -7,6 +7,7 @@ import { CulturalImpactSection } from '@/components/CulturalImpactCard'
 import { StatsBlock } from '@/components/StatBar'
 import { SectionDivider } from '@/components/SectionDivider'
 import { Comments } from '@/components/Comments'
+import { TrackMatchView } from '@/components/ViewTrackers'
 import { auth } from '@/auth'
 import {
   getMatchBySlug, getCulturalImpactsForMatch,
@@ -34,9 +35,9 @@ const MOCK_MATCH: Match = {
   youtube_tommasi_id: null,
   youtube_tommasi_channel: null,
   youtube_tommasi_searched_at: null,
-  clerici_article_url: 'https://ricerca.repubblica.it',
-  clerici_excerpt_it: 'Sampras servì come un dio e vinse come un sovrano. Non c\'era molto da fare per Agassi se non alzarsi all\'altezza di un momento che appartiene alla storia del tennis.',
-  clerici_source: 'La Repubblica, 11 settembre 1995',
+  clerici_article_url: null,
+  clerici_excerpt_it: null,
+  clerici_source: null,
   clerici_article_title: null,
   clerici_verified_at: null,
   editorial_note_it: 'La finale più attesa degli anni \'90. Sampras conquistò il quinto slam in carriera.',
@@ -133,6 +134,13 @@ export default async function PartitaPage({
 
   return (
     <article className="max-w-7xl mx-auto px-6 py-12">
+
+      <TrackMatchView
+        slug={match.slug}
+        title={matchTitle}
+        tournament={tournLabel}
+        year={match.year}
+      />
 
       {/* Breadcrumb */}
       <nav style={{ marginBottom: 32, display: 'flex', gap: 8, alignItems: 'center' }}>

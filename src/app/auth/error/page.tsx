@@ -1,6 +1,6 @@
 import Link from 'next/link'
 
-export const metadata = { title: 'Errore — Ace Chronicle' }
+export const metadata = { title: 'Errore — Stopvolley' }
 
 const MESSAGES: Record<string, string> = {
   Verification:    'Il link di accesso è scaduto o è già stato usato. Richiedi un nuovo magic link.',

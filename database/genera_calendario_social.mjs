@@ -1,0 +1,540 @@
+/**
+ * Generatore del calendario editoriale Instagram.
+ *
+ * Non inventa nulla: ogni post nasce da una riga del database e la didascalia
+ * usa solo campi verificabili (punteggio, anno, torneo, statistiche Sackmann).
+ * Dove serve una mano umana il post riporta un campo `daRifinire`.
+ *
+ * USO
+ *   set -a && source .env.local && set +a          # (Windows: vedi social/README)
+ *   node database/genera_calendario_social.mjs --settimane 8 --da 2026-08-17
+ *
+ * PRODUCE
+ *   social/calendario.json  — pianificazione completa (input del generatore di card)
+ *   social/calendario.md    — versione leggibile, didascalie pronte da copiare
+ *
+ * I contenuti già usati restano in social/usati.json: rilanciandolo si ottiene
+ * la coda successiva, non la stessa.
+ */
+import postgres from 'postgres'
+import fs from 'node:fs'
+import path from 'node:path'
+
+const RADICE  = path.join(import.meta.dirname, '..')
+const CARTELLA = path.join(RADICE, 'social')
+const FILE_USATI = path.join(CARTELLA, 'usati.json')
+
+const SITO = 'stopvolley.it'
+
+// ── Argomenti ───────────────────────────────────────────────────────────
+
+const argv = process.argv.slice(2)
+const arg = (nome, def) => {
+  const i = argv.indexOf(`--${nome}`)
+  return i >= 0 && argv[i + 1] ? argv[i + 1] : def
+}
+const SETTIMANE = parseInt(arg('settimane', '8'), 10)
+const DA = arg('da', prossimoLunedi())
+const RESET = argv.includes('--reset')
+
+function prossimoLunedi() {
+  const d = new Date()
+  d.setDate(d.getDate() + ((8 - d.getDay()) % 7 || 7))
+  return d.toISOString().slice(0, 10)
+}
+
+function giorno(base, offsetGiorni) {
+  const d = new Date(`${base}T12:00:00Z`)
+  d.setUTCDate(d.getUTCDate() + offsetGiorni)
+  return d.toISOString().slice(0, 10)
+}
+
+// ── Voce editoriale ─────────────────────────────────────────────────────
+
+const HASHTAG = {
+  base: ['#Stopvolley', '#TennisHistory', '#Tennis90s', '#ArchivioTennis'],
+  stat: ['#TennisStats', '#GrandSlam'],
+  match: ['#ClassicTennis', '#GrandSlam'],
+  cultura: ['#CulturaPop', '#TennisStyle'],
+  player: ['#TennisLegends', '#Tennis80s'],
+}
+
+const tag = (tipo) => [...HASHTAG.base, ...(HASHTAG[tipo] ?? [])].join(' ')
+
+const SUPERFICI = { Hard: 'cemento', Clay: 'terra', Grass: 'erba', Carpet: 'sintetico' }
+const TURNI = { F: 'finale', SF: 'semifinale', QF: 'quarti', R16: 'ottavi', R32: 'terzo turno', R64: 'secondo turno', R128: 'primo turno' }
+
+// ── Connessione ─────────────────────────────────────────────────────────
+
+if (!process.env.DATABASE_URL) {
+  console.error('DATABASE_URL non impostata. Carica .env.local prima di lanciare.')
+  process.exit(1)
+}
+const db = postgres(process.env.DATABASE_URL, { max: 1 })
+
+// ── Bacini di contenuto ─────────────────────────────────────────────────
+
+/**
+ * Statistiche estreme. Le colonne statistiche esistono solo dal 1991: ogni
+ * primato è quindi "il massimo dell'archivio", non un record assoluto, e la
+ * didascalia lo dice.
+ */
+async function bacinoStat() {
+  const [ace, durata, bp, upset, aceSconfitto] = await Promise.all([
+    db`SELECT m.slug, m.year, m.round, m.score, m.w_ace AS valore,
+              w.first_name||' '||w.last_name AS vincitore,
+              l.first_name||' '||l.last_name AS sconfitto, t.name AS torneo
+       FROM matches m JOIN players w ON w.id=m.winner_id JOIN players l ON l.id=m.loser_id
+       JOIN tournaments t ON t.id=m.tournament_id
+       WHERE m.w_ace IS NOT NULL ORDER BY m.w_ace DESC LIMIT 12`,
+    db`SELECT m.slug, m.year, m.round, m.score, m.duration_min AS valore,
+              w.first_name||' '||w.last_name AS vincitore,
+              l.first_name||' '||l.last_name AS sconfitto, t.name AS torneo
+       FROM matches m JOIN players w ON w.id=m.winner_id JOIN players l ON l.id=m.loser_id
+       JOIN tournaments t ON t.id=m.tournament_id
+       WHERE m.duration_min IS NOT NULL ORDER BY m.duration_min DESC LIMIT 12`,
+    db`SELECT m.slug, m.year, m.round, m.score, m.w_bpSaved AS valore, m.w_bpFaced AS su,
+              w.first_name||' '||w.last_name AS vincitore,
+              l.first_name||' '||l.last_name AS sconfitto, t.name AS torneo
+       FROM matches m JOIN players w ON w.id=m.winner_id JOIN players l ON l.id=m.loser_id
+       JOIN tournaments t ON t.id=m.tournament_id
+       WHERE m.w_bpSaved IS NOT NULL ORDER BY m.w_bpSaved DESC LIMIT 12`,
+    db`SELECT m.slug, m.year, m.round, m.score, m.winner_rank AS valore, m.loser_rank AS su,
+              w.first_name||' '||w.last_name AS vincitore,
+              l.first_name||' '||l.last_name AS sconfitto, t.name AS torneo
+       FROM matches m JOIN players w ON w.id=m.winner_id JOIN players l ON l.id=m.loser_id
+       JOIN tournaments t ON t.id=m.tournament_id
+       WHERE m.winner_rank > 80 AND m.loser_rank <= 5
+       ORDER BY m.winner_rank DESC LIMIT 12`,
+    db`SELECT m.slug, m.year, m.round, m.score, m.l_ace AS valore,
+              w.first_name||' '||w.last_name AS vincitore,
+              l.first_name||' '||l.last_name AS sconfitto, t.name AS torneo
+       FROM matches m JOIN players w ON w.id=m.winner_id JOIN players l ON l.id=m.loser_id
+       JOIN tournaments t ON t.id=m.tournament_id
+       WHERE m.l_ace IS NOT NULL ORDER BY m.l_ace DESC LIMIT 12`,
+  ])
+
+  const card = (r, chiave) => ({
+    chiave: `stat:${chiave}:${r.slug}`,
+    tipo: 'stat',
+    slug: r.slug,
+    anno: r.year,
+    ...costruisciStat(chiave, r),
+  })
+
+  // alterno le famiglie di statistica: cinque lunedì di fila sugli ace stancano
+  const famiglie = [
+    ace.map((r) => card(r, 'ace')),
+    durata.map((r) => card(r, 'durata')),
+    bp.map((r) => card(r, 'bp')),
+    upset.map((r) => card(r, 'upset')),
+    aceSconfitto.map((r) => card(r, 'ace_sconfitto')),
+  ]
+  return intreccia(famiglie)
+}
+
+/**
+ * Se il set decisivo si è chiuso oltre il 7-5 significa che quel torneo, in
+ * quell'anno, non prevedeva il tie-break al set finale: è un fatto che si
+ * legge nel punteggio, non un'ipotesi. Se non è così, meglio non dire nulla.
+ */
+function notaSetLungo(score) {
+  const set = score.trim().split(/\s+/).filter((s) => /^\d+-\d+/.test(s))
+  const ultimo = set.at(-1)
+  if (!ultimo || ultimo.includes('(')) return ''
+  const [a, b] = ultimo.split('-').map((n) => parseInt(n, 10))
+  if (!Number.isFinite(a) || !Number.isFinite(b)) return ''
+  if (Math.max(a, b) < 8) return ''
+  return `Il set decisivo si è chiuso ${ultimo}: al quinto non si giocava il tie-break, si andava avanti finché uno dei due non cedeva di due game.`
+}
+
+function costruisciStat(chiave, r) {
+  const dove = `${r.torneo} ${r.year}`
+  const turno = TURNI[r.round] ?? r.round
+  const comune = { vincitore: r.vincitore, sconfitto: r.sconfitto, torneo: r.torneo, turno, punteggio: r.score }
+
+  if (chiave === 'ace') {
+    return {
+      ...comune,
+      numero: String(r.valore),
+      titolo: 'ace in una sola partita',
+      sottotitolo: `${r.vincitore} — ${dove}, ${turno}`,
+      didascalia: [
+        `${r.valore} ace. In una partita sola.`,
+        ``,
+        `${r.vincitore} contro ${r.sconfitto}, ${dove}, ${turno}. Finita ${r.score}.`,
+        `È il massimo dell'archivio: Grandi Slam dal 1991 al 2002, gli anni in cui le statistiche di servizio hanno cominciato a essere registrate partita per partita.`,
+      ].join('\n'),
+    }
+  }
+  if (chiave === 'durata') {
+    const ore = Math.floor(r.valore / 60)
+    const min = r.valore % 60
+    return {
+      ...comune,
+      numero: `${ore}h${String(min).padStart(2, '0')}`,
+      titolo: 'in campo, una partita sola',
+      sottotitolo: `${r.vincitore} b. ${r.sconfitto} — ${dove}`,
+      didascalia: [
+        `${ore} ore e ${min} minuti.`,
+        `${r.vincitore} batte ${r.sconfitto} ${r.score}, ${dove}, ${turno}.`,
+        notaSetLungo(r.score),
+      ].filter(Boolean).join('\n\n'),
+    }
+  }
+  if (chiave === 'bp') {
+    return {
+      ...comune,
+      numero: String(r.valore),
+      titolo: `palle break annullate su ${r.su}`,
+      sottotitolo: `${r.vincitore} — ${dove}, ${turno}`,
+      didascalia: [
+        `${r.valore} palle break annullate su ${r.su} affrontate.`,
+        ``,
+        `${r.vincitore} contro ${r.sconfitto}, ${dove}. ${r.score}.`,
+        `Il punteggio dice partita in controllo. I numeri dicono un'altra partita.`,
+      ].join('\n'),
+    }
+  }
+  if (chiave === 'upset') {
+    return {
+      ...comune,
+      numero: `n.${r.valore}`,
+      titolo: `batte il numero ${r.su} del mondo`,
+      sottotitolo: `${r.vincitore} — ${dove}, ${turno}`,
+      didascalia: [
+        `Numero ${r.valore} del mondo contro numero ${r.su}.`,
+        ``,
+        `${dove}, ${turno}: ${r.vincitore} batte ${r.sconfitto} ${r.score}.`,
+        `${r.valore - r.su} posizioni di classifica saltate in un pomeriggio.`,
+      ].join('\n'),
+    }
+  }
+  // ace_sconfitto
+  return {
+    ...comune,
+    numero: String(r.valore),
+    titolo: 'ace. E ha perso.',
+    sottotitolo: `${r.sconfitto} — ${dove}, ${turno}`,
+    didascalia: [
+      `${r.valore} ace non sono bastati.`,
+      ``,
+      `${r.sconfitto} li serve contro ${r.vincitore} a ${dove}, ${turno}, e perde ${r.score}.`,
+      `La statistica che nessuno ricorda: il servizio vince i punti, non le partite.`,
+    ].join('\n'),
+  }
+}
+
+/** Il ritiro va detto, non nascosto dentro un punteggio che finisce 5-2. */
+function esitoPartita(r) {
+  const durata = r.duration_min
+    ? ` in ${Math.floor(r.duration_min / 60)}h${String(r.duration_min % 60).padStart(2, '0')}`
+    : ''
+  if (/RET/i.test(r.score)) {
+    const parziale = r.score.replace(/\s*RET\.?/i, '').trim()
+    return `${r.vincitore} è avanti ${parziale} quando ${r.sconfitto} si ritira.`
+  }
+  return `${r.vincitore} batte ${r.sconfitto} ${r.score}${durata}.`
+}
+
+/** Partite in evidenza: quelle su cui il sito ha già video e scheda completa. */
+async function bacinoPartite() {
+  const righe = await db`
+    SELECT m.slug, m.year, m.round, m.score, m.surface, m.duration_min,
+           m.youtube_video_id, m.w_ace, m.l_ace,
+           w.first_name||' '||w.last_name AS vincitore,
+           l.first_name||' '||l.last_name AS sconfitto,
+           t.name AS torneo,
+           COALESCE(w.grand_slams,0) + COALESCE(l.grand_slams,0) AS richiamo
+    FROM matches m
+    JOIN players w ON w.id=m.winner_id
+    JOIN players l ON l.id=m.loser_id
+    JOIN tournaments t ON t.id=m.tournament_id
+    WHERE m.featured AND m.youtube_video_id IS NOT NULL
+    ORDER BY richiamo DESC, m.year`
+  // giro per decennio così il feed non fa cinque post di fila sugli stessi anni;
+  // dentro ogni decennio vengono prima le partite con i nomi più riconoscibili,
+  // che è quello che serve a un profilo appena aperto
+  const perDecennio = new Map()
+  for (const r of righe) {
+    const d = Math.floor(r.year / 10) * 10
+    if (!perDecennio.has(d)) perDecennio.set(d, [])
+    perDecennio.get(d).push(r)
+  }
+  return intreccia([...perDecennio.values()]).map((r) => ({
+    chiave: `match:${r.slug}`,
+    tipo: 'match',
+    slug: r.slug,
+    anno: r.year,
+    vincitore: r.vincitore,
+    sconfitto: r.sconfitto,
+    punteggio: r.score,
+    torneo: r.torneo,
+    turno: TURNI[r.round] ?? r.round,
+    superficie: SUPERFICI[r.surface] ?? r.surface,
+    titolo: '',
+    sottotitolo: [
+      SUPERFICI[r.surface] ?? r.surface,
+      r.duration_min ? `${Math.floor(r.duration_min / 60)}h${String(r.duration_min % 60).padStart(2, '0')}` : '',
+    ].filter(Boolean).join(' · '),
+    didascalia: [
+      `${r.torneo} ${r.year}, ${TURNI[r.round] ?? r.round}.`,
+      ``,
+      esitoPartita(r),
+      `Sul sito la scheda completa: statistiche punto su punto e il video della partita.`,
+      ``,
+      `Link in bio → ${SITO}/partite/${r.slug}`,
+    ].join('\n'),
+    daRifinire: 'una riga di contesto narrativo sulla partita, se la conosci: il generatore non inventa il racconto',
+  }))
+}
+
+/**
+ * Il tennis fuori dal campo.
+ *
+ * Delle 146 voci di impatto culturale solo una parte è pubblicabile: le voci
+ * `ad` arrivano da una raccolta automatica su YouTube e contengono sia testi
+ * di servizio ("Spot pubblicitario del 1990") sia materiale fuori periodo
+ * (Federer, Nadal, sneaker del 2014) finito lì per omonimia. Teniamo quindi
+ * tutte le voci redazionali e, tra le pubblicità, solo quelle datate
+ * nell'arco dell'archivio e con un testo vero.
+ */
+async function bacinoCultura() {
+  const righe = await db`
+    SELECT id, type, title, year, author, body, url
+    FROM cultural_impacts
+    WHERE body IS NOT NULL
+      AND char_length(body) >= 90
+      AND body NOT ILIKE 'Spot pubblicitario%'
+      AND body NOT ILIKE 'Maggiori informazioni%'
+      AND body NOT ILIKE 'Spot Nike%'
+      AND (type <> 'ad' OR (year IS NOT NULL AND year BETWEEN 1978 AND 2004))
+    ORDER BY year NULLS LAST, id`
+  const perTipo = new Map()
+  for (const r of righe) {
+    if (!perTipo.has(r.type)) perTipo.set(r.type, [])
+    perTipo.get(r.type).push(r)
+  }
+  const ETICHETTE = {
+    ad: 'Lo spot', film: 'Il film', book: 'Il libro',
+    documentary: 'Il documentario', article: "L'articolo",
+    moment: 'Il momento', quote: 'La frase',
+  }
+  // i titoli raccolti da YouTube si portano dietro il nome del canale dopo la pipe
+  const pulisci = (t) => t.split('|')[0].replace(/\.(mp4|mov)$/i, '').trim()
+
+  const CHIUSA = "Il tennis di quegli anni non stava solo dentro il campo. Le altre voci dell'archivio: link in bio."
+
+  return intreccia([...perTipo.values()]).map((r) => {
+    const titolo = pulisci(r.title)
+    const etichetta = ETICHETTE[r.type] ?? 'Il documento'
+    // molti titoli redazionali contengono già l'anno: ripeterlo tra parentesi
+    // fa "Wimbledon 1980 (1980)"
+    const anno = r.year && !titolo.includes(String(r.year)) ? ` (${r.year})` : ''
+
+    // Le voci redazionali (libri, film, documentari, momenti) hanno un testo
+    // scritto in italiano e si pubblicano così come sono. Le pubblicità invece
+    // conservano la descrizione originale di YouTube: la usiamo come materiale
+    // di partenza, non come didascalia.
+    const daYoutube = r.type === 'ad'
+
+    const didascalia = daYoutube
+      ? [
+          `${etichetta}: ${titolo}${anno}.`,
+          '',
+          r.author ? `Canale d'archivio: ${r.author}.` : '',
+          CHIUSA,
+        ].filter((x) => x !== '').join('\n')
+      : [
+          `${etichetta}: ${titolo}${anno}.`,
+          r.body,
+          // la firma si mette solo se aggiunge qualcosa: nei libri l'autore
+          // è già dentro al titolo
+          r.author && !titolo.includes(r.author) ? `— ${r.author}` : '',
+          CHIUSA,
+        ].filter((x) => x !== undefined && x !== null && x !== '').join('\n\n')
+
+    return {
+      chiave: `cultura:${r.id}`,
+      tipo: 'cultura',
+      anno: r.year,
+      titolo,
+      numero: r.year ? String(r.year) : '',
+      sottotitolo: daYoutube ? '' : (r.author ?? ''),
+      corpo: r.body,
+      url: r.url,
+      didascalia,
+      ...(daYoutube
+        ? { daRifinire: `didascalia da riscrivere: in archivio c'è la descrizione originale di YouTube — «${r.body.slice(0, 120)}…»` }
+        : {}),
+    }
+  })
+}
+
+/** Ritratti: solo giocatori con biografia e foto già pubblicate sul sito. */
+async function bacinoGiocatori() {
+  const righe = await db`
+    SELECT p.slug, p.first_name||' '||p.last_name AS nome, p.country_code, p.atp_peak_rank,
+           p.grand_slams, p.active_from, p.active_to,
+           (SELECT count(*) FROM matches m WHERE m.winner_id = p.id) AS vinte,
+           (SELECT count(*) FROM matches m WHERE m.loser_id  = p.id) AS perse,
+           (SELECT count(*) FROM matches m WHERE m.winner_id = p.id AND m.round='F') AS titoli_archivio
+    FROM players p
+    WHERE p.bio_it IS NOT NULL AND p.photo_url IS NOT NULL
+    ORDER BY p.grand_slams DESC NULLS LAST, p.atp_peak_rank ASC NULLS LAST`
+  return righe
+    .filter((r) => Number(r.vinte) + Number(r.perse) >= 20)
+    .map((r) => {
+      const v = Number(r.vinte)
+      const p = Number(r.perse)
+      const pct = Math.round((v / (v + p)) * 100)
+      const titoli = Number(r.titoli_archivio)
+      const rigaTitoli =
+        titoli === 0 ? 'Nessuna finale Slam vinta in questi anni.'
+        : titoli === 1 ? "Una finale Slam vinta, nell'archivio."
+        : `${titoli} finali Slam vinte nell'archivio.`
+      return {
+        chiave: `player:${r.slug}`,
+        tipo: 'player',
+        slug: r.slug,
+        titolo: r.nome,
+        numero: `${v}-${p}`,
+        sottotitolo: `Slam 1980–2002 · ${pct}% di vittorie`,
+        didascalia: [
+          `${r.nome}, nei Grandi Slam dal 1980 al 2002: ${v} vittorie, ${p} sconfitte.`,
+          [rigaTitoli, r.atp_peak_rank ? `Best ranking: n.${r.atp_peak_rank}.` : ''].filter(Boolean).join(' '),
+          `Scheda completa e tutte le partite: link in bio → ${SITO}/giocatori/${r.slug}`,
+        ].join('\n\n'),
+      }
+    })
+}
+
+/** Alterna elementi da più liste: [[a1,a2],[b1,b2]] → a1,b1,a2,b2. */
+function intreccia(liste) {
+  const out = []
+  const max = Math.max(...liste.map((l) => l.length), 0)
+  for (let i = 0; i < max; i++) {
+    for (const l of liste) if (l[i]) out.push(l[i])
+  }
+  return out
+}
+
+// ── Pianificazione ──────────────────────────────────────────────────────
+
+const SCHEMA = [
+  { offset: 0, giorno: 'lunedì',   ora: '19:30', rubrica: 'Il numero',              bacino: 'stat',    formato: '1x1' },
+  { offset: 2, giorno: 'mercoledì', ora: '19:30', rubrica: 'La partita',            bacino: 'match',   formato: '4x5' },
+  { offset: 4, giorno: 'venerdì',  ora: '18:30', rubrica: 'Fuori dal campo',        bacino: 'cultura', formato: '1x1' },
+  { offset: 6, giorno: 'domenica', ora: '11:00', rubrica: 'Il ritratto',            bacino: 'player',  formato: '4x5' },
+]
+
+function urlCard(post) {
+  const p = new URLSearchParams()
+  p.set('t', post.tipo)
+  p.set('f', post.formato)
+  p.set('k', post.rubrica.toUpperCase())
+  if (post.numero)      p.set('n', post.numero)
+  if (post.titolo)      p.set('h', post.titolo)
+  if (post.sottotitolo) p.set('s', post.sottotitolo)
+  if (post.tipo === 'match') {
+    p.set('winner', post.vincitore)
+    p.set('loser', post.sconfitto)
+    p.set('score', post.punteggio)
+    p.set('tourn', post.torneo)
+    p.set('year', String(post.anno))
+    p.set('round', post.turno)
+  }
+  return `/api/social?${p.toString()}`
+}
+
+async function main() {
+  fs.mkdirSync(CARTELLA, { recursive: true })
+
+  const usati = !RESET && fs.existsSync(FILE_USATI)
+    ? new Set(JSON.parse(fs.readFileSync(FILE_USATI, 'utf8')))
+    : new Set()
+
+  const bacini = {
+    stat:    (await bacinoStat()).filter((x) => !usati.has(x.chiave)),
+    match:   (await bacinoPartite()).filter((x) => !usati.has(x.chiave)),
+    cultura: (await bacinoCultura()).filter((x) => !usati.has(x.chiave)),
+    player:  (await bacinoGiocatori()).filter((x) => !usati.has(x.chiave)),
+  }
+
+  for (const [nome, lista] of Object.entries(bacini)) {
+    if (lista.length < SETTIMANE) {
+      console.warn(`[avviso] bacino "${nome}": ${lista.length} contenuti liberi per ${SETTIMANE} settimane richieste`)
+    }
+  }
+
+  const settimane = []
+  for (let s = 0; s < SETTIMANE; s++) {
+    const lunedi = giorno(DA, s * 7)
+    const post = []
+    for (const voce of SCHEMA) {
+      const contenuto = bacini[voce.bacino].shift()
+      if (!contenuto) continue
+      usati.add(contenuto.chiave)
+      const p = {
+        data: giorno(lunedi, voce.offset),
+        giorno: voce.giorno,
+        ora: voce.ora,
+        rubrica: voce.rubrica,
+        formato: voce.formato,
+        ...contenuto,
+        hashtag: tag(contenuto.tipo),
+      }
+      p.card = urlCard(p)
+      post.push(p)
+    }
+    settimane.push({ numero: s + 1, lunedi, post })
+  }
+
+  fs.writeFileSync(FILE_USATI, JSON.stringify([...usati], null, 1), 'utf8')
+  fs.writeFileSync(
+    path.join(CARTELLA, 'calendario.json'),
+    JSON.stringify({ generato: new Date().toISOString(), da: DA, settimane }, null, 1),
+    'utf8'
+  )
+  // BOM: il calendario si apre e si copia a mano su Windows, e senza marcatore
+  // gli editor che assumono ANSI mostrano le accentate come caratteri strani
+  fs.writeFileSync(path.join(CARTELLA, 'calendario.md'), '﻿' + markdown(settimane), 'utf8')
+
+  const totale = settimane.reduce((n, s) => n + s.post.length, 0)
+  console.log(`Calendario generato: ${settimane.length} settimane, ${totale} post.`)
+  console.log(`  social/calendario.md   — didascalie pronte`)
+  console.log(`  social/calendario.json — input per genera_card_social.mjs`)
+}
+
+function markdown(settimane) {
+  const righe = [
+    '# Calendario Instagram — Stopvolley',
+    '',
+    `Generato il ${new Date().toISOString().slice(0, 10)} da \`database/genera_calendario_social.mjs\`.`,
+    'Ogni didascalia usa solo dati presenti in archivio. Dove serve una rifinitura umana è segnalato.',
+    '',
+  ]
+  for (const s of settimane) {
+    righe.push(`## Settimana ${s.numero} — dal ${s.lunedi}`, '')
+    for (const p of s.post) {
+      righe.push(`### ${p.data} · ${p.giorno} ${p.ora} · ${p.rubrica}`)
+      righe.push('')
+      righe.push(`**Card**: \`${p.card}\` (${p.formato})`)
+      righe.push('')
+      righe.push('```')
+      righe.push(p.didascalia)
+      righe.push('')
+      righe.push(p.hashtag)
+      righe.push('```')
+      if (p.daRifinire) righe.push('', `> Da rifinire: ${p.daRifinire}`)
+      righe.push('')
+    }
+  }
+  return righe.join('\n')
+}
+
+try {
+  await main()
+} finally {
+  await db.end()
+}

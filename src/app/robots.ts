@@ -1,6 +1,6 @@
 import type { MetadataRoute } from 'next'
 
-const BASE_URL = process.env.AUTH_URL ?? 'https://acechronicle.it'
+const BASE_URL = process.env.AUTH_URL ?? 'https://stopvolley.it'
 
 export default function robots(): MetadataRoute.Robots {
   return {

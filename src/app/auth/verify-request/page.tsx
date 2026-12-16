@@ -1,6 +1,6 @@
 import Link from 'next/link'
 
-export const metadata = { title: 'Controlla la tua email — Ace Chronicle' }
+export const metadata = { title: 'Controlla la tua email — Stopvolley' }
 
 export default function VerifyRequestPage() {
   return (

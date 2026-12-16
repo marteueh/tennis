@@ -2,7 +2,7 @@ import Link from 'next/link'
 import type { Metadata } from 'next'
 import type { ReactNode } from 'react'
 
-export const metadata: Metadata = { title: 'Admin — Ace Chronicle' }
+export const metadata: Metadata = { title: 'Admin — Stopvolley' }
 
 const NAV = [
   { href: '/admin',             label: 'Dashboard' },

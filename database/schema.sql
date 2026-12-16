@@ -1,5 +1,5 @@
 -- ═══════════════════════════════════════════════════════════
---  Ace Chronicle — Schema PostgreSQL
+--  Stopvolley — Schema PostgreSQL
 --  Dati: Jeff Sackmann / Tennis Abstract (CC-BY-NC-SA 4.0)
 -- ═══════════════════════════════════════════════════════════
 
@@ -94,7 +94,7 @@ CREATE TABLE matches (
   youtube_verified_at TIMESTAMPTZ,
   clerici_article_url TEXT,
   clerici_excerpt_it  TEXT CHECK (char_length(clerici_excerpt_it) <= 300),
-  clerici_source      TEXT,               -- es. "La Repubblica, 11 settembre 1995"
+  clerici_source      TEXT,               -- es. "Testata, 11 settembre 1995"
   editorial_note_it   TEXT CHECK (char_length(editorial_note_it) <= 500),
   featured            BOOLEAN DEFAULT false,
   featured_week       DATE,

@@ -217,7 +217,7 @@ def _int(val) -> int | None:
 
 
 if __name__ == '__main__':
-    print('Ace Chronicle — Import Sackmann')
+    print('Stopvolley — Import Sackmann')
     print('Attribuzione: Jeff Sackmann / Tennis Abstract (CC-BY-NC-SA 4.0)')
     print('https://github.com/JeffSackmann/tennis_atp\n')
 

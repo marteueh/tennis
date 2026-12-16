@@ -27,7 +27,7 @@ const DELAY   = 2500  // 2.5s tra ogni download per evitare rate limit
 const db = postgres(process.env.DATABASE_URL, { max: 1 })
 // Wikimedia rifiuta UA tipo "Mozilla + bot string" perché lo classifica come bot mascherato.
 // Usa solo l'identificativo descrittivo come da policy Wikimedia.
-const UA = 'AceChronicle/1.0 (https://acechronicle.it; testamario75@gmail.com)'
+const UA = 'Stopvolley/1.0 (https://stopvolley.it; testamario75@gmail.com)'
 
 function sleep(ms) { return new Promise(r => setTimeout(r, ms)) }
 

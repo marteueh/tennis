@@ -92,7 +92,7 @@ export default async function AdminPlayerEditPage({ params }: Props) {
 
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 12 }}>
             <Field label="Sorgente bio" name="bio_source" defaultValue={player.bio_source ?? ''} placeholder="es. it.wikipedia.org" />
-            <Field label="URL articoli Clerici" name="clerici_url" type="url" defaultValue={player.clerici_url ?? ''} placeholder="https://ricerca.repubblica.it/..." />
+            <Field label="URL articoli Clerici" name="clerici_url" type="url" defaultValue={player.clerici_url ?? ''} placeholder="https://..." />
           </div>
 
           <button

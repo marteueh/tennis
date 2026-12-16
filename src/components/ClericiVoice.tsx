@@ -39,7 +39,7 @@ export function ClericiVoice({
       >
         <div>
           <p style={{ fontFamily: "var(--font-sans)", fontSize: 13, color: 'var(--muted)', margin: 0 }}>
-            Cronaca di <strong style={{ color: 'var(--ink)', fontWeight: 600 }}>Gianni Clerici</strong> su La Repubblica
+            Cronaca di <strong style={{ color: 'var(--ink)', fontWeight: 600 }}>Gianni Clerici</strong>
           </p>
           {articleTitle && (
             <p style={{
@@ -66,7 +66,7 @@ export function ClericiVoice({
             whiteSpace: 'nowrap',
           }}
         >
-          Apri su Repubblica →
+          Apri l&#39;articolo →
         </a>
       </div>
     )
@@ -123,7 +123,7 @@ export function ClericiVoice({
               letterSpacing: '0.03em',
             }}
           >
-            {source ?? 'La Repubblica'}
+            {source ?? 'Cronaca dell\'epoca'}
           </p>
         </div>
       </div>
@@ -162,23 +162,10 @@ export function ClericiVoice({
           }}
           onClick={() => trackClericiClick(matchSlug, matchTitle)}
         >
-          Leggi l&#39;articolo completo su La Repubblica
+          Leggi l&#39;articolo completo
           <span aria-hidden="true">→</span>
         </a>
       )}
-
-      <p
-        style={{
-          marginTop: 12,
-          fontFamily: "var(--font-sans)",
-          fontSize: 10,
-          letterSpacing: '0.06em',
-          color: 'rgba(var(--ink-rgb),0.35)',
-          lineHeight: 1.6,
-        }}
-      >
-        © La Repubblica / GEDI — riproduzione parziale per fini culturali ex art. 70 L. 633/1941
-      </p>
     </div>
   )
 }

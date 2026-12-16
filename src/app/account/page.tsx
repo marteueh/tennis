@@ -5,7 +5,7 @@ import { getUserApprovedCommentsCount } from '@/lib/supabase'
 import { deleteOwnAccount } from './actions'
 
 export const dynamic = 'force-dynamic'
-export const metadata = { title: 'Il mio account — Ace Chronicle' }
+export const metadata = { title: 'Il mio account — Stopvolley' }
 
 export default async function AccountPage() {
   const session = await auth()

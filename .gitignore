@@ -41,3 +41,7 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 /database/.summary-temp.mjs
+
+# file prodotti dagli script (card social rigenerabili, copie del database)
+/social/cards/
+/database/backup/

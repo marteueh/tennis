@@ -1,5 +1,5 @@
 """
-generate_seed.py — Ace Chronicle
+generate_seed.py — Stopvolley
 Scarica dati Jeff Sackmann e genera database/seed.sql
 
 Attribuzione: Jeff Sackmann / Tennis Abstract (CC-BY-NC-SA 4.0)
@@ -212,7 +212,7 @@ def write_sql() -> None:
     lines: list[str] = []
     lines += [
         '-- ===================================================================',
-        '--  Ace Chronicle -- Seed reale da Jeff Sackmann / Tennis Abstract',
+        '--  Stopvolley -- Seed reale da Jeff Sackmann / Tennis Abstract',
         '--  Grandi Slam 1993-1997',
         '--  Licenza: CC-BY-NC-SA 4.0',
         '--  https://github.com/JeffSackmann/tennis_atp',
@@ -290,7 +290,7 @@ def write_sql() -> None:
 
 
 if __name__ == '__main__':
-    print('Ace Chronicle - Generate seed.sql')
+    print('Stopvolley - Generate seed.sql')
     print('Attribuzione: Jeff Sackmann / Tennis Abstract (CC-BY-NC-SA 4.0)\n')
     load_players_file()
     for year in YEARS:

@@ -24,19 +24,7 @@ export function Logo({ variant = 'dark', compact = false, className = '' }: Logo
             color: textColor,
           }}
         >
-          ACE
-        </span>
-
-        <span
-          style={{
-            fontFamily: "'Bebas Neue', Impact, sans-serif",
-            fontSize,
-            lineHeight: 1,
-            letterSpacing: '0.07em',
-            color: textColor,
-          }}
-        >
-          CHRONICLE
+          STOPVOLLEY
         </span>
       </div>
 

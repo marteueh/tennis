@@ -129,7 +129,7 @@ export default function LaVoceNarrantePage() {
             }}
           >
             Per quarant&#39;anni il tennis italiano in TV ha avuto due voci sole, due nomi
-            che si succedevano come un controcanto: il letterato e lo statistico. Ace Chronicle
+            che si succedevano come un controcanto: il letterato e lo statistico. Stopvolley
             conserva la loro telecronaca laddove la rete la rende ancora ascoltabile, e li
             ricorda con la loro biblioteca.
           </p>
@@ -158,10 +158,6 @@ export default function LaVoceNarrantePage() {
             </p>
             <p style={paragraphStyle}>
               Sui campi dal 1980 al 2002 era presente ogni volta che la storia si faceva.
-              I suoi articoli sono ricercabili nell&#39;archivio digitale de La Repubblica su{' '}
-              <a href="https://ricerca.repubblica.it" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--accent)' }}>
-                ricerca.repubblica.it
-              </a>.
             </p>
             <p style={paragraphStyle}>
               Nel 2022, l&#39;Università del Piemonte Orientale ha istituito il{' '}
@@ -202,7 +198,7 @@ export default function LaVoceNarrantePage() {
               }}
             >
               <p style={{ fontFamily: "var(--font-sans)", fontSize: 13, lineHeight: 1.7, color: 'var(--ink)' }}>
-                <strong>Su Ace Chronicle:</strong> dove possibile, alle schede partita
+                <strong>Su Stopvolley:</strong> dove possibile, alle schede partita
                 affianchiamo la versione con la telecronaca di Tommasi e Clerici accanto
                 a quella originale. Un toggle sopra il player permette di scegliere
                 quale voce ascoltare. Le clip provengono da archivi non ufficiali su
@@ -241,19 +237,6 @@ export default function LaVoceNarrantePage() {
             voci italiane oltre Clerici.
           </p>
           <BookList books={TENNIS_BOOKS} accent="var(--gold)" />
-        </div>
-
-        <SectionDivider />
-
-        {/* Attribuzione */}
-        <div style={{ textAlign: 'center', maxWidth: 640, margin: '0 auto' }}>
-          <p style={{ fontFamily: "var(--font-sans)", fontSize: 12, lineHeight: 1.7, color: 'rgba(var(--ink-rgb),0.45)' }}>
-            Ace Chronicle utilizza estratti brevi degli articoli di Gianni Clerici su La Repubblica
-            con attribuzione completa, rimandando sempre alla fonte originale.
-          </p>
-          <p style={{ marginTop: 8, fontFamily: "var(--font-sans)", fontSize: 11, color: 'rgba(var(--ink-rgb),0.3)' }}>
-            © La Repubblica / GEDI — riproduzione parziale per fini culturali ex art. 70 L. 633/1941
-          </p>
         </div>
       </div>
     </>

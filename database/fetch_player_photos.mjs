@@ -23,7 +23,7 @@ const RETRY   = process.argv.includes('--retry')   // riprova anche quelli già 
 const LIMIT   = (() => { const i = process.argv.indexOf('--limit'); return i >= 0 ? parseInt(process.argv[i+1]) : 500 })()
 
 const db = postgres(process.env.DATABASE_URL, { max: 1 })
-const UA = 'AceChronicle/1.0 (educational project; contact: testamario75@gmail.com)'
+const UA = 'Stopvolley/1.0 (educational project; contact: testamario75@gmail.com)'
 
 function sleep(ms) { return new Promise(r => setTimeout(r, ms)) }
 

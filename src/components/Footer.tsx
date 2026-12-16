@@ -119,15 +119,11 @@ export function Footer() {
             borderTop: '1px solid rgba(var(--ink-rgb),0.08)',
           }}
         >
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {[
               <>Dati statistici: Jeff Sackmann / Tennis Abstract (CC-BY-NC-SA 4.0) —{' '}
                 <a href="https://github.com/JeffSackmann/tennis_atp" target="_blank" rel="noopener noreferrer" style={{ color: 'rgba(var(--ink-rgb),0.45)' }}>
                   github.com/JeffSackmann/tennis_atp
-                </a></>,
-              <>Testi: © La Repubblica / GEDI — citazioni per fini culturali ex art. 70 L. 633/1941 ·{' '}
-                <a href="https://ricerca.repubblica.it" target="_blank" rel="noopener noreferrer" style={{ color: 'rgba(var(--ink-rgb),0.45)' }}>
-                  ricerca.repubblica.it
                 </a></>,
               <>Video: canali YouTube ufficiali US Open (USTA), Australian Open, Roland Garros</>,
             ].map((content, i) => (
@@ -137,7 +133,10 @@ export function Footer() {
             ))}
           </div>
           <p style={{ marginTop: 16, fontFamily: "var(--font-sans)", fontSize: 11, color: 'rgba(var(--ink-rgb),0.25)' }}>
-            © {new Date().getFullYear()} Ace Chronicle · Progetto culturale non-commerciale
+            © {new Date().getFullYear()} Stopvolley · Progetto culturale non-commerciale ·{' '}
+            <Link href="/privacy" style={{ color: 'rgba(var(--ink-rgb),0.45)' }}>
+              Privacy e cookie
+            </Link>
           </p>
         </div>
       </div>

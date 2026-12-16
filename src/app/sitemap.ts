@@ -1,7 +1,7 @@
 import type { MetadataRoute } from 'next'
 import { getMatches, getPlayers, getTournaments } from '@/lib/supabase'
 
-const BASE_URL = process.env.AUTH_URL ?? 'https://acechronicle.it'
+const BASE_URL = process.env.AUTH_URL ?? 'https://stopvolley.it'
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const routes: MetadataRoute.Sitemap = [

@@ -73,7 +73,7 @@ export async function GET(req: NextRequest) {
         {/* Brand + meta */}
         <div style={{ display: 'flex', alignItems: 'center', marginBottom: 36 }}>
           <span style={{ fontSize: 15, letterSpacing: '0.2em', color: ACCENT, fontFamily: bebasFamily }}>
-            ACE · CHRONICLE
+            STOPVOLLEY
           </span>
           <div style={{ flex: 1, display: 'flex' }} />
           <span style={{ fontSize: 12, color: MUTED, fontFamily: 'sans-serif', letterSpacing: '0.06em' }}>
@@ -109,7 +109,7 @@ export async function GET(req: NextRequest) {
 
         {/* Footer */}
         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', borderTop: '1px solid rgba(28,26,23,0.1)', paddingTop: 16 }}>
-          <span style={{ fontSize: 11, color: MUTED, fontFamily: 'sans-serif' }}>acechronicle.it</span>
+          <span style={{ fontSize: 11, color: MUTED, fontFamily: 'sans-serif' }}>stopvolley.it</span>
           <span style={{ fontSize: 11, color: GOLD, fontFamily: 'sans-serif', letterSpacing: '0.06em' }}>ARCHIVIO TENNIS 1980-2002</span>
         </div>
       </div>
@@ -153,7 +153,7 @@ export async function GET(req: NextRequest) {
 
         {/* Brand */}
         <span style={{ fontSize: 15, letterSpacing: '0.2em', color: ACCENT, fontFamily: bebasFamily, marginBottom: 48 }}>
-          ACE · CHRONICLE
+          STOPVOLLEY
         </span>
 
         {/* Name */}
@@ -175,7 +175,7 @@ export async function GET(req: NextRequest) {
 
         {/* Footer */}
         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-          <span style={{ fontSize: 11, color: 'rgba(255,255,255,0.25)', fontFamily: 'sans-serif' }}>acechronicle.it</span>
+          <span style={{ fontSize: 11, color: 'rgba(255,255,255,0.25)', fontFamily: 'sans-serif' }}>stopvolley.it</span>
           <span style={{ fontSize: 11, color: 'rgba(255,255,255,0.25)', fontFamily: 'sans-serif', letterSpacing: '0.06em' }}>ARCHIVIO TENNIS 1980-2002</span>
         </div>
       </div>
@@ -208,12 +208,12 @@ export async function GET(req: NextRequest) {
             display: 'flex',
           }}
         >
-          ACE
+          SV
         </div>
 
         <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 20 }}>
           <span style={{ fontSize: 28, letterSpacing: '0.22em', color: ACCENT, fontFamily: bebasFamily }}>
-            ACE · CHRONICLE
+            STOPVOLLEY
           </span>
           <span style={{ fontSize: 15, color: 'rgba(255,255,255,0.4)', fontFamily: 'sans-serif', letterSpacing: '0.1em', textTransform: 'uppercase' }}>
             Archivio tennis 1980-2002
@@ -221,7 +221,7 @@ export async function GET(req: NextRequest) {
         </div>
 
         <div style={{ position: 'absolute', bottom: 28, display: 'flex' }}>
-          <span style={{ fontSize: 11, color: 'rgba(255,255,255,0.2)', fontFamily: 'sans-serif' }}>acechronicle.it</span>
+          <span style={{ fontSize: 11, color: 'rgba(255,255,255,0.2)', fontFamily: 'sans-serif' }}>stopvolley.it</span>
         </div>
       </div>
     )

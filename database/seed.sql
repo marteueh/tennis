@@ -1,5 +1,5 @@
 -- ===================================================================
---  Ace Chronicle -- Seed reale da Jeff Sackmann / Tennis Abstract
+--  Stopvolley -- Seed reale da Jeff Sackmann / Tennis Abstract
 --  Grandi Slam 1993-1997
 --  Licenza: CC-BY-NC-SA 4.0
 --  https://github.com/JeffSackmann/tennis_atp

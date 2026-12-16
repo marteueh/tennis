@@ -5,7 +5,7 @@ import { SectionDivider } from '@/components/SectionDivider'
 export const metadata: Metadata = {
   title: 'Newsletter — Una partita ogni martedì',
   description:
-    'Iscriviti alla newsletter di Ace Chronicle. Ogni martedì: una partita storica del periodo 1980-2002, statistiche complete, video e la voce di Gianni Clerici.',
+    'Iscriviti alla newsletter di Stopvolley. Ogni martedì: una partita storica del periodo 1980-2002, statistiche complete, video e il racconto dell\'incontro.',
 }
 
 const PAST_EDITIONS = [

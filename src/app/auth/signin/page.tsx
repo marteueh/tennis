@@ -2,7 +2,7 @@ import { signIn } from '@/auth'
 import { redirect } from 'next/navigation'
 import Link from 'next/link'
 
-export const metadata = { title: 'Accedi — Ace Chronicle' }
+export const metadata = { title: 'Accedi — Stopvolley' }
 
 interface Props {
   searchParams: Promise<{ callbackUrl?: string; error?: string }>

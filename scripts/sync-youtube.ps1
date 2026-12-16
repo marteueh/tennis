@@ -34,7 +34,7 @@ Get-Content $envFile | Where-Object { $_ -match '^[^#].+=' } | ForEach-Object {
 # Header
 "" | Out-File -FilePath $logFile -Append
 "============================================================" | Tee-Object -FilePath $logFile -Append
-"  ACE CHRONICLE - Sync giornaliera YouTube" | Tee-Object -FilePath $logFile -Append
+"  STOPVOLLEY - Sync giornaliera YouTube" | Tee-Object -FilePath $logFile -Append
 "  Avvio: $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss')" | Tee-Object -FilePath $logFile -Append
 "============================================================" | Tee-Object -FilePath $logFile -Append
 
