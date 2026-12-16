@@ -3,6 +3,13 @@
 import { useState } from 'react'
 import { trackNewsletterSignup } from '@/lib/analytics'
 
+/**
+ * Modulo d'iscrizione alla newsletter mensile.
+ * Invia a /api/newsletter/iscrizione, che registra la richiesta sul nostro
+ * database e manda l'email di conferma (doppia conferma). La casella del
+ * consenso è obbligatoria e parte vuota, come chiede la policy di Brevo.
+ */
+
 interface NewsletterFormProps {
   source?: string
   compact?: boolean
@@ -11,22 +18,26 @@ interface NewsletterFormProps {
 export function NewsletterForm({ source = 'homepage', compact = false }: NewsletterFormProps) {
   const [email, setEmail]     = useState('')
   const [status, setStatus]   = useState<'idle' | 'loading' | 'success' | 'error'>('idle')
-  const pubId = process.env.NEXT_PUBLIC_BEEHIIV_PUBLICATION_ID ?? ''
+  const [consenso, setConsenso] = useState(false)
+  const [errore, setErrore]   = useState('')
+  const [trappola, setTrappola] = useState('')
 
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault()
-    if (!email || !pubId) return
+    if (!email || !consenso) return
     setStatus('loading')
     try {
-      const res = await fetch(`https://api.beehiiv.com/v2/publications/${pubId}/subscriptions`, {
+      const res = await fetch('/api/newsletter/iscrizione', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email, utm_source: source }),
+        body: JSON.stringify({ email, consenso, fonte: source, sito: trappola }),
       })
-      if (res.ok) {
+      const dati = await res.json().catch(() => ({}))
+      if (res.ok && dati.ok) {
         setStatus('success')
         trackNewsletterSignup(source)
       } else {
+        setErrore(dati.errore ?? '')
         setStatus('error')
       }
     } catch {
@@ -53,14 +64,14 @@ export function NewsletterForm({ source = 'homepage', compact = false }: Newslet
             color: 'var(--accent)',
           }}
         >
-          Iscrizione confermata. A presto.
+          Quasi fatto: ti abbiamo scritto. Apri l’email e conferma l’iscrizione.
         </p>
       </div>
     )
   }
 
   return (
-    <form onSubmit={handleSubmit} style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
+    <form onSubmit={handleSubmit} style={{ display: 'flex', gap: 8, flexWrap: 'wrap', position: 'relative' }}>
       <input
         type="email"
         value={email}
@@ -100,6 +111,43 @@ export function NewsletterForm({ source = 'homepage', compact = false }: Newslet
       >
         {status === 'loading' ? 'Invio…' : 'Iscriviti'}
       </button>
+      {/* campo trappola: invisibile alle persone, i robot lo compilano */}
+      <input
+        type="text"
+        name="sito"
+        value={trappola}
+        onChange={e => setTrappola(e.target.value)}
+        tabIndex={-1}
+        autoComplete="off"
+        aria-hidden="true"
+        style={{ position: 'absolute', left: '-9999px', width: 1, height: 1, opacity: 0 }}
+      />
+      <label
+        style={{
+          width: '100%',
+          display: 'flex',
+          gap: 8,
+          alignItems: 'flex-start',
+          fontFamily: "var(--font-sans)",
+          fontSize: 12,
+          lineHeight: 1.5,
+          color: 'inherit',
+          opacity: 0.75,
+          cursor: 'pointer',
+        }}
+      >
+        <input
+          type="checkbox"
+          checked={consenso}
+          onChange={e => setConsenso(e.target.checked)}
+          required
+          style={{ marginTop: 3, accentColor: 'var(--accent)' }}
+        />
+        <span>
+          Acconsento a ricevere la newsletter mensile di Stopvolley. Posso disiscrivermi in ogni momento.{' '}
+          <a href="/privacy" style={{ color: 'inherit', textDecoration: 'underline' }}>Informativa privacy</a>
+        </span>
+      </label>
       {status === 'error' && (
         <p
           style={{
@@ -110,7 +158,7 @@ export function NewsletterForm({ source = 'homepage', compact = false }: Newslet
             marginTop: 4,
           }}
         >
-          Si è verificato un errore. Riprova più tardi.
+          {errore || 'Si è verificato un errore. Riprova più tardi.'}
         </p>
       )}
     </form>

@@ -17,3 +17,10 @@ export const indicizzabile = (() => {
     return false
   }
 })()
+
+/**
+ * Indirizzo pubblico definitivo, per i link che escono dal sito (email,
+ * social). Non dipende da AUTH_URL, che sul server di prova punta ancora
+ * all'indirizzo provvisorio.
+ */
+export const PUBLIC_URL = 'https://stopvolley.it'

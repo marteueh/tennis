@@ -137,7 +137,13 @@ crontab -e
 3. **hCaptcha**: registrarsi su hcaptcha.com, aggiungere `NEXT_PUBLIC_HCAPTCHA_SITE_KEY` e `HCAPTCHA_SECRET`.
 4. **SSL**: il sito è solo HTTP ora. Da pannello KeyHelp, richiedere certificato Let's Encrypt per il dominio (dopo aver eventualmente collegato `stopvolley.it`).
 5. **Dominio definitivo** `stopvolley.it`: puntare i DNS al server (217.114.212.30) e aggiungere il dominio nel pannello KeyHelp per l'account `tennis`, poi aggiornare `AUTH_URL` in `.env.local` e riavviare con `pm2 restart`.
-6. **GTM / Beehiiv**: `NEXT_PUBLIC_GTM_ID` e `NEXT_PUBLIC_BEEHIIV_PUBLICATION_ID` ancora vuoti/placeholder.
+6. **GTM**: `NEXT_PUBLIC_GTM_ID` ancora segnaposto.
+
+   **Newsletter (Brevo)**: variabili `BREVO_API_KEY`, `NEWSLETTER_FROM_EMAIL`, `NEWSLETTER_FROM_NAME`, `NEWSLETTER_ADMIN_EMAIL`, `NEWSLETTER_DAILY_LIMIT` in `.env.local`; tabelle con `node database/migrate_newsletter.mjs`; crontab giornaliero:
+   ```cron
+   0 7 * * * curl -s -H "Authorization: Bearer <CRON_SECRET>" http://127.0.0.1:3000/api/cron/newsletter >> /home/users/tennis/logs/cron-newsletter.log 2>&1
+   ```
+   Dal giorno 20 crea la bozza del mese successivo e la manda in approvazione a `NEWSLETTER_ADMIN_EMAIL`; i numeri approvati partono dal primo martedì del mese, a lotti di `NEWSLETTER_DAILY_LIMIT` email al giorno.
 7. **Promuovere utente admin** (dopo il primo login con magic link, quindi dopo aver sistemato SMTP):
    ```bash
    su - tennis

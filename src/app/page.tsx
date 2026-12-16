@@ -10,7 +10,7 @@ import type { Match } from '@/lib/types'
 export const metadata: Metadata = {
   title: "Stopvolley — Archivio del tennis 1980-2002: statistiche, video e racconto",
   description:
-    "Archivio completo del tennis 1980-2002. Statistiche, video storici e la voce di Gianni Clerici su ogni partita.",
+    "Archivio del tennis 1980-2002: le partite degli Slam con statistiche complete, video storici e il racconto di ogni incontro.",
 }
 
 // Mock data per fase di sviluppo (sostituito da Supabase in produzione)
@@ -400,7 +400,7 @@ export default async function HomePage() {
               marginBottom: 16,
             }}
           >
-            Newsletter settimanale
+            Newsletter mensile
           </p>
           <h2
             style={{
@@ -411,7 +411,7 @@ export default async function HomePage() {
               marginBottom: 12,
             }}
           >
-            Una partita. Ogni martedì.
+            Il tennis di allora, una volta al mese.
           </h2>
           <p
             style={{
@@ -422,8 +422,8 @@ export default async function HomePage() {
               marginBottom: 28,
             }}
           >
-            Statistiche, video e la voce di Clerici su una partita storica degli anni &#39;90.
-            Nessun spam. Disdici quando vuoi.
+            Il primo martedì del mese: la partita del mese con statistiche e video, gli anniversari
+            e i compleanni dei protagonisti. Niente pubblicità, disiscrizione con un clic.
           </p>
           <NewsletterForm source="homepage" />
         </div>

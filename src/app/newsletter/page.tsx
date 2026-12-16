@@ -1,29 +1,28 @@
 import type { Metadata } from 'next'
 import { NewsletterForm } from '@/components/NewsletterForm'
 import { SectionDivider } from '@/components/SectionDivider'
+import { numeriUsciti } from '@/lib/newsletter/operazioni'
+import { MESI } from '@/lib/newsletter/contenuti'
+
+export const dynamic = 'force-dynamic'
 
 export const metadata: Metadata = {
-  title: 'Newsletter — Una partita ogni martedì',
+  title: 'Newsletter — Una volta al mese',
   description:
-    'Iscriviti alla newsletter di Stopvolley. Ogni martedì: una partita storica del periodo 1980-2002, statistiche complete, video e il racconto dell\'incontro.',
+    'La newsletter mensile di Stopvolley: la partita del mese, gli anniversari, il numero del mese e i compleanni dei protagonisti del tennis 1980-2002.',
 }
 
-const PAST_EDITIONS = [
-  {
-    week: '22 aprile 2025',
-    title: 'Sampras b. Agassi, US Open 1995',
-    subtitle: 'La finale che consacrò Pistol Pete',
-    slug: 'pete-sampras-vs-andre-agassi-us-open-1995-f',
-  },
-  {
-    week: '15 aprile 2025',
-    title: 'Agassi b. Sampras, Australian Open 1995',
-    subtitle: 'Melbourne: quando Agassi trovò se stesso',
-    slug: 'andre-agassi-vs-pete-sampras-australian-open-1995-f',
-  },
-]
+/** Numeri usciti, per l'archivio in fondo alla pagina. */
+async function archivio() {
+  try {
+    return await numeriUsciti()
+  } catch {
+    return []
+  }
+}
 
-export default function NewsletterPage() {
+export default async function NewsletterPage() {
+  const usciti = await archivio()
   return (
     <>
       {/* Hero */}
@@ -54,7 +53,7 @@ export default function NewsletterPage() {
             }}
           >
             <span style={{ display: 'inline-block', width: 24, height: 1, background: 'var(--gold)' }} />
-            Newsletter settimanale
+            Newsletter mensile
           </p>
           <h1
             style={{
@@ -65,7 +64,7 @@ export default function NewsletterPage() {
               marginBottom: 20,
             }}
           >
-            Una partita.<br />Ogni martedì.
+            Il tennis di allora.<br />Una volta al mese.
           </h1>
           <p
             style={{
@@ -76,8 +75,8 @@ export default function NewsletterPage() {
               marginBottom: 32,
             }}
           >
-            Statistiche complete, video dal canale ufficiale e un estratto di Gianni Clerici
-            su una partita storica degli anni &#39;90. Nessuno spam. Disdici quando vuoi.
+            Il primo martedì di ogni mese: una grande partita del 1980–2002 con statistiche e video,
+            gli anniversari del mese e i compleanni dei protagonisti. Niente pubblicità, disiscrizione con un clic.
           </p>
           <NewsletterForm source="newsletter-page" />
           <p
@@ -89,7 +88,7 @@ export default function NewsletterPage() {
               letterSpacing: '0.04em',
             }}
           >
-            Gestita su Beehiiv · Gratuita per sempre nella fase 1 del progetto
+            Gratuita · Gli indirizzi restano sul nostro server e non vengono ceduti a nessuno
           </p>
         </div>
       </section>
@@ -106,24 +105,24 @@ export default function NewsletterPage() {
         >
           {[
             {
-              icon: '📊',
-              title: 'Statistiche complete',
-              body: 'Ace, doppi falli, percentuali di prima, palle break salvate. Tutto dal dataset Sackmann.',
-            },
-            {
               icon: '▶',
-              title: 'Video storico',
-              body: 'Quando disponibile, il match integrale dal canale YouTube ufficiale dello Slam.',
-            },
-            {
-              icon: '✒',
-              title: 'La voce di Clerici',
-              body: 'Un estratto dalla cronaca di Gianni Clerici con link all\'articolo originale.',
+              title: 'La partita del mese',
+              body: 'Una grande partita, spesso nell’anniversario: punteggio, statistiche e, quando c’è, il video dal canale ufficiale dello Slam.',
             },
             {
               icon: '📅',
-              title: 'Ogni martedì',
-              body: 'Un\'edizione a settimana. Non ti sommergiamo — vogliamo che tu la legga davvero.',
+              title: 'Accadde in questo mese',
+              body: 'Le finali giocate nello stesso mese negli anni dell’archivio, con quanti anni sono passati.',
+            },
+            {
+              icon: '📊',
+              title: 'Il numero del mese',
+              body: 'Un primato dell’archivio: ace, durate, palle break, sorprese di classifica. Dati del dataset Sackmann.',
+            },
+            {
+              icon: '✒',
+              title: 'Compleanni e novità',
+              body: 'I protagonisti nati in quel mese e quello che è arrivato sul sito: nuovi video, nuove foto, nuove schede.',
             },
           ].map(({ icon, title, body }) => (
             <div
@@ -179,47 +178,53 @@ export default function NewsletterPage() {
             Archivio newsletter
           </h2>
 
-          <div style={{ display: 'flex', flexDirection: 'column', gap: 1 }}>
-            {PAST_EDITIONS.map((ed) => (
-              <div
-                key={ed.slug}
-                style={{
-                  display: 'flex',
-                  justifyContent: 'space-between',
-                  alignItems: 'center',
-                  padding: '16px 0',
-                  borderBottom: '1px solid rgba(var(--ink-rgb),0.06)',
-                  gap: 16,
-                }}
-              >
-                <div>
-                  <p style={{ fontFamily: "var(--font-sans)", fontSize: 11, color: 'var(--muted)', marginBottom: 4 }}>
-                    {ed.week}
-                  </p>
-                  <p style={{ fontFamily: "var(--font-serif)", fontSize: 16, color: 'var(--ink)', marginBottom: 2 }}>
-                    {ed.title}
-                  </p>
-                  <p style={{ fontFamily: "var(--font-sans)", fontSize: 13, color: 'var(--muted)', fontStyle: 'italic' }}>
-                    {ed.subtitle}
-                  </p>
-                </div>
-                <a
-                  href={`/partite/${ed.slug}`}
-                  style={{
-                    fontFamily: "var(--font-sans)",
-                    fontSize: 11,
-                    fontWeight: 500,
-                    color: 'var(--accent)',
-                    textDecoration: 'none',
-                    whiteSpace: 'nowrap',
-                    letterSpacing: '0.04em',
-                  }}
-                >
-                  Leggi →
-                </a>
-              </div>
-            ))}
-          </div>
+          {usciti.length === 0 ? (
+            <p style={{ fontFamily: "var(--font-sans)", fontSize: 14, color: 'var(--muted)' }}>
+              Il primo numero non è ancora uscito: qui troverai tutti i numeri inviati, leggibili anche sul sito.
+            </p>
+          ) : (
+            <div style={{ display: 'flex', flexDirection: 'column', gap: 1 }}>
+              {usciti.map((ed) => {
+                const [anno, mm] = String(ed.month).split('-').map((x) => parseInt(x, 10))
+                return (
+                  <div
+                    key={ed.month}
+                    style={{
+                      display: 'flex',
+                      justifyContent: 'space-between',
+                      alignItems: 'center',
+                      padding: '16px 0',
+                      borderBottom: '1px solid rgba(var(--ink-rgb),0.06)',
+                      gap: 16,
+                    }}
+                  >
+                    <div>
+                      <p style={{ fontFamily: "var(--font-sans)", fontSize: 11, color: 'var(--muted)', marginBottom: 4, textTransform: 'capitalize' }}>
+                        {MESI[mm - 1]} {anno}
+                      </p>
+                      <p style={{ fontFamily: "var(--font-serif)", fontSize: 16, color: 'var(--ink)' }}>
+                        {String(ed.subject).replace(/^Stopvolley · /, '')}
+                      </p>
+                    </div>
+                    <a
+                      href={`/newsletter/numero/${ed.month}`}
+                      style={{
+                        fontFamily: "var(--font-sans)",
+                        fontSize: 11,
+                        fontWeight: 500,
+                        color: 'var(--accent)',
+                        textDecoration: 'none',
+                        whiteSpace: 'nowrap',
+                        letterSpacing: '0.04em',
+                      }}
+                    >
+                      Leggi →
+                    </a>
+                  </div>
+                )
+              })}
+            </div>
+          )}
         </div>
       </div>
     </>

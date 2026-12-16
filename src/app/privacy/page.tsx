@@ -75,10 +75,31 @@ export default function PrivacyPage() {
       </p>
       <p style={TESTO}>
         Non raccogliamo nome, email o altri dati identificativi tramite le
-        statistiche. L&apos;email che eventualmente lasci nel modulo newsletter
-        viene trattata separatamente dal fornitore del servizio di invio, per la
-        sola finalità di ricevere la newsletter, ed è cancellabile in ogni momento
-        dal link di disiscrizione.
+        statistiche.
+      </p>
+
+      <h2 style={TITOLO}>Newsletter</h2>
+      <p style={TESTO}>
+        Se ti iscrivi alla newsletter mensile conserviamo il tuo indirizzo email,
+        la data e il testo del consenso che hai dato e lo stato dell&apos;iscrizione.
+        L&apos;elenco degli iscritti resta nel database di Stopvolley e non viene
+        ceduto né venduto a nessuno. L&apos;iscrizione vale solo dopo che hai
+        confermato dal link che ti mandiamo per email; le richieste mai confermate
+        vengono cancellate dopo 30 giorni.
+      </p>
+      <p style={TESTO}>
+        Per spedire le email usiamo Brevo, società francese, che agisce
+        come responsabile del trattamento e conserva i dati su server
+        nell&apos;Unione Europea: riceve il tuo indirizzo solo per recapitare ogni
+        singola email. Alcuni fornitori tecnici di Brevo hanno sede fuori
+        dall&apos;Unione Europea; i trasferimenti sono coperti dalle clausole
+        contrattuali standard previste dal GDPR.
+      </p>
+      <p style={TESTO}>
+        Puoi disiscriverti in ogni momento dal link in fondo a ogni email. Dopo la
+        disiscrizione l&apos;indirizzo resta registrato solo come «disiscritto», per
+        non scriverti di nuovo per errore; se vuoi che venga cancellato del tutto,
+        scrivici.
       </p>
 
       <h2 style={TITOLO}>Cookie e consenso</h2>

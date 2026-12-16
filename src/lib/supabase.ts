@@ -3,7 +3,7 @@ import type { Match, Player, Tournament, Ranking, Comment, UserRole } from './ty
 
 let _db: ReturnType<typeof postgres> | null = null
 
-function getDb() {
+export function getDb() {
   if (_db) return _db
   const url = process.env.DATABASE_URL
   if (!url) throw new Error('DATABASE_URL non configurata — aggiungi DATABASE_URL a .env.local')
