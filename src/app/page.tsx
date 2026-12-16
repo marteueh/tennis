@@ -245,7 +245,9 @@ export default async function HomePage() {
           style={{
             display: 'grid',
             gridTemplateColumns: 'repeat(auto-fill, minmax(min(280px, 100%), 1fr))',
-            gridAutoRows: '1fr',
+            // altezza dal contenuto: con '1fr' ogni riga prendeva l'altezza
+            // della scheda grande e le card piccole restavano mezze vuote
+            gridAutoRows: 'auto',
             gap: 16,
           }}
         >
