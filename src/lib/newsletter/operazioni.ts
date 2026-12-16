@@ -14,7 +14,7 @@
 import { randomBytes } from 'node:crypto'
 import { getDb } from '@/lib/supabase'
 import { PUBLIC_URL } from '@/lib/site'
-import { inviaEmail } from '@/lib/brevo'
+import { inviaEmail, brevoConfigurato, BrevoNonConfigurato } from '@/lib/brevo'
 import { generaContenuto, oggettoNumero, MESI, type Contenuto } from './contenuti'
 import { renderHtml, renderText, type Numero } from './render'
 
@@ -59,6 +59,8 @@ export const linkDisiscrizione = (token: string) => `${PUBLIC_URL}/newsletter/di
  */
 export async function richiediIscrizione(emailGrezza: string, fonte: string) {
   const email = emailGrezza.trim().toLowerCase()
+  // senza servizio d'invio non si registra nulla: l'indirizzo resterebbe in sospeso
+  if (!brevoConfigurato()) throw new BrevoNonConfigurato('Brevo non configurato')
   const db = getDb()
   const [esistente] = await db`SELECT * FROM newsletter_subscribers WHERE email = ${email}`
 
