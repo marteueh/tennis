@@ -27,7 +27,7 @@ export async function generateMetadata({
   return {
     title: `${name} ${anno} — Tabellone completo`,
     alternates: { canonical: `/tornei/${slug}/${anno}` },
-    description: `Tutte le partite del ${name} ${anno}. Tabellone completo con statistiche.`,
+    description: `${name} ${anno}: il tabellone completo dal primo turno alla finale, con risultati, statistiche e video.`,
   }
 }
 

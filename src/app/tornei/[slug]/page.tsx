@@ -108,7 +108,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return {
     title: `${name} — Storico 1980–2002`,
     alternates: { canonical: `/tornei/${tournament.slug}` },
-    description: `Tutte le partite del ${name} dal 1980 al 2002. Statistiche, video e cronache.`,
+    description: `${name} dal 1980 al 2002: tutte le edizioni con il tabellone completo, risultati, statistiche e video.`,
     openGraph: {
       title: name,
       images: [{ url: `/api/og?${ogParams}`, width: 1200, height: 630, alt: name }],

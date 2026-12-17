@@ -11,9 +11,10 @@ import type { Match } from '@/lib/types'
 
 export const metadata: Metadata = {
   alternates: { canonical: '/' },
-  title: "Stopvolley — Archivio del tennis 1980-2002: statistiche, video e racconto",
+  // absolute: senza il suffisso "| Stopvolley" del modello, che qui sarebbe ripetuto
+  title: { absolute: "Stopvolley — archivio del tennis 1980–2002: partite, statistiche e video" },
   description:
-    "Archivio del tennis 1980-2002: le partite degli Slam con statistiche complete, video storici e il racconto di ogni incontro.",
+    "Stopvolley è l'archivio del tennis 1980–2002: tutte le partite degli Slam con risultati e statistiche, i video storici e le schede dei protagonisti.",
 }
 
 // Mock data per fase di sviluppo (sostituito da Supabase in produzione)

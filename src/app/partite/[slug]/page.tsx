@@ -59,6 +59,18 @@ async function getMatch(slug: string): Promise<Match | null> {
   }
 }
 
+/** Descrizione per i motori: dice solo ciò che la scheda contiene davvero. */
+function descrizionePartita(m: Match, winner: string, loser: string, tourn: string): string {
+  const turno = ROUND_LABELS[m.round] ?? m.round
+  const contenuti = [
+    m.w_ace != null ? 'statistiche della partita' : 'risultato',
+    m.youtube_tommasi_id ? 'video con la telecronaca di Tommasi e Clerici' : m.youtube_video_id ? 'video' : '',
+    'schede dei due giocatori',
+  ].filter(Boolean)
+  const elenco = contenuti.length > 1 ? `${contenuti.slice(0, -1).join(', ')} e ${contenuti.at(-1)}` : contenuti[0]
+  return `${turno} ${tourn} ${m.year}: ${winner} batte ${loser}${m.score ? ` ${m.score}` : ''}. ${elenco[0].toUpperCase()}${elenco.slice(1)}.`
+}
+
 export async function generateMetadata({
   params,
 }: {
@@ -86,7 +98,7 @@ export async function generateMetadata({
   return {
     title,
     alternates: { canonical: `/partite/${match.slug}` },
-    description: `Statistiche complete, video e la cronaca di Gianni Clerici del ${ROUND_LABELS[match.round] ?? match.round} ${tourn} ${match.year} tra ${winner} e ${loser}.`,
+    description: descrizionePartita(match, winner, loser, tourn),
     openGraph: {
       title,
       type: 'article',

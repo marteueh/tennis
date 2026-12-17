@@ -11,6 +11,7 @@ import { TrackPlayerView } from '@/components/ViewTrackers'
 import { getPlayerBySlug, getMatchesByPlayer, getCulturalImpactsForPlayer } from '@/lib/supabase'
 import type { Player, Match, CulturalImpact } from '@/lib/types'
 import { playerFullName, formatDuration } from '@/lib/utils'
+import { nomePaese } from '@/lib/paesi'
 
 // Dati mock
 const MOCK_PLAYER: Player = {
@@ -62,6 +63,17 @@ async function getData(slug: string): Promise<{ player: Player; matches: Match[]
   }
 }
 
+/** Descrizione per i motori: solo fatti presenti in pagina, entro ~160 caratteri. */
+function descrizioneGiocatore(p: Player, name: string): string {
+  const chi = [nomePaese(p.country_code), p.birth_date ? String(new Date(p.birth_date).getFullYear()) : '']
+    .filter(Boolean).join(', ')
+  const titoli = [
+    p.grand_slams > 0 ? `${p.grand_slams} ${p.grand_slams === 1 ? 'titolo' : 'titoli'} dello Slam` : '',
+    p.atp_peak_rank ? `n. ${p.atp_peak_rank} del ranking ATP` : '',
+  ].filter(Boolean).join(', ')
+  return `${name}${chi ? ` (${chi})` : ''}${titoli ? `: ${titoli}` : ''}. Tutte le sue partite negli Slam 1980–2002, con risultati e statistiche.`
+}
+
 export async function generateMetadata({
   params,
 }: {
@@ -81,7 +93,7 @@ export async function generateMetadata({
   return {
     title: `${name} — statistiche di carriera ${player.active_from ?? ''}–${player.active_to ?? ''}`,
     alternates: { canonical: `/giocatori/${player.slug}` },
-    description: `Statistiche di carriera, partite e la voce di Gianni Clerici su ${name}.`,
+    description: descrizioneGiocatore(player, name),
     openGraph: {
       title: name,
       images: [{ url: `/api/og?${ogParams}`, width: 1200, height: 630, alt: name }],

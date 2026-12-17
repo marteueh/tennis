@@ -47,11 +47,11 @@ dataLayer.push({ event: 'consent_state', consentState: acConsent || 'pending' })
 
 export const metadata: Metadata = {
   title: {
-    default: "Stopvolley — Archivio del tennis 1980-2002: statistiche, video e racconto",
+    default: "Stopvolley — archivio del tennis 1980–2002: partite, statistiche e video",
     template: '%s | Stopvolley',
   },
   description:
-    "Stopvolley è l'archivio del tennis 1980-2002: le partite degli Slam con statistiche, video storici e il racconto di ogni incontro.",
+    "Stopvolley è l'archivio del tennis 1980–2002: tutte le partite degli Slam con risultati e statistiche, i video storici e le schede dei protagonisti.",
   metadataBase: new URL(SITE_URL),
   openGraph: {
     siteName: 'Stopvolley',
