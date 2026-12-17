@@ -38,6 +38,7 @@ export default async function SignInPage({ searchParams }: Props) {
         }}>
           {error === 'Verification' ? 'Il link è scaduto o è già stato usato. Richiedine uno nuovo.' :
            error === 'Configuration' ? 'Servizio email non disponibile. Riprova più tardi.' :
+           error === 'EmailSignin' ? 'Non siamo riusciti a inviare il link. Se ne hai appena chiesto uno, controlla la posta (anche Spam e Promozioni) o riprova tra un’ora.' :
            'Si è verificato un errore. Riprova.'}
         </div>
       )}

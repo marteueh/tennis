@@ -1,5 +1,5 @@
 import NextAuth from 'next-auth'
-import Nodemailer from 'next-auth/providers/nodemailer'
+import { inviaLinkAccesso } from '@/lib/email-accesso'
 import PostgresAdapter from '@auth/pg-adapter'
 import { Pool } from 'pg'
 
@@ -10,16 +10,16 @@ export const { handlers, signIn, signOut, auth } = NextAuth({
   session: { strategy: 'database' },
   trustHost: true,
   providers: [
-    Nodemailer({
-      server: {
-        host: process.env.SMTP_HOST,
-        port: Number(process.env.SMTP_PORT ?? 587),
-        auth: process.env.SMTP_USER
-          ? { user: process.env.SMTP_USER, pass: process.env.SMTP_PASSWORD }
-          : undefined,
-      },
-      from: process.env.EMAIL_FROM,
-    }),
+    // Accesso con link via email, spedito con Brevo (lib/email-accesso.ts).
+    // L'id resta 'nodemailer' perché la pagina di accesso chiama signIn('nodemailer').
+    {
+      id: 'nodemailer',
+      type: 'email',
+      name: 'Email',
+      maxAge: 24 * 60 * 60,
+      sendVerificationRequest: ({ identifier, url, request }) =>
+        inviaLinkAccesso({ email: identifier, url, request }),
+    },
   ],
   pages: {
     signIn: '/auth/signin',
