@@ -1,6 +1,6 @@
 # Attivare il tracciamento delle visite — Stopvolley
 
-Stato al 15 agosto 2026: il codice sul sito è **pronto e in produzione**, ma la
+Stato al 17 dicembre 2026 (tag Clerici tolto: i link non ci sono più): il codice sul sito è **pronto e in produzione**, ma la
 misurazione è **spenta**, perché `NEXT_PUBLIC_GTM_ID` contiene ancora il
 segnaposto `GTM-XXXXXXX`. Finché resta così il sito non carica nulla di Google
 e non raccoglie niente — comportamento voluto, non un guasto.
@@ -18,20 +18,23 @@ importare la configurazione già scritta, accendere l'ID.
 4. **Flusso di dati** → Web → URL del sito → nome flusso `Stopvolley Web`
 5. Copiare il **Measurement ID**, formato `G-XXXXXXXXXX`
 
-> **Quale URL.** Oggi il sito risponde su
-> `https://tennis.customerserver083004.eurhosting.net`. Se il dominio
-> `stopvolley.it` verrà collegato (è libero, verificato via RDAP il
-> 15/08/2026), conviene creare il flusso **direttamente sul dominio finale** e
-> rimandare l'accensione: cambiare l'URL del flusso dopo aver raccolto dati
-> spezza in due lo storico.
+> **Quale URL.** `https://stopvolley.it` (collegato dal 16/12/2026). Il
+> container si carica solo su `stopvolley.it` e `www.stopvolley.it`: il sito
+> di prova Eurhosting e le copie locali non mandano dati (controllo su
+> `location.hostname` in `src/app/layout.tsx`).
 
 Nella stessa schermata del flusso, sotto **Impostazioni tag**:
 
 - *Conservazione dei dati* → **14 mesi** (il massimo per la versione gratuita)
 - *Segnali di Google* → **disattivati** (non servono: non facciamo remarketing,
   e attivarli allarga l'informativa privacy a dati pubblicitari)
-- *Definisci eventi chiave* → segnare come chiave: `sign_up`, `video_start`,
-  `select_content`
+- *Definisci eventi chiave* → segnare come chiave: `sign_up`, `video_start`
+- *Misurazione avanzata* (ingranaggio nel flusso) → **Visualizzazioni di
+  pagina → Impostazioni avanzate → disattivare «Cambi di pagina in base agli
+  eventi della cronologia del browser»**: le navigazioni interne le manda già
+  il sito (`page_view_spa`), lasciarla accesa conta due volte ogni pagina.
+  Disattivare anche **Ricerca sul sito**: la ricerca giocatori la manda il
+  sito come evento `search`.
 
 ## 2. Creare il container GTM e importare la configurazione (5 minuti)
 
@@ -58,12 +61,11 @@ Nella stessa schermata del flusso, sotto **Impostazioni tag**:
 | GA4 - Page View SPA | `page_view` | navigazione interna senza ricaricare (App Router) |
 | GA4 - Newsletter Signup | `sign_up` | iscrizione riuscita alla newsletter |
 | GA4 - Video Play | `video_start` | avvio di un video YouTube su una scheda partita |
-| GA4 - Clerici Click | `select_content` | click su un link ad articolo Clerici |
 | GA4 - Match View | `view_item` | apertura di una scheda partita |
 | GA4 - Player View | `view_item` | apertura di una scheda giocatore |
 | GA4 - Search | `search` | ricerca giocatori (`/giocatori?q=`) |
 
-Più 7 trigger su evento personalizzato e 13 variabili (12 dal dataLayer, 1
+Più 6 trigger su evento personalizzato e 13 variabili (12 dal dataLayer, 1
 costante con il Measurement ID).
 
 ## 3. Accendere l'ID sul sito (2 minuti)

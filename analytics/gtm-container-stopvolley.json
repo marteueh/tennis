@@ -21,218 +21,482 @@
    "tagManagerUrl": "https://tagmanager.google.com/"
   },
   "builtInVariable": [
-   { "accountId": "0", "containerId": "0", "type": "EVENT", "name": "Event" },
-   { "accountId": "0", "containerId": "0", "type": "PAGE_URL", "name": "Page URL" },
-   { "accountId": "0", "containerId": "0", "type": "PAGE_PATH", "name": "Page Path" },
-   { "accountId": "0", "containerId": "0", "type": "PAGE_HOSTNAME", "name": "Page Hostname" },
-   { "accountId": "0", "containerId": "0", "type": "REFERRER", "name": "Referrer" }
+   {
+    "accountId": "0",
+    "containerId": "0",
+    "type": "EVENT",
+    "name": "Event"
+   },
+   {
+    "accountId": "0",
+    "containerId": "0",
+    "type": "PAGE_URL",
+    "name": "Page URL"
+   },
+   {
+    "accountId": "0",
+    "containerId": "0",
+    "type": "PAGE_PATH",
+    "name": "Page Path"
+   },
+   {
+    "accountId": "0",
+    "containerId": "0",
+    "type": "PAGE_HOSTNAME",
+    "name": "Page Hostname"
+   },
+   {
+    "accountId": "0",
+    "containerId": "0",
+    "type": "REFERRER",
+    "name": "Referrer"
+   }
   ],
   "variable": [
    {
-    "accountId": "0", "containerId": "0", "variableId": "1",
+    "accountId": "0",
+    "containerId": "0",
+    "variableId": "1",
     "name": "CONST - GA4 Measurement ID",
     "type": "c",
     "parameter": [
-     { "type": "TEMPLATE", "key": "value", "value": "G-XXXXXXXXXX" }
+     {
+      "type": "TEMPLATE",
+      "key": "value",
+      "value": "G-NJTXETNBR8"
+     }
     ]
    },
    {
-    "accountId": "0", "containerId": "0", "variableId": "2",
-    "name": "DL - Match Slug", "type": "v",
+    "accountId": "0",
+    "containerId": "0",
+    "variableId": "2",
+    "name": "DL - Match Slug",
+    "type": "v",
     "parameter": [
-     { "type": "INTEGER", "key": "dataLayerVersion", "value": "2" },
-     { "type": "BOOLEAN", "key": "setDefaultValue", "value": "false" },
-     { "type": "TEMPLATE", "key": "name", "value": "matchSlug" }
+     {
+      "type": "INTEGER",
+      "key": "dataLayerVersion",
+      "value": "2"
+     },
+     {
+      "type": "BOOLEAN",
+      "key": "setDefaultValue",
+      "value": "false"
+     },
+     {
+      "type": "TEMPLATE",
+      "key": "name",
+      "value": "matchSlug"
+     }
     ]
    },
    {
-    "accountId": "0", "containerId": "0", "variableId": "3",
-    "name": "DL - Match Title", "type": "v",
+    "accountId": "0",
+    "containerId": "0",
+    "variableId": "3",
+    "name": "DL - Match Title",
+    "type": "v",
     "parameter": [
-     { "type": "INTEGER", "key": "dataLayerVersion", "value": "2" },
-     { "type": "BOOLEAN", "key": "setDefaultValue", "value": "false" },
-     { "type": "TEMPLATE", "key": "name", "value": "matchTitle" }
+     {
+      "type": "INTEGER",
+      "key": "dataLayerVersion",
+      "value": "2"
+     },
+     {
+      "type": "BOOLEAN",
+      "key": "setDefaultValue",
+      "value": "false"
+     },
+     {
+      "type": "TEMPLATE",
+      "key": "name",
+      "value": "matchTitle"
+     }
     ]
    },
    {
-    "accountId": "0", "containerId": "0", "variableId": "4",
-    "name": "DL - Tournament", "type": "v",
+    "accountId": "0",
+    "containerId": "0",
+    "variableId": "4",
+    "name": "DL - Tournament",
+    "type": "v",
     "parameter": [
-     { "type": "INTEGER", "key": "dataLayerVersion", "value": "2" },
-     { "type": "BOOLEAN", "key": "setDefaultValue", "value": "false" },
-     { "type": "TEMPLATE", "key": "name", "value": "tournamentName" }
+     {
+      "type": "INTEGER",
+      "key": "dataLayerVersion",
+      "value": "2"
+     },
+     {
+      "type": "BOOLEAN",
+      "key": "setDefaultValue",
+      "value": "false"
+     },
+     {
+      "type": "TEMPLATE",
+      "key": "name",
+      "value": "tournamentName"
+     }
     ]
    },
    {
-    "accountId": "0", "containerId": "0", "variableId": "5",
-    "name": "DL - Year", "type": "v",
+    "accountId": "0",
+    "containerId": "0",
+    "variableId": "5",
+    "name": "DL - Year",
+    "type": "v",
     "parameter": [
-     { "type": "INTEGER", "key": "dataLayerVersion", "value": "2" },
-     { "type": "BOOLEAN", "key": "setDefaultValue", "value": "false" },
-     { "type": "TEMPLATE", "key": "name", "value": "matchYear" }
+     {
+      "type": "INTEGER",
+      "key": "dataLayerVersion",
+      "value": "2"
+     },
+     {
+      "type": "BOOLEAN",
+      "key": "setDefaultValue",
+      "value": "false"
+     },
+     {
+      "type": "TEMPLATE",
+      "key": "name",
+      "value": "matchYear"
+     }
     ]
    },
    {
-    "accountId": "0", "containerId": "0", "variableId": "6",
-    "name": "DL - Player Name", "type": "v",
+    "accountId": "0",
+    "containerId": "0",
+    "variableId": "6",
+    "name": "DL - Player Name",
+    "type": "v",
     "parameter": [
-     { "type": "INTEGER", "key": "dataLayerVersion", "value": "2" },
-     { "type": "BOOLEAN", "key": "setDefaultValue", "value": "false" },
-     { "type": "TEMPLATE", "key": "name", "value": "playerName" }
+     {
+      "type": "INTEGER",
+      "key": "dataLayerVersion",
+      "value": "2"
+     },
+     {
+      "type": "BOOLEAN",
+      "key": "setDefaultValue",
+      "value": "false"
+     },
+     {
+      "type": "TEMPLATE",
+      "key": "name",
+      "value": "playerName"
+     }
     ]
    },
    {
-    "accountId": "0", "containerId": "0", "variableId": "7",
-    "name": "DL - Player Slug", "type": "v",
+    "accountId": "0",
+    "containerId": "0",
+    "variableId": "7",
+    "name": "DL - Player Slug",
+    "type": "v",
     "parameter": [
-     { "type": "INTEGER", "key": "dataLayerVersion", "value": "2" },
-     { "type": "BOOLEAN", "key": "setDefaultValue", "value": "false" },
-     { "type": "TEMPLATE", "key": "name", "value": "playerSlug" }
+     {
+      "type": "INTEGER",
+      "key": "dataLayerVersion",
+      "value": "2"
+     },
+     {
+      "type": "BOOLEAN",
+      "key": "setDefaultValue",
+      "value": "false"
+     },
+     {
+      "type": "TEMPLATE",
+      "key": "name",
+      "value": "playerSlug"
+     }
     ]
    },
    {
-    "accountId": "0", "containerId": "0", "variableId": "8",
-    "name": "DL - Video ID", "type": "v",
+    "accountId": "0",
+    "containerId": "0",
+    "variableId": "8",
+    "name": "DL - Video ID",
+    "type": "v",
     "parameter": [
-     { "type": "INTEGER", "key": "dataLayerVersion", "value": "2" },
-     { "type": "BOOLEAN", "key": "setDefaultValue", "value": "false" },
-     { "type": "TEMPLATE", "key": "name", "value": "videoId" }
+     {
+      "type": "INTEGER",
+      "key": "dataLayerVersion",
+      "value": "2"
+     },
+     {
+      "type": "BOOLEAN",
+      "key": "setDefaultValue",
+      "value": "false"
+     },
+     {
+      "type": "TEMPLATE",
+      "key": "name",
+      "value": "videoId"
+     }
     ]
    },
    {
-    "accountId": "0", "containerId": "0", "variableId": "9",
-    "name": "DL - Newsletter Source", "type": "v",
+    "accountId": "0",
+    "containerId": "0",
+    "variableId": "9",
+    "name": "DL - Newsletter Source",
+    "type": "v",
     "parameter": [
-     { "type": "INTEGER", "key": "dataLayerVersion", "value": "2" },
-     { "type": "BOOLEAN", "key": "setDefaultValue", "value": "false" },
-     { "type": "TEMPLATE", "key": "name", "value": "newsletterSource" }
+     {
+      "type": "INTEGER",
+      "key": "dataLayerVersion",
+      "value": "2"
+     },
+     {
+      "type": "BOOLEAN",
+      "key": "setDefaultValue",
+      "value": "false"
+     },
+     {
+      "type": "TEMPLATE",
+      "key": "name",
+      "value": "newsletterSource"
+     }
     ]
    },
    {
-    "accountId": "0", "containerId": "0", "variableId": "10",
-    "name": "DL - Search Query", "type": "v",
+    "accountId": "0",
+    "containerId": "0",
+    "variableId": "10",
+    "name": "DL - Search Query",
+    "type": "v",
     "parameter": [
-     { "type": "INTEGER", "key": "dataLayerVersion", "value": "2" },
-     { "type": "BOOLEAN", "key": "setDefaultValue", "value": "false" },
-     { "type": "TEMPLATE", "key": "name", "value": "searchQuery" }
+     {
+      "type": "INTEGER",
+      "key": "dataLayerVersion",
+      "value": "2"
+     },
+     {
+      "type": "BOOLEAN",
+      "key": "setDefaultValue",
+      "value": "false"
+     },
+     {
+      "type": "TEMPLATE",
+      "key": "name",
+      "value": "searchQuery"
+     }
     ]
    },
    {
-    "accountId": "0", "containerId": "0", "variableId": "11",
-    "name": "DL - Page Path SPA", "type": "v",
+    "accountId": "0",
+    "containerId": "0",
+    "variableId": "11",
+    "name": "DL - Page Path SPA",
+    "type": "v",
     "parameter": [
-     { "type": "INTEGER", "key": "dataLayerVersion", "value": "2" },
-     { "type": "BOOLEAN", "key": "setDefaultValue", "value": "false" },
-     { "type": "TEMPLATE", "key": "name", "value": "pagePath" }
+     {
+      "type": "INTEGER",
+      "key": "dataLayerVersion",
+      "value": "2"
+     },
+     {
+      "type": "BOOLEAN",
+      "key": "setDefaultValue",
+      "value": "false"
+     },
+     {
+      "type": "TEMPLATE",
+      "key": "name",
+      "value": "pagePath"
+     }
     ]
    },
    {
-    "accountId": "0", "containerId": "0", "variableId": "12",
-    "name": "DL - Page Title SPA", "type": "v",
+    "accountId": "0",
+    "containerId": "0",
+    "variableId": "12",
+    "name": "DL - Page Title SPA",
+    "type": "v",
     "parameter": [
-     { "type": "INTEGER", "key": "dataLayerVersion", "value": "2" },
-     { "type": "BOOLEAN", "key": "setDefaultValue", "value": "false" },
-     { "type": "TEMPLATE", "key": "name", "value": "pageTitle" }
+     {
+      "type": "INTEGER",
+      "key": "dataLayerVersion",
+      "value": "2"
+     },
+     {
+      "type": "BOOLEAN",
+      "key": "setDefaultValue",
+      "value": "false"
+     },
+     {
+      "type": "TEMPLATE",
+      "key": "name",
+      "value": "pageTitle"
+     }
     ]
    },
    {
-    "accountId": "0", "containerId": "0", "variableId": "13",
-    "name": "DL - Page Location SPA", "type": "v",
+    "accountId": "0",
+    "containerId": "0",
+    "variableId": "13",
+    "name": "DL - Page Location SPA",
+    "type": "v",
     "parameter": [
-     { "type": "INTEGER", "key": "dataLayerVersion", "value": "2" },
-     { "type": "BOOLEAN", "key": "setDefaultValue", "value": "false" },
-     { "type": "TEMPLATE", "key": "name", "value": "pageLocation" }
+     {
+      "type": "INTEGER",
+      "key": "dataLayerVersion",
+      "value": "2"
+     },
+     {
+      "type": "BOOLEAN",
+      "key": "setDefaultValue",
+      "value": "false"
+     },
+     {
+      "type": "TEMPLATE",
+      "key": "name",
+      "value": "pageLocation"
+     }
     ]
    }
   ],
   "trigger": [
    {
-    "accountId": "0", "containerId": "0", "triggerId": "20",
-    "name": "Trigger - Page View SPA", "type": "CUSTOM_EVENT",
+    "accountId": "0",
+    "containerId": "0",
+    "triggerId": "20",
+    "name": "Trigger - Page View SPA",
+    "type": "CUSTOM_EVENT",
     "customEventFilter": [
      {
       "type": "EQUALS",
       "parameter": [
-       { "type": "TEMPLATE", "key": "arg0", "value": "{{_event}}" },
-       { "type": "TEMPLATE", "key": "arg1", "value": "page_view_spa" }
+       {
+        "type": "TEMPLATE",
+        "key": "arg0",
+        "value": "{{_event}}"
+       },
+       {
+        "type": "TEMPLATE",
+        "key": "arg1",
+        "value": "page_view_spa"
+       }
       ]
      }
     ]
    },
    {
-    "accountId": "0", "containerId": "0", "triggerId": "21",
-    "name": "Trigger - Newsletter Signup", "type": "CUSTOM_EVENT",
+    "accountId": "0",
+    "containerId": "0",
+    "triggerId": "21",
+    "name": "Trigger - Newsletter Signup",
+    "type": "CUSTOM_EVENT",
     "customEventFilter": [
      {
       "type": "EQUALS",
       "parameter": [
-       { "type": "TEMPLATE", "key": "arg0", "value": "{{_event}}" },
-       { "type": "TEMPLATE", "key": "arg1", "value": "newsletter_signup" }
+       {
+        "type": "TEMPLATE",
+        "key": "arg0",
+        "value": "{{_event}}"
+       },
+       {
+        "type": "TEMPLATE",
+        "key": "arg1",
+        "value": "newsletter_signup"
+       }
       ]
      }
     ]
    },
    {
-    "accountId": "0", "containerId": "0", "triggerId": "22",
-    "name": "Trigger - Video Play", "type": "CUSTOM_EVENT",
+    "accountId": "0",
+    "containerId": "0",
+    "triggerId": "22",
+    "name": "Trigger - Video Play",
+    "type": "CUSTOM_EVENT",
     "customEventFilter": [
      {
       "type": "EQUALS",
       "parameter": [
-       { "type": "TEMPLATE", "key": "arg0", "value": "{{_event}}" },
-       { "type": "TEMPLATE", "key": "arg1", "value": "video_play" }
+       {
+        "type": "TEMPLATE",
+        "key": "arg0",
+        "value": "{{_event}}"
+       },
+       {
+        "type": "TEMPLATE",
+        "key": "arg1",
+        "value": "video_play"
+       }
       ]
      }
     ]
    },
    {
-    "accountId": "0", "containerId": "0", "triggerId": "23",
-    "name": "Trigger - Clerici Link Click", "type": "CUSTOM_EVENT",
+    "accountId": "0",
+    "containerId": "0",
+    "triggerId": "24",
+    "name": "Trigger - Match View",
+    "type": "CUSTOM_EVENT",
     "customEventFilter": [
      {
       "type": "EQUALS",
       "parameter": [
-       { "type": "TEMPLATE", "key": "arg0", "value": "{{_event}}" },
-       { "type": "TEMPLATE", "key": "arg1", "value": "clerici_link_click" }
+       {
+        "type": "TEMPLATE",
+        "key": "arg0",
+        "value": "{{_event}}"
+       },
+       {
+        "type": "TEMPLATE",
+        "key": "arg1",
+        "value": "match_view"
+       }
       ]
      }
     ]
    },
    {
-    "accountId": "0", "containerId": "0", "triggerId": "24",
-    "name": "Trigger - Match View", "type": "CUSTOM_EVENT",
+    "accountId": "0",
+    "containerId": "0",
+    "triggerId": "25",
+    "name": "Trigger - Player View",
+    "type": "CUSTOM_EVENT",
     "customEventFilter": [
      {
       "type": "EQUALS",
       "parameter": [
-       { "type": "TEMPLATE", "key": "arg0", "value": "{{_event}}" },
-       { "type": "TEMPLATE", "key": "arg1", "value": "match_view" }
+       {
+        "type": "TEMPLATE",
+        "key": "arg0",
+        "value": "{{_event}}"
+       },
+       {
+        "type": "TEMPLATE",
+        "key": "arg1",
+        "value": "player_view"
+       }
       ]
      }
     ]
    },
    {
-    "accountId": "0", "containerId": "0", "triggerId": "25",
-    "name": "Trigger - Player View", "type": "CUSTOM_EVENT",
+    "accountId": "0",
+    "containerId": "0",
+    "triggerId": "26",
+    "name": "Trigger - Search",
+    "type": "CUSTOM_EVENT",
     "customEventFilter": [
      {
       "type": "EQUALS",
       "parameter": [
-       { "type": "TEMPLATE", "key": "arg0", "value": "{{_event}}" },
-       { "type": "TEMPLATE", "key": "arg1", "value": "player_view" }
-      ]
-     }
-    ]
-   },
-   {
-    "accountId": "0", "containerId": "0", "triggerId": "26",
-    "name": "Trigger - Search", "type": "CUSTOM_EVENT",
-    "customEventFilter": [
-     {
-      "type": "EQUALS",
-      "parameter": [
-       { "type": "TEMPLATE", "key": "arg0", "value": "{{_event}}" },
-       { "type": "TEMPLATE", "key": "arg1", "value": "search_performed" }
+       {
+        "type": "TEMPLATE",
+        "key": "arg0",
+        "value": "{{_event}}"
+       },
+       {
+        "type": "TEMPLATE",
+        "key": "arg1",
+        "value": "search_performed"
+       }
       ]
      }
     ]
@@ -240,185 +504,483 @@
   ],
   "tag": [
    {
-    "accountId": "0", "containerId": "0", "tagId": "1",
-    "name": "GA4 - Google tag", "type": "googtag",
+    "accountId": "0",
+    "containerId": "0",
+    "tagId": "1",
+    "name": "GA4 - Google tag",
+    "type": "googtag",
     "parameter": [
-     { "type": "TEMPLATE", "key": "tagId", "value": "{{CONST - GA4 Measurement ID}}" }
+     {
+      "type": "TEMPLATE",
+      "key": "tagId",
+      "value": "{{CONST - GA4 Measurement ID}}"
+     }
     ],
-    "firingTriggerId": [ "2147479553" ],
+    "firingTriggerId": [
+     "2147479553"
+    ],
     "tagFiringOption": "ONCE_PER_EVENT",
-    "monitoringMetadata": { "type": "MAP" }
+    "monitoringMetadata": {
+     "type": "MAP"
+    }
    },
    {
-    "accountId": "0", "containerId": "0", "tagId": "2",
-    "name": "GA4 - Page View SPA", "type": "gaawe",
+    "accountId": "0",
+    "containerId": "0",
+    "tagId": "2",
+    "name": "GA4 - Page View SPA",
+    "type": "gaawe",
     "parameter": [
-     { "type": "BOOLEAN", "key": "sendEcommerceData", "value": "false" },
-     { "type": "TEMPLATE", "key": "eventName", "value": "page_view" },
      {
-      "type": "LIST", "key": "eventSettingsTable",
+      "type": "BOOLEAN",
+      "key": "sendEcommerceData",
+      "value": "false"
+     },
+     {
+      "type": "TEMPLATE",
+      "key": "eventName",
+      "value": "page_view"
+     },
+     {
+      "type": "LIST",
+      "key": "eventSettingsTable",
       "list": [
-       { "type": "MAP", "map": [
-        { "type": "TEMPLATE", "key": "parameter", "value": "page_location" },
-        { "type": "TEMPLATE", "key": "parameterValue", "value": "{{DL - Page Location SPA}}" } ] },
-       { "type": "MAP", "map": [
-        { "type": "TEMPLATE", "key": "parameter", "value": "page_path" },
-        { "type": "TEMPLATE", "key": "parameterValue", "value": "{{DL - Page Path SPA}}" } ] },
-       { "type": "MAP", "map": [
-        { "type": "TEMPLATE", "key": "parameter", "value": "page_title" },
-        { "type": "TEMPLATE", "key": "parameterValue", "value": "{{DL - Page Title SPA}}" } ] }
+       {
+        "type": "MAP",
+        "map": [
+         {
+          "type": "TEMPLATE",
+          "key": "parameter",
+          "value": "page_location"
+         },
+         {
+          "type": "TEMPLATE",
+          "key": "parameterValue",
+          "value": "{{DL - Page Location SPA}}"
+         }
+        ]
+       },
+       {
+        "type": "MAP",
+        "map": [
+         {
+          "type": "TEMPLATE",
+          "key": "parameter",
+          "value": "page_path"
+         },
+         {
+          "type": "TEMPLATE",
+          "key": "parameterValue",
+          "value": "{{DL - Page Path SPA}}"
+         }
+        ]
+       },
+       {
+        "type": "MAP",
+        "map": [
+         {
+          "type": "TEMPLATE",
+          "key": "parameter",
+          "value": "page_title"
+         },
+         {
+          "type": "TEMPLATE",
+          "key": "parameterValue",
+          "value": "{{DL - Page Title SPA}}"
+         }
+        ]
+       }
       ]
      },
-     { "type": "TAG_REFERENCE", "key": "measurementId", "value": "GA4 - Google tag" }
+     {
+      "type": "TEMPLATE",
+      "key": "measurementIdOverride",
+      "value": "{{CONST - GA4 Measurement ID}}"
+     }
     ],
-    "firingTriggerId": [ "20" ],
+    "firingTriggerId": [
+     "20"
+    ],
     "tagFiringOption": "ONCE_PER_EVENT"
    },
    {
-    "accountId": "0", "containerId": "0", "tagId": "3",
-    "name": "GA4 - Newsletter Signup", "type": "gaawe",
+    "accountId": "0",
+    "containerId": "0",
+    "tagId": "3",
+    "name": "GA4 - Newsletter Signup",
+    "type": "gaawe",
     "parameter": [
-     { "type": "BOOLEAN", "key": "sendEcommerceData", "value": "false" },
-     { "type": "TEMPLATE", "key": "eventName", "value": "sign_up" },
      {
-      "type": "LIST", "key": "eventSettingsTable",
+      "type": "BOOLEAN",
+      "key": "sendEcommerceData",
+      "value": "false"
+     },
+     {
+      "type": "TEMPLATE",
+      "key": "eventName",
+      "value": "sign_up"
+     },
+     {
+      "type": "LIST",
+      "key": "eventSettingsTable",
       "list": [
-       { "type": "MAP", "map": [
-        { "type": "TEMPLATE", "key": "parameter", "value": "method" },
-        { "type": "TEMPLATE", "key": "parameterValue", "value": "newsletter" } ] },
-       { "type": "MAP", "map": [
-        { "type": "TEMPLATE", "key": "parameter", "value": "source" },
-        { "type": "TEMPLATE", "key": "parameterValue", "value": "{{DL - Newsletter Source}}" } ] }
+       {
+        "type": "MAP",
+        "map": [
+         {
+          "type": "TEMPLATE",
+          "key": "parameter",
+          "value": "method"
+         },
+         {
+          "type": "TEMPLATE",
+          "key": "parameterValue",
+          "value": "newsletter"
+         }
+        ]
+       },
+       {
+        "type": "MAP",
+        "map": [
+         {
+          "type": "TEMPLATE",
+          "key": "parameter",
+          "value": "source"
+         },
+         {
+          "type": "TEMPLATE",
+          "key": "parameterValue",
+          "value": "{{DL - Newsletter Source}}"
+         }
+        ]
+       }
       ]
      },
-     { "type": "TAG_REFERENCE", "key": "measurementId", "value": "GA4 - Google tag" }
+     {
+      "type": "TEMPLATE",
+      "key": "measurementIdOverride",
+      "value": "{{CONST - GA4 Measurement ID}}"
+     }
     ],
-    "firingTriggerId": [ "21" ],
+    "firingTriggerId": [
+     "21"
+    ],
     "tagFiringOption": "ONCE_PER_EVENT"
    },
    {
-    "accountId": "0", "containerId": "0", "tagId": "4",
-    "name": "GA4 - Video Play", "type": "gaawe",
+    "accountId": "0",
+    "containerId": "0",
+    "tagId": "4",
+    "name": "GA4 - Video Play",
+    "type": "gaawe",
     "parameter": [
-     { "type": "BOOLEAN", "key": "sendEcommerceData", "value": "false" },
-     { "type": "TEMPLATE", "key": "eventName", "value": "video_start" },
      {
-      "type": "LIST", "key": "eventSettingsTable",
+      "type": "BOOLEAN",
+      "key": "sendEcommerceData",
+      "value": "false"
+     },
+     {
+      "type": "TEMPLATE",
+      "key": "eventName",
+      "value": "video_start"
+     },
+     {
+      "type": "LIST",
+      "key": "eventSettingsTable",
       "list": [
-       { "type": "MAP", "map": [
-        { "type": "TEMPLATE", "key": "parameter", "value": "video_id" },
-        { "type": "TEMPLATE", "key": "parameterValue", "value": "{{DL - Video ID}}" } ] },
-       { "type": "MAP", "map": [
-        { "type": "TEMPLATE", "key": "parameter", "value": "match_title" },
-        { "type": "TEMPLATE", "key": "parameterValue", "value": "{{DL - Match Title}}" } ] },
-       { "type": "MAP", "map": [
-        { "type": "TEMPLATE", "key": "parameter", "value": "tournament" },
-        { "type": "TEMPLATE", "key": "parameterValue", "value": "{{DL - Tournament}}" } ] },
-       { "type": "MAP", "map": [
-        { "type": "TEMPLATE", "key": "parameter", "value": "year" },
-        { "type": "TEMPLATE", "key": "parameterValue", "value": "{{DL - Year}}" } ] }
+       {
+        "type": "MAP",
+        "map": [
+         {
+          "type": "TEMPLATE",
+          "key": "parameter",
+          "value": "video_id"
+         },
+         {
+          "type": "TEMPLATE",
+          "key": "parameterValue",
+          "value": "{{DL - Video ID}}"
+         }
+        ]
+       },
+       {
+        "type": "MAP",
+        "map": [
+         {
+          "type": "TEMPLATE",
+          "key": "parameter",
+          "value": "match_title"
+         },
+         {
+          "type": "TEMPLATE",
+          "key": "parameterValue",
+          "value": "{{DL - Match Title}}"
+         }
+        ]
+       },
+       {
+        "type": "MAP",
+        "map": [
+         {
+          "type": "TEMPLATE",
+          "key": "parameter",
+          "value": "tournament"
+         },
+         {
+          "type": "TEMPLATE",
+          "key": "parameterValue",
+          "value": "{{DL - Tournament}}"
+         }
+        ]
+       },
+       {
+        "type": "MAP",
+        "map": [
+         {
+          "type": "TEMPLATE",
+          "key": "parameter",
+          "value": "year"
+         },
+         {
+          "type": "TEMPLATE",
+          "key": "parameterValue",
+          "value": "{{DL - Year}}"
+         }
+        ]
+       }
       ]
      },
-     { "type": "TAG_REFERENCE", "key": "measurementId", "value": "GA4 - Google tag" }
+     {
+      "type": "TEMPLATE",
+      "key": "measurementIdOverride",
+      "value": "{{CONST - GA4 Measurement ID}}"
+     }
     ],
-    "firingTriggerId": [ "22" ],
+    "firingTriggerId": [
+     "22"
+    ],
     "tagFiringOption": "ONCE_PER_EVENT"
    },
    {
-    "accountId": "0", "containerId": "0", "tagId": "5",
-    "name": "GA4 - Clerici Click", "type": "gaawe",
+    "accountId": "0",
+    "containerId": "0",
+    "tagId": "6",
+    "name": "GA4 - Match View",
+    "type": "gaawe",
     "parameter": [
-     { "type": "BOOLEAN", "key": "sendEcommerceData", "value": "false" },
-     { "type": "TEMPLATE", "key": "eventName", "value": "select_content" },
      {
-      "type": "LIST", "key": "eventSettingsTable",
+      "type": "BOOLEAN",
+      "key": "sendEcommerceData",
+      "value": "false"
+     },
+     {
+      "type": "TEMPLATE",
+      "key": "eventName",
+      "value": "view_item"
+     },
+     {
+      "type": "LIST",
+      "key": "eventSettingsTable",
       "list": [
-       { "type": "MAP", "map": [
-        { "type": "TEMPLATE", "key": "parameter", "value": "content_type" },
-        { "type": "TEMPLATE", "key": "parameterValue", "value": "clerici_article" } ] },
-       { "type": "MAP", "map": [
-        { "type": "TEMPLATE", "key": "parameter", "value": "item_id" },
-        { "type": "TEMPLATE", "key": "parameterValue", "value": "{{DL - Match Slug}}" } ] },
-       { "type": "MAP", "map": [
-        { "type": "TEMPLATE", "key": "parameter", "value": "item_name" },
-        { "type": "TEMPLATE", "key": "parameterValue", "value": "{{DL - Match Title}}" } ] }
+       {
+        "type": "MAP",
+        "map": [
+         {
+          "type": "TEMPLATE",
+          "key": "parameter",
+          "value": "item_id"
+         },
+         {
+          "type": "TEMPLATE",
+          "key": "parameterValue",
+          "value": "{{DL - Match Slug}}"
+         }
+        ]
+       },
+       {
+        "type": "MAP",
+        "map": [
+         {
+          "type": "TEMPLATE",
+          "key": "parameter",
+          "value": "item_name"
+         },
+         {
+          "type": "TEMPLATE",
+          "key": "parameterValue",
+          "value": "{{DL - Match Title}}"
+         }
+        ]
+       },
+       {
+        "type": "MAP",
+        "map": [
+         {
+          "type": "TEMPLATE",
+          "key": "parameter",
+          "value": "item_category"
+         },
+         {
+          "type": "TEMPLATE",
+          "key": "parameterValue",
+          "value": "{{DL - Tournament}}"
+         }
+        ]
+       },
+       {
+        "type": "MAP",
+        "map": [
+         {
+          "type": "TEMPLATE",
+          "key": "parameter",
+          "value": "item_category2"
+         },
+         {
+          "type": "TEMPLATE",
+          "key": "parameterValue",
+          "value": "{{DL - Year}}"
+         }
+        ]
+       }
       ]
      },
-     { "type": "TAG_REFERENCE", "key": "measurementId", "value": "GA4 - Google tag" }
+     {
+      "type": "TEMPLATE",
+      "key": "measurementIdOverride",
+      "value": "{{CONST - GA4 Measurement ID}}"
+     }
     ],
-    "firingTriggerId": [ "23" ],
+    "firingTriggerId": [
+     "24"
+    ],
     "tagFiringOption": "ONCE_PER_EVENT"
    },
    {
-    "accountId": "0", "containerId": "0", "tagId": "6",
-    "name": "GA4 - Match View", "type": "gaawe",
+    "accountId": "0",
+    "containerId": "0",
+    "tagId": "7",
+    "name": "GA4 - Player View",
+    "type": "gaawe",
     "parameter": [
-     { "type": "BOOLEAN", "key": "sendEcommerceData", "value": "false" },
-     { "type": "TEMPLATE", "key": "eventName", "value": "view_item" },
      {
-      "type": "LIST", "key": "eventSettingsTable",
+      "type": "BOOLEAN",
+      "key": "sendEcommerceData",
+      "value": "false"
+     },
+     {
+      "type": "TEMPLATE",
+      "key": "eventName",
+      "value": "view_item"
+     },
+     {
+      "type": "LIST",
+      "key": "eventSettingsTable",
       "list": [
-       { "type": "MAP", "map": [
-        { "type": "TEMPLATE", "key": "parameter", "value": "item_id" },
-        { "type": "TEMPLATE", "key": "parameterValue", "value": "{{DL - Match Slug}}" } ] },
-       { "type": "MAP", "map": [
-        { "type": "TEMPLATE", "key": "parameter", "value": "item_name" },
-        { "type": "TEMPLATE", "key": "parameterValue", "value": "{{DL - Match Title}}" } ] },
-       { "type": "MAP", "map": [
-        { "type": "TEMPLATE", "key": "parameter", "value": "item_category" },
-        { "type": "TEMPLATE", "key": "parameterValue", "value": "{{DL - Tournament}}" } ] },
-       { "type": "MAP", "map": [
-        { "type": "TEMPLATE", "key": "parameter", "value": "item_category2" },
-        { "type": "TEMPLATE", "key": "parameterValue", "value": "{{DL - Year}}" } ] }
+       {
+        "type": "MAP",
+        "map": [
+         {
+          "type": "TEMPLATE",
+          "key": "parameter",
+          "value": "item_id"
+         },
+         {
+          "type": "TEMPLATE",
+          "key": "parameterValue",
+          "value": "{{DL - Player Slug}}"
+         }
+        ]
+       },
+       {
+        "type": "MAP",
+        "map": [
+         {
+          "type": "TEMPLATE",
+          "key": "parameter",
+          "value": "item_name"
+         },
+         {
+          "type": "TEMPLATE",
+          "key": "parameterValue",
+          "value": "{{DL - Player Name}}"
+         }
+        ]
+       },
+       {
+        "type": "MAP",
+        "map": [
+         {
+          "type": "TEMPLATE",
+          "key": "parameter",
+          "value": "item_category"
+         },
+         {
+          "type": "TEMPLATE",
+          "key": "parameterValue",
+          "value": "player_profile"
+         }
+        ]
+       }
       ]
      },
-     { "type": "TAG_REFERENCE", "key": "measurementId", "value": "GA4 - Google tag" }
+     {
+      "type": "TEMPLATE",
+      "key": "measurementIdOverride",
+      "value": "{{CONST - GA4 Measurement ID}}"
+     }
     ],
-    "firingTriggerId": [ "24" ],
+    "firingTriggerId": [
+     "25"
+    ],
     "tagFiringOption": "ONCE_PER_EVENT"
    },
    {
-    "accountId": "0", "containerId": "0", "tagId": "7",
-    "name": "GA4 - Player View", "type": "gaawe",
+    "accountId": "0",
+    "containerId": "0",
+    "tagId": "8",
+    "name": "GA4 - Search",
+    "type": "gaawe",
     "parameter": [
-     { "type": "BOOLEAN", "key": "sendEcommerceData", "value": "false" },
-     { "type": "TEMPLATE", "key": "eventName", "value": "view_item" },
      {
-      "type": "LIST", "key": "eventSettingsTable",
+      "type": "BOOLEAN",
+      "key": "sendEcommerceData",
+      "value": "false"
+     },
+     {
+      "type": "TEMPLATE",
+      "key": "eventName",
+      "value": "search"
+     },
+     {
+      "type": "LIST",
+      "key": "eventSettingsTable",
       "list": [
-       { "type": "MAP", "map": [
-        { "type": "TEMPLATE", "key": "parameter", "value": "item_id" },
-        { "type": "TEMPLATE", "key": "parameterValue", "value": "{{DL - Player Slug}}" } ] },
-       { "type": "MAP", "map": [
-        { "type": "TEMPLATE", "key": "parameter", "value": "item_name" },
-        { "type": "TEMPLATE", "key": "parameterValue", "value": "{{DL - Player Name}}" } ] },
-       { "type": "MAP", "map": [
-        { "type": "TEMPLATE", "key": "parameter", "value": "item_category" },
-        { "type": "TEMPLATE", "key": "parameterValue", "value": "player_profile" } ] }
+       {
+        "type": "MAP",
+        "map": [
+         {
+          "type": "TEMPLATE",
+          "key": "parameter",
+          "value": "search_term"
+         },
+         {
+          "type": "TEMPLATE",
+          "key": "parameterValue",
+          "value": "{{DL - Search Query}}"
+         }
+        ]
+       }
       ]
      },
-     { "type": "TAG_REFERENCE", "key": "measurementId", "value": "GA4 - Google tag" }
-    ],
-    "firingTriggerId": [ "25" ],
-    "tagFiringOption": "ONCE_PER_EVENT"
-   },
-   {
-    "accountId": "0", "containerId": "0", "tagId": "8",
-    "name": "GA4 - Search", "type": "gaawe",
-    "parameter": [
-     { "type": "BOOLEAN", "key": "sendEcommerceData", "value": "false" },
-     { "type": "TEMPLATE", "key": "eventName", "value": "search" },
      {
-      "type": "LIST", "key": "eventSettingsTable",
-      "list": [
-       { "type": "MAP", "map": [
-        { "type": "TEMPLATE", "key": "parameter", "value": "search_term" },
-        { "type": "TEMPLATE", "key": "parameterValue", "value": "{{DL - Search Query}}" } ] }
-      ]
-     },
-     { "type": "TAG_REFERENCE", "key": "measurementId", "value": "GA4 - Google tag" }
+      "type": "TEMPLATE",
+      "key": "measurementIdOverride",
+      "value": "{{CONST - GA4 Measurement ID}}"
+     }
     ],
-    "firingTriggerId": [ "26" ],
+    "firingTriggerId": [
+     "26"
+    ],
     "tagFiringOption": "ONCE_PER_EVENT"
    }
   ],
