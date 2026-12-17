@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { ResetConsent } from '@/components/ResetConsent'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/privacy' },
   title: 'Privacy e cookie',
   description:
     'Che cosa misura Stopvolley, con quali strumenti, per quanto tempo e come revocare il consenso.',

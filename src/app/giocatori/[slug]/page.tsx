@@ -1,4 +1,6 @@
 import type { Metadata } from 'next'
+import { JsonLd } from '@/components/JsonLd'
+import { schedaGiocatore } from '@/lib/jsonld'
 import Image from 'next/image'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
@@ -77,7 +79,8 @@ export async function generateMetadata({
   })
 
   return {
-    title: `${name} — Career stats ${player.active_from ?? ''}–${player.active_to ?? ''}`,
+    title: `${name} — statistiche di carriera ${player.active_from ?? ''}–${player.active_to ?? ''}`,
+    alternates: { canonical: `/giocatori/${player.slug}` },
     description: `Statistiche di carriera, partite e la voce di Gianni Clerici su ${name}.`,
     openGraph: {
       title: name,
@@ -135,6 +138,7 @@ export default async function GiocatorePage({
     <div className="max-w-7xl mx-auto px-6 py-12">
 
       <TrackPlayerView name={playerFullName(player)} slug={player.slug} />
+      <JsonLd nodi={schedaGiocatore(player)} />
 
       {/* Breadcrumb */}
       <nav style={{ marginBottom: 32, display: 'flex', gap: 8, alignItems: 'center' }}>

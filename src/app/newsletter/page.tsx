@@ -7,6 +7,7 @@ import { MESI } from '@/lib/newsletter/contenuti'
 export const dynamic = 'force-dynamic'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/newsletter' },
   title: 'Newsletter — Una volta al mese',
   description:
     'La newsletter mensile di Stopvolley: la partita del mese, gli anniversari, il numero del mese e i compleanni dei protagonisti del tennis 1980-2002.',

@@ -1,4 +1,6 @@
 import type { Metadata } from 'next'
+import { JsonLd } from '@/components/JsonLd'
+import { schedaSito } from '@/lib/jsonld'
 import Link from 'next/link'
 import { ScoreCard } from '@/components/ScoreCard'
 import { SectionDivider } from '@/components/SectionDivider'
@@ -8,6 +10,7 @@ import { getFeaturedMatches } from '@/lib/supabase'
 import type { Match } from '@/lib/types'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/' },
   title: "Stopvolley — Archivio del tennis 1980-2002: statistiche, video e racconto",
   description:
     "Archivio del tennis 1980-2002: le partite degli Slam con statistiche complete, video storici e il racconto di ogni incontro.",
@@ -61,6 +64,7 @@ export default async function HomePage() {
 
   return (
     <>
+      <JsonLd nodi={schedaSito()} />
       {/* ── HERO ──────────────────────────────────────────────── */}
       <section
         style={{

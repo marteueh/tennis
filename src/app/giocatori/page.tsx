@@ -6,6 +6,7 @@ import { nomePaese } from '@/lib/paesi'
 import type { Player } from '@/lib/types'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/giocatori' },
   title: 'Giocatori — Career stats 1980–2002',
   description: 'Profili e statistiche di carriera dei protagonisti del tennis 1980–2002.',
 }

@@ -1,4 +1,6 @@
 import type { Metadata } from 'next'
+import { JsonLd } from '@/components/JsonLd'
+import { schedaTorneo } from '@/lib/jsonld'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { getTournamentBySlug, getTournamentYears, getCulturalImpactsForTournament } from '@/lib/supabase'
@@ -105,6 +107,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   })
   return {
     title: `${name} — Storico 1980–2002`,
+    alternates: { canonical: `/tornei/${tournament.slug}` },
     description: `Tutte le partite del ${name} dal 1980 al 2002. Statistiche, video e cronache.`,
     openGraph: {
       title: name,
@@ -132,6 +135,7 @@ export default async function TorneoPage({ params }: { params: Promise<{ slug: s
 
   return (
     <div className="max-w-7xl mx-auto px-6 py-12">
+      <JsonLd nodi={schedaTorneo(tournament)} />
       <nav style={{ marginBottom: 32, display: 'flex', gap: 8, alignItems: 'center' }}>
         <Link href="/tornei" style={{ fontFamily: "var(--font-sans)", fontSize: 12, color: 'var(--muted)', textDecoration: 'none' }}>Tornei</Link>
         <span style={{ color: 'rgba(var(--ink-rgb),0.2)', fontSize: 12 }}>›</span>

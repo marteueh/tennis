@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { SectionDivider } from '@/components/SectionDivider'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/la-voce-narrante' },
   title: 'Le Voci Narranti — Gianni Clerici e Rino Tommasi',
   description:
     'Gianni Clerici e Rino Tommasi, voci storiche del tennis italiano. Bibliografia di Clerici, libri di tennis essenziali e ascolto delle telecronache disponibili.',

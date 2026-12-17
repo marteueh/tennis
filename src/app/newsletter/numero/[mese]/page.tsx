@@ -16,7 +16,7 @@ async function numeroUscito(mese: string) {
 export async function generateMetadata({ params }: { params: Promise<{ mese: string }> }): Promise<Metadata> {
   const { mese } = await params
   const n = await numeroUscito(mese)
-  return n ? { title: n.subject, description: `La newsletter di Stopvolley di ${n.content.meseNome} ${n.content.anno}.` } : {}
+  return n ? { title: n.subject, alternates: { canonical: `/newsletter/numero/${mese}` }, description: `La newsletter di Stopvolley di ${n.content.meseNome} ${n.content.anno}.` } : {}
 }
 
 export default async function NumeroNewsletter({ params }: { params: Promise<{ mese: string }> }) {

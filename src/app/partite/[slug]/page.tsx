@@ -17,6 +17,8 @@ import type { CulturalImpact, Comment } from '@/lib/types'
 import { ROUND_LABELS, SURFACE_LABELS } from '@/lib/types'
 import { formatScore, formatDuration, playerFullName } from '@/lib/utils'
 import type { Match } from '@/lib/types'
+import { JsonLd } from '@/components/JsonLd'
+import { schedaPartita } from '@/lib/jsonld'
 
 // Mock match per sviluppo
 const MOCK_MATCH: Match = {
@@ -83,6 +85,7 @@ export async function generateMetadata({
 
   return {
     title,
+    alternates: { canonical: `/partite/${match.slug}` },
     description: `Statistiche complete, video e la cronaca di Gianni Clerici del ${ROUND_LABELS[match.round] ?? match.round} ${tourn} ${match.year} tra ${winner} e ${loser}.`,
     openGraph: {
       title,
@@ -134,6 +137,7 @@ export default async function PartitaPage({
 
   return (
     <article className="max-w-7xl mx-auto px-6 py-12">
+      <JsonLd nodi={schedaPartita(match)} />
 
       <TrackMatchView
         slug={match.slug}
@@ -513,7 +517,8 @@ export default async function PartitaPage({
                 { label: 'Anno',       value: String(match.year) },
                 { label: 'Turno',      value: ROUND_LABELS[match.round] ?? match.round },
                 { label: 'Superficie', value: match.surface ? (SURFACE_LABELS[match.surface] ?? match.surface) : '–' },
-                { label: 'Data',       value: match.match_date ? new Date(match.match_date).toLocaleDateString('it-IT', { day: 'numeric', month: 'long', year: 'numeric' }) : '–' },
+                // match_date nel dataset Sackmann è la data d'inizio del torneo, non della partita
+                { label: 'Inizio torneo', value: match.match_date ? new Date(match.match_date).toLocaleDateString('it-IT', { day: 'numeric', month: 'long', year: 'numeric' }) : '–' },
                 { label: 'Durata',     value: formatDuration(match.duration_min) },
                 { label: 'Score',      value: match.score },
               ].map(({ label, value }) => (

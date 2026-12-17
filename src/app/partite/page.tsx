@@ -6,6 +6,7 @@ import type { Match } from '@/lib/types'
 import { SURFACE_LABELS, ROUND_LABELS } from '@/lib/types'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/partite' },
   title: 'Partite — Archivio Grandi Slam 1980–2002',
   description: 'Tutte le partite dei Grandi Slam ATP dal 1980 al 2002. Filtra per anno, torneo, superficie e turno.',
 }

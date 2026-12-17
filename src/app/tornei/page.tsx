@@ -5,6 +5,7 @@ import type { Tournament } from '@/lib/types'
 import { SURFACE_LABELS } from '@/lib/types'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/tornei' },
   title: 'Tornei — Archivio 1980-2002',
   description: 'I Grandi Slam e i principali tornei del circuito ATP dal 1980 al 2002.',
 }
