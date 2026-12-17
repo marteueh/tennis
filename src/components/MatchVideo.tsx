@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 import { trackVideoPlay } from '@/lib/analytics'
 
 interface MatchVideoProps {
@@ -22,11 +22,17 @@ export function MatchVideo({
 
   const activeVideoId = version === 'tommasi' && tommasiVideoId ? tommasiVideoId : videoId
 
-  useEffect(() => {
-    if (activeVideoId) {
-      trackVideoPlay(activeVideoId, title, tournament, year)
-    }
-  }, [activeVideoId, title, tournament, year])
+  // Il player YouTube si carica solo al clic: l'evento video_play misura chi
+  // avvia davvero il video (non chi apre la scheda) e fino a quel momento la
+  // pagina non si collega a YouTube. Cambiare versione riporta all'anteprima.
+  const [avviato, setAvviato] = useState<string | null>(null)
+  const inRiproduzione = !!activeVideoId && avviato === activeVideoId
+
+  function avvia() {
+    if (!activeVideoId) return
+    setAvviato(activeVideoId)
+    trackVideoPlay(activeVideoId, title, tournament, year)
+  }
 
   return (
     <div>
@@ -66,14 +72,32 @@ export function MatchVideo({
       )}
 
       <div className="video-wrapper" style={{ borderRadius: 2, overflow: 'hidden' }}>
-        <iframe
-          src={`https://www.youtube-nocookie.com/embed/${activeVideoId}`}
-          title={title}
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-          allowFullScreen
-          loading="lazy"
-          style={{ border: 0 }}
-        />
+        {inRiproduzione ? (
+          <iframe
+            src={`https://www.youtube-nocookie.com/embed/${activeVideoId}?autoplay=1`}
+            title={title}
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowFullScreen
+            style={{ border: 0 }}
+          />
+        ) : (
+          <button
+            type="button"
+            onClick={avvia}
+            aria-label={`Guarda il video: ${title}`}
+            className="video-anteprima"
+          >
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={`https://i.ytimg.com/vi/${activeVideoId}/hqdefault.jpg`}
+              alt=""
+              loading="lazy"
+            />
+            <span className="video-play" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28"><path d="M8 5v14l11-7z" fill="currentColor" /></svg>
+            </span>
+          </button>
+        )}
       </div>
       <p style={{
         marginTop: 8, fontFamily: "var(--font-sans)",
