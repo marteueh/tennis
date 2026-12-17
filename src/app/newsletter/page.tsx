@@ -106,26 +106,22 @@ export default async function NewsletterPage() {
         >
           {[
             {
-              icon: '▶',
               title: 'La partita del mese',
               body: 'Una grande partita, spesso nell’anniversario: punteggio, statistiche e, quando c’è, il video dal canale ufficiale dello Slam.',
             },
             {
-              icon: '📅',
               title: 'Accadde in questo mese',
               body: 'Le finali giocate nello stesso mese negli anni dell’archivio, con quanti anni sono passati.',
             },
             {
-              icon: '📊',
               title: 'Il numero del mese',
               body: 'Un primato dell’archivio: ace, durate, palle break, sorprese di classifica. Dati del dataset Sackmann.',
             },
             {
-              icon: '✒',
               title: 'Compleanni e novità',
               body: 'I protagonisti nati in quel mese e quello che è arrivato sul sito: nuovi video, nuove foto, nuove schede.',
             },
-          ].map(({ icon, title, body }) => (
+          ].map(({ title, body }) => (
             <div
               key={title}
               style={{
@@ -135,15 +131,6 @@ export default async function NewsletterPage() {
                 padding: '20px',
               }}
             >
-              <p
-                style={{
-                  fontSize: 24,
-                  marginBottom: 12,
-                  lineHeight: 1,
-                }}
-              >
-                {icon}
-              </p>
               <p style={{ fontFamily: "var(--font-sans)", fontSize: 14, fontWeight: 600, color: 'var(--ink)', marginBottom: 6 }}>
                 {title}
               </p>
