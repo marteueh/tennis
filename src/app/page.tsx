@@ -405,7 +405,7 @@ export default async function HomePage() {
               marginBottom: 16,
             }}
           >
-            Newsletter mensile
+            Newsletter · il primo martedì del mese
           </p>
           <h2
             style={{
@@ -414,9 +414,10 @@ export default async function HomePage() {
               color: '#FFFFFF',
               lineHeight: 1.3,
               marginBottom: 12,
+              textWrap: 'balance',
             }}
           >
-            Il tennis di allora, una volta al mese.
+            Una partita, un numero, una data.
           </h2>
           <p
             style={{
@@ -427,10 +428,10 @@ export default async function HomePage() {
               marginBottom: 28,
             }}
           >
-            Il primo martedì del mese: la partita del mese con statistiche e video, gli anniversari
-            e i compleanni dei protagonisti. Niente pubblicità, disiscrizione con un clic.
+            Ogni mese una partita scelta dall’archivio, con statistiche e video; un primato che nessuno
+            ricorda; gli anniversari e i compleanni del mese. Una sola email, senza pubblicità.
           </p>
-          <NewsletterForm source="homepage" />
+          <NewsletterForm source="homepage" tema="scuro" />
         </div>
       </section>
     </>

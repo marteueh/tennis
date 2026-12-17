@@ -13,9 +13,14 @@ import { trackNewsletterSignup } from '@/lib/analytics'
 interface NewsletterFormProps {
   source?: string
   compact?: boolean
+  /** 'scuro' quando il modulo sta su fondo scuro (banner della home) */
+  tema?: 'chiaro' | 'scuro'
 }
 
-export function NewsletterForm({ source = 'homepage', compact = false }: NewsletterFormProps) {
+export function NewsletterForm({ source = 'homepage', compact = false, tema = 'chiaro' }: NewsletterFormProps) {
+  // testo del consenso leggibile su entrambi i fondi
+  const coloreConsenso = tema === 'scuro' ? 'rgba(255,255,255,0.75)' : 'var(--muted)'
+  const coloreLink = tema === 'scuro' ? '#FFFFFF' : 'var(--ink)'
   const [email, setEmail]     = useState('')
   const [status, setStatus]   = useState<'idle' | 'loading' | 'success' | 'error'>('idle')
   const [consenso, setConsenso] = useState(false)
@@ -131,8 +136,8 @@ export function NewsletterForm({ source = 'homepage', compact = false }: Newslet
           fontFamily: "var(--font-sans)",
           fontSize: 12,
           lineHeight: 1.5,
-          color: 'inherit',
-          opacity: 0.75,
+          color: coloreConsenso,
+          textAlign: 'left',
           cursor: 'pointer',
         }}
       >
@@ -145,7 +150,7 @@ export function NewsletterForm({ source = 'homepage', compact = false }: Newslet
         />
         <span>
           Acconsento a ricevere la newsletter mensile di Stopvolley. Posso disiscrivermi in ogni momento.{' '}
-          <a href="/privacy" style={{ color: 'inherit', textDecoration: 'underline' }}>Informativa privacy</a>
+          <a href="/privacy" style={{ color: coloreLink, textDecoration: 'underline' }}>Informativa privacy</a>
         </span>
       </label>
       {status === 'error' && (
