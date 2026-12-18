@@ -1,0 +1,75 @@
+{
+ "_nota": "Cinque post da pubblicare lunedì 21/12/2026 prima del post di apertura, perché il profilo non parta con un solo riquadro. Ordine = ordine di pubblicazione (l'apertura va per ultima e si fissa in alto). Fatti verificati il 18/12/2026: Wikipedia/ATP (Borg 1974), UPI/Tennis Majors/SI (McEnroe 1990), Wikipedia/UPI (Edberg–Cash 1987 e Coppa Davis 1986).",
+ "post": [
+  {
+   "id": "a1-borg",
+   "tipo": "stat", "formato": "4x5", "rubrica": "Il numero",
+   "numero": "1",
+   "titolo": "Australian Open giocato da Björn Borg",
+   "sottotitolo": "Björn Borg — edizione 1974, terzo turno",
+   "foto": "/foto-epoca/bjorn-borg.jpg", "fotoNome": "Björn Borg", "fotoSlug": "bjorn-borg",
+   "link": "giocatori/bjorn-borg",
+   "testo": "Undici Slam: sei Roland Garros e cinque Wimbledon. Agli Australian Open, Björn Borg ci è andato una volta sola.\n\nEdizione 1974, giocata tra dicembre e capodanno. Ha 17 anni, è testa di serie numero 4, perde al terzo turno con l'australiano Phil Dent.\n\nPer anni il torneo si è giocato sotto Natale, dall'altra parte del mondo, e non tutti i campioni facevano il viaggio. Borg non lo fece più.",
+   "rigaLink": "La sua scheda: link in bio → {u}",
+   "domanda": "Borg agli Australian Open: quanti ne avrebbe vinti?",
+   "hashtag": "#Stopvolley #TennisHistory #ArchivioTennis #BjornBorg #AustralianOpen #GrandSlam",
+   "storia": "Quiz «Quante volte Borg ha giocato gli Australian Open?» (risposta: una)."
+  },
+  {
+   "id": "a2-kooyong",
+   "tipo": "stat", "formato": "4x5", "rubrica": "La storia",
+   "numero": "1988",
+   "titolo": "l'Australian Open lascia l'erba di Kooyong",
+   "sottotitolo": "Kooyong Lawn Tennis Club, Melbourne — oggi",
+   "foto": "/foto-epoca/kooyong.jpg", "fotoNome": "Kooyong oggi", "fotoSlug": "kooyong",
+   "link": "tornei/australian-open",
+   "testo": "Fino al 1987 l'Australian Open si giocava sull'erba del Kooyong Lawn Tennis Club, a Melbourne: dalla fine degli anni '70, a dicembre.\n\nNel 1986 il torneo non si gioca: passa da dicembre a gennaio, e il calendario salta un anno.\n\nGennaio 1988: nuovo stadio a Flinders Park, campi in cemento. È il torneo che conosciamo oggi, a Melbourne Park.\n\nE Kooyong? È ancora lì. Nella foto com'è adesso: l'erba non c'è più.",
+   "rigaLink": "Tutte le edizioni: link in bio → {u}",
+   "domanda": "Erba di Kooyong o cemento di Melbourne: dove si giocava meglio?",
+   "hashtag": "#Stopvolley #TennisHistory #ArchivioTennis #Kooyong #AustralianOpen #GrandSlam",
+   "storia": "Sondaggio «Australian Open: meglio sull'erba o sul cemento?»: Erba / Cemento."
+  },
+  {
+   "id": "a3-edberg-cash",
+   "tipo": "match", "formato": "4x5", "rubrica": "La partita",
+   "vincitore": "Stefan Edberg", "sconfitto": "Pat Cash",
+   "punteggio": "6-3 6-4 3-6 5-7 6-3", "torneo": "Australian Open", "anno": 1987, "turno": "finale",
+   "sottotitolo": "erba",
+   "foto": "/foto-epoca/pat-cash.jpg", "fotoNome": "Pat Cash", "fotoSlug": "pat-cash",
+   "link": "partite/stefan-edberg-vs-pat-cash-australian-open-1987-f",
+   "testo": "Gennaio 1987, l'ultima finale sull'erba di Kooyong.\n\nUn mese prima, sullo stesso campo, Pat Cash aveva battuto Edberg in Coppa Davis e portato il trofeo in Australia. Ora ha tutto lo stadio con sé.\n\nEdberg, campione in carica, vince i primi due set. Cash recupera il terzo e il quarto. Il quinto è dello svedese: 6-3 6-4 3-6 5-7 6-3.\n\nPer Cash era la prima finale Slam. Sei mesi dopo vincerà Wimbledon.",
+   "rigaLink": "Scheda e video: link in bio → {u}",
+   "domanda": "Kooyong, gennaio 1987: chi l'ha vista?",
+   "hashtag": "#Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #AustralianOpen #ClassicTennis #GrandSlam",
+   "storia": "Sondaggio «Chi vinse l'ultima finale sull'erba?»: Stefan Edberg / Pat Cash."
+  },
+  {
+   "id": "a4-wilander",
+   "tipo": "stat", "formato": "4x5", "rubrica": "Il numero",
+   "numero": "3",
+   "titolo": "Australian Open, su due superfici",
+   "sottotitolo": "Mats Wilander — 1983, 1984, 1988",
+   "foto": "/foto-epoca/mats-wilander.jpg", "fotoNome": "Mats Wilander", "fotoSlug": "mats-wilander",
+   "link": "giocatori/mats-wilander",
+   "testo": "Mats Wilander ha vinto l'Australian Open tre volte.\n\nDicembre 1983 e dicembre 1984 sull'erba di Kooyong, contro Lendl e Kevin Curren. Gennaio 1988 sul cemento nuovo di Flinders Park, contro Pat Cash, 8-6 al quinto set.\n\nIn mezzo, nel 1985, una finale persa con Edberg.\n\nTra i campioni del torneo dal 1980 al 2002 è l'unico ad averlo vinto sia sull'erba sia sul cemento.",
+   "rigaLink": "Tutte le sue partite: link in bio → {u}",
+   "domanda": "Wilander: il più sottovalutato degli anni '80?",
+   "hashtag": "#Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #AustralianOpen #TennisStats #GrandSlam",
+   "storia": "Quiz «Quanti Australian Open ha vinto Wilander?» (risposta: 3)."
+  },
+  {
+   "id": "a5-mcenroe",
+   "tipo": "match", "formato": "4x5", "rubrica": "La partita",
+   "vincitore": "Mikael Pernfors", "sconfitto": "John McEnroe",
+   "punteggio": "1-6 6-4 5-7 4-2 DEF", "torneo": "Australian Open", "anno": 1990, "turno": "ottavi",
+   "sottotitolo": "cemento",
+   "foto": "/foto-epoca/john-mcenroe.jpg", "fotoNome": "John McEnroe", "fotoSlug": "john-mcenroe",
+   "link": "partite/mikael-pernfors-vs-john-mcenroe-australian-open-1990-r16",
+   "testo": "Melbourne, 21 gennaio 1990, ottavi di finale. John McEnroe è avanti 6-1 4-6 7-5 contro Mikael Pernfors, sotto 2-4 nel quarto set.\n\nHa già due richiami. Il terzo, per un insulto, vale la squalifica: la regola era appena cambiata, ne bastavano tre e non più quattro. McEnroe dirà che non lo sapeva.\n\nQuindicimila persone fischiano. Dal 1963 nessun giocatore era stato squalificato in uno Slam.",
+   "rigaLink": "La scheda della partita: link in bio → {u}",
+   "domanda": "McEnroe aveva ragione o torto? Diteci la vostra.",
+   "hashtag": "#Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #AustralianOpen #JohnMcEnroe #GrandSlam",
+   "storia": "Sondaggio «Squalifica giusta?»: Sì / No."
+  }
+ ]
+}
