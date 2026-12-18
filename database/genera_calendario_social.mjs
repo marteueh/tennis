@@ -107,6 +107,13 @@ const RIGHE_LINK = {
 }
 const giroLink = { match: 0, stat: 0, player: 0 }
 
+// Scambi di posizione nel calendario (18/12/2026): nelle prime settimane solo
+// card con foto d'epoca, quindi Courier–Edberg e Kim–Kafelnikov escono dopo.
+const SCAMBI = {
+  'match:jim-courier-vs-stefan-edberg-australian-open-1992-f': 'match:ivan-lendl-vs-stefan-edberg-australian-open-1990-f',
+  'stat:upset:alex-kim-vs-yevgeny-kafelnikov-australian-open-2002-r64': 'stat:upset:michiel-schapers-vs-boris-becker-australian-open-1985-r64',
+}
+
 const FOTO_EPOCA = JSON.parse(fs.readFileSync(path.join(RADICE, 'database', 'foto_epoca.json'), 'utf8'))
 // più foto per lo stesso giocatore: si usano a turno, così Sampras non
 // compare dieci volte con la stessa immagine
@@ -694,6 +701,13 @@ async function main() {
         contenuto = statPer[tema].find((x) => libero(x) && x.foto)
       } else {
         contenuto = scegliPartita((x) => x.torneo === tema)
+      }
+      // scambi decisi a mano: al posto di un contenuto ne esce un altro dello
+      // stesso bacino, e il primo slitta più avanti
+      const altro = contenuto && SCAMBI[contenuto.chiave]
+      if (altro) {
+        const bacino = contenuto.tipo === 'stat' ? statPer[tema] : partite
+        contenuto = bacino.find((x) => x.chiave === altro && libero(x)) ?? contenuto
       }
       if (!contenuto) {
         console.warn(`[avviso] settimana ${s + 1} (${tema}): nessun contenuto libero per ${rubrica}`)

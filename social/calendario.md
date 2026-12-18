@@ -137,20 +137,20 @@ Foto: Boris Becker · Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 
 ### 2027-01-03 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento+%C2%B7+2h54&winner=Jim+Courier&loser=Stefan+Edberg&score=6-3+3-6+6-4+6-2&tourn=Australian+Open&year=1992&round=finale&foto=%2Fplayers%2Fjim-courier.jpg&cred=Jim+Courier+%C2%B7+Wknight94+%2F+Wikimedia+Commons+%28CC+BY-SA+3.0%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento&winner=Ivan+Lendl&loser=Stefan+Edberg&score=4-6+7-6+5-2+RET&tourn=Australian+Open&year=1990&round=finale&foto=%2Ffoto-epoca%2Fivan-lendl.jpg&cred=Ivan+Lendl+%C2%B7+Mauritz+Antin+%2F+Wikimedia+Commons+%28CC+BY+4.0%29` (4x5)
 
 ```
-Finale 1992. Jim Courier batte il campione uscente Stefan Edberg in quattro set, 6-3 3-6 6-4 6-2.
+La finale che non è finita. Lendl avanti 4-6 7-6 5-2, Edberg si ferma: uno strappo agli addominali, non riesce più a servire.
 
-Poi esce dallo stadio e si tuffa nel fiume Yarra. Un mese dopo è numero 1 del mondo.
+È l'ottavo e ultimo Slam di Ivan Lendl. Il secondo di fila in Australia.
 
-Il tennis da fondo campo, potente e martellante, si prende il cemento: è l'inizio di un'altra epoca.
+Una vittoria piena a metà. Ma nel conto finale vale uguale.
 
-Per rivederla: link in bio → stopvolley.it/partite/jim-courier-vs-stefan-edberg-australian-open-1992-f
+Per rivederla: link in bio → stopvolley.it/partite/ivan-lendl-vs-stefan-edberg-australian-open-1990-f
 
-Il tuffo nello Yarra: ve lo ricordavate?
+Un titolo vinto per ritiro vale come gli altri?
 
-Foto: Jim Courier · Wknight94 / Wikimedia Commons (CC BY-SA 3.0).
+Foto: Ivan Lendl · Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #AustralianOpen #ClassicTennis #GrandSlam
 ```
@@ -158,24 +158,24 @@ Foto: Jim Courier · Wknight94 / Wikimedia Commons (CC BY-SA 3.0).
 **Facebook** (link cliccabile):
 
 ```
-Finale 1992. Jim Courier batte il campione uscente Stefan Edberg in quattro set, 6-3 3-6 6-4 6-2.
+La finale che non è finita. Lendl avanti 4-6 7-6 5-2, Edberg si ferma: uno strappo agli addominali, non riesce più a servire.
 
-Poi esce dallo stadio e si tuffa nel fiume Yarra. Un mese dopo è numero 1 del mondo.
+È l'ottavo e ultimo Slam di Ivan Lendl. Il secondo di fila in Australia.
 
-Il tennis da fondo campo, potente e martellante, si prende il cemento: è l'inizio di un'altra epoca.
+Una vittoria piena a metà. Ma nel conto finale vale uguale.
 
-Per rivederla: https://stopvolley.it/partite/jim-courier-vs-stefan-edberg-australian-open-1992-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-01-03
+Per rivederla: https://stopvolley.it/partite/ivan-lendl-vs-stefan-edberg-australian-open-1990-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-01-03
 
-Il tuffo nello Yarra: ve lo ricordavate?
+Un titolo vinto per ritiro vale come gli altri?
 
-Foto: Jim Courier · Wknight94 / Wikimedia Commons (CC BY-SA 3.0).
+Foto: Ivan Lendl · Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #AustralianOpen #ClassicTennis #GrandSlam
 ```
 
-**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/jim-courier-vs-stefan-edberg-australian-open-1992-f?utm_source=instagram&utm_medium=bio&utm_campaign=2027-01-03
+**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/ivan-lendl-vs-stefan-edberg-australian-open-1990-f?utm_source=instagram&utm_medium=bio&utm_campaign=2027-01-03
 
-**Storia**: Sondaggio «Chi la vinse?»: Jim Courier / Stefan Edberg. Poi la card con adesivo link → https://stopvolley.it/partite/jim-courier-vs-stefan-edberg-australian-open-1992-f?utm_source=instagram&utm_medium=story&utm_campaign=2027-01-03
+**Storia**: Sondaggio «Chi la vinse?»: Ivan Lendl / Stefan Edberg. Poi la card con adesivo link → https://stopvolley.it/partite/ivan-lendl-vs-stefan-edberg-australian-open-1990-f?utm_source=instagram&utm_medium=story&utm_campaign=2027-01-03
 
 > Da rifinire: una riga di contesto narrativo sulla partita, se la conosci: il generatore non inventa il racconto
 
@@ -183,45 +183,45 @@ Foto: Jim Courier · Wknight94 / Wikimedia Commons (CC BY-SA 3.0).
 
 ### 2027-01-05 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=n.234&h=contro+il+numero+4.+Ha+vinto+lui.&s=Alex+Kim+%E2%80%94+Australian+Open+2002%2C+secondo+turno&foto=%2Fplayers%2Fyevgeny-kafelnikov.jpg&cred=Yevgeny+Kafelnikov+%C2%B7+%D0%9C%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D0%B5%D1%80%D1%81%D1%82%D0%B2%D0%BE+%D1%81%D0%BF%D0%BE%D1%80%D1%82%D0%B0+%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B8+%D0%A2%D0%B0%D1%82%D0%B0%D1%80%D1%81%D1%82%D0%B0%D0%BD+%2F+Wikimedia+Commons+%28CC+BY+4.0%29` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=n.188&h=il+campione+di+Wimbledon.+Fuori.&s=Michiel+Schapers+%E2%80%94+Australian+Open+1985%2C+secondo+turno&foto=%2Ffoto-epoca%2Fmichiel-schapers.jpg&cred=Michiel+Schapers+%C2%B7+Rob+Bogaerts+for+Anefo+%2F+Wikimedia+Commons+%28CC0%29` (1x1)
 
 ```
-Alex Kim veniva dalle qualificazioni e da una laurea in economia a Stanford. Numero 234 del mondo.
+Novembre 1985. Boris Becker ha appena vinto Wimbledon, a 17 anni, ed è atteso a Melbourne.
 
-Kafelnikov era la testa di serie numero 4 e aveva vinto a Melbourne nel 1999. 6-3 7-5 6-3, in tre set.
+Secondo turno contro un olandese, numero 188 del mondo: Michiel Schapers. Cinque set, 3-6 6-4 7-6 4-6 6-3.
 
-Con quella sconfitta, per la prima volta in 97 anni di torneo, nessuna delle prime cinque teste di serie arrivava al terzo turno.
+In Olanda lo chiamarono per farsi spiegare com'era andata. Schapers arrivò fino ai quarti, il miglior risultato della sua carriera.
 
-Il tabellino completo, link in bio → stopvolley.it/partite/alex-kim-vs-yevgeny-kafelnikov-australian-open-2002-r64
+Il tabellino completo, link in bio → stopvolley.it/partite/michiel-schapers-vs-boris-becker-australian-open-1985-r64
 
-La sorpresa più grande che avete visto in uno Slam?
+Chi aveva scommesso su Schapers?
 
-Foto: Yevgeny Kafelnikov · Министерство спорта Республики Татарстан / Wikimedia Commons (CC BY 4.0).
+Foto: Michiel Schapers · Rob Bogaerts for Anefo / Wikimedia Commons (CC0).
 
-#Stopvolley #TennisHistory #ArchivioTennis #Tennis00s #AustralianOpen #TennisStats #GrandSlam
+#Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #AustralianOpen #TennisStats #GrandSlam
 ```
 
 **Facebook** (link cliccabile):
 
 ```
-Alex Kim veniva dalle qualificazioni e da una laurea in economia a Stanford. Numero 234 del mondo.
+Novembre 1985. Boris Becker ha appena vinto Wimbledon, a 17 anni, ed è atteso a Melbourne.
 
-Kafelnikov era la testa di serie numero 4 e aveva vinto a Melbourne nel 1999. 6-3 7-5 6-3, in tre set.
+Secondo turno contro un olandese, numero 188 del mondo: Michiel Schapers. Cinque set, 3-6 6-4 7-6 4-6 6-3.
 
-Con quella sconfitta, per la prima volta in 97 anni di torneo, nessuna delle prime cinque teste di serie arrivava al terzo turno.
+In Olanda lo chiamarono per farsi spiegare com'era andata. Schapers arrivò fino ai quarti, il miglior risultato della sua carriera.
 
-Il tabellino completo, https://stopvolley.it/partite/alex-kim-vs-yevgeny-kafelnikov-australian-open-2002-r64?utm_source=facebook&utm_medium=social&utm_campaign=2027-01-05
+Il tabellino completo, https://stopvolley.it/partite/michiel-schapers-vs-boris-becker-australian-open-1985-r64?utm_source=facebook&utm_medium=social&utm_campaign=2027-01-05
 
-La sorpresa più grande che avete visto in uno Slam?
+Chi aveva scommesso su Schapers?
 
-Foto: Yevgeny Kafelnikov · Министерство спорта Республики Татарстан / Wikimedia Commons (CC BY 4.0).
+Foto: Michiel Schapers · Rob Bogaerts for Anefo / Wikimedia Commons (CC0).
 
-#Stopvolley #TennisHistory #ArchivioTennis #Tennis00s #AustralianOpen #TennisStats #GrandSlam
+#Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #AustralianOpen #TennisStats #GrandSlam
 ```
 
-**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/alex-kim-vs-yevgeny-kafelnikov-australian-open-2002-r64?utm_source=instagram&utm_medium=bio&utm_campaign=2027-01-05
+**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/michiel-schapers-vs-boris-becker-australian-open-1985-r64?utm_source=instagram&utm_medium=bio&utm_campaign=2027-01-05
 
-**Storia**: Quiz «Indovinate il numero» (risposta: n.234). Poi la card con adesivo link → https://stopvolley.it/partite/alex-kim-vs-yevgeny-kafelnikov-australian-open-2002-r64?utm_source=instagram&utm_medium=story&utm_campaign=2027-01-05
+**Storia**: Quiz «Indovinate il numero» (risposta: n.188). Poi la card con adesivo link → https://stopvolley.it/partite/michiel-schapers-vs-boris-becker-australian-open-1985-r64?utm_source=instagram&utm_medium=story&utm_campaign=2027-01-05
 
 ### 2027-01-10 · domenica 11:00 · La partita
 
@@ -271,6 +271,94 @@ Foto: Andre Agassi · Wikigo / Wikimedia Commons (CC BY 3.0).
 
 ### 2027-01-12 · martedì 19:30 · Il numero
 
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=n.234&h=contro+il+numero+4.+Ha+vinto+lui.&s=Alex+Kim+%E2%80%94+Australian+Open+2002%2C+secondo+turno&foto=%2Fplayers%2Fyevgeny-kafelnikov.jpg&cred=Yevgeny+Kafelnikov+%C2%B7+%D0%9C%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D0%B5%D1%80%D1%81%D1%82%D0%B2%D0%BE+%D1%81%D0%BF%D0%BE%D1%80%D1%82%D0%B0+%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B8+%D0%A2%D0%B0%D1%82%D0%B0%D1%80%D1%81%D1%82%D0%B0%D0%BD+%2F+Wikimedia+Commons+%28CC+BY+4.0%29` (1x1)
+
+```
+Alex Kim veniva dalle qualificazioni e da una laurea in economia a Stanford. Numero 234 del mondo.
+
+Kafelnikov era la testa di serie numero 4 e aveva vinto a Melbourne nel 1999. 6-3 7-5 6-3, in tre set.
+
+Con quella sconfitta, per la prima volta in 97 anni di torneo, nessuna delle prime cinque teste di serie arrivava al terzo turno.
+
+La scheda della partita: link in bio → stopvolley.it/partite/alex-kim-vs-yevgeny-kafelnikov-australian-open-2002-r64
+
+La sorpresa più grande che avete visto in uno Slam?
+
+Foto: Yevgeny Kafelnikov · Министерство спорта Республики Татарстан / Wikimedia Commons (CC BY 4.0).
+
+#Stopvolley #TennisHistory #ArchivioTennis #Tennis00s #AustralianOpen #TennisStats #GrandSlam
+```
+
+**Facebook** (link cliccabile):
+
+```
+Alex Kim veniva dalle qualificazioni e da una laurea in economia a Stanford. Numero 234 del mondo.
+
+Kafelnikov era la testa di serie numero 4 e aveva vinto a Melbourne nel 1999. 6-3 7-5 6-3, in tre set.
+
+Con quella sconfitta, per la prima volta in 97 anni di torneo, nessuna delle prime cinque teste di serie arrivava al terzo turno.
+
+La scheda della partita: https://stopvolley.it/partite/alex-kim-vs-yevgeny-kafelnikov-australian-open-2002-r64?utm_source=facebook&utm_medium=social&utm_campaign=2027-01-12
+
+La sorpresa più grande che avete visto in uno Slam?
+
+Foto: Yevgeny Kafelnikov · Министерство спорта Республики Татарстан / Wikimedia Commons (CC BY 4.0).
+
+#Stopvolley #TennisHistory #ArchivioTennis #Tennis00s #AustralianOpen #TennisStats #GrandSlam
+```
+
+**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/alex-kim-vs-yevgeny-kafelnikov-australian-open-2002-r64?utm_source=instagram&utm_medium=bio&utm_campaign=2027-01-12
+
+**Storia**: Quiz «Indovinate il numero» (risposta: n.234). Poi la card con adesivo link → https://stopvolley.it/partite/alex-kim-vs-yevgeny-kafelnikov-australian-open-2002-r64?utm_source=instagram&utm_medium=story&utm_campaign=2027-01-12
+
+### 2027-01-17 · domenica 11:00 · La partita
+
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento&winner=Mats+Wilander&loser=Pat+Cash&score=6-3+6-7+3-6+6-1+8-6&tourn=Australian+Open&year=1988&round=finale&foto=%2Ffoto-epoca%2Fmats-wilander.jpg&cred=Mats+Wilander+%C2%B7+Autore+sconosciuto+%2F+Wikimedia+Commons+%28Public+domain%29` (4x5)
+
+```
+Gennaio 1988, Flinders Park. Nuovo stadio, nuovo cemento, la prima finale dopo l'addio all'erba di Kooyong.
+
+Pat Cash, l'australiano campione di Wimbledon, contro Mats Wilander. Cinque set: 6-3 6-7 3-6 6-1 8-6.
+
+È il primo dei tre Slam che Wilander vince quell'anno. A settembre sarà numero 1.
+
+Scheda e video: link in bio → stopvolley.it/partite/mats-wilander-vs-pat-cash-australian-open-1988-f
+
+Kooyong o Flinders Park: l'erba vi manca?
+
+Foto: Mats Wilander · Autore sconosciuto / Wikimedia Commons (Public domain).
+
+#Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #AustralianOpen #ClassicTennis #GrandSlam
+```
+
+**Facebook** (link cliccabile):
+
+```
+Gennaio 1988, Flinders Park. Nuovo stadio, nuovo cemento, la prima finale dopo l'addio all'erba di Kooyong.
+
+Pat Cash, l'australiano campione di Wimbledon, contro Mats Wilander. Cinque set: 6-3 6-7 3-6 6-1 8-6.
+
+È il primo dei tre Slam che Wilander vince quell'anno. A settembre sarà numero 1.
+
+Scheda e video: https://stopvolley.it/partite/mats-wilander-vs-pat-cash-australian-open-1988-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-01-17
+
+Kooyong o Flinders Park: l'erba vi manca?
+
+Foto: Mats Wilander · Autore sconosciuto / Wikimedia Commons (Public domain).
+
+#Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #AustralianOpen #ClassicTennis #GrandSlam
+```
+
+**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/mats-wilander-vs-pat-cash-australian-open-1988-f?utm_source=instagram&utm_medium=bio&utm_campaign=2027-01-17
+
+**Storia**: Sondaggio «Chi la vinse?»: Mats Wilander / Pat Cash. Poi la card con adesivo link → https://stopvolley.it/partite/mats-wilander-vs-pat-cash-australian-open-1988-f?utm_source=instagram&utm_medium=story&utm_campaign=2027-01-17
+
+> Da rifinire: una riga di contesto narrativo sulla partita, se la conosci: il generatore non inventa il racconto
+
+## Settimana 5 — dal 2027-01-18 · Australian Open
+
+### 2027-01-19 · martedì 19:30 · Il numero
+
 **Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=40&h=ace+a+Paolo+Can%C3%A8&s=Bryan+Shelton+%E2%80%94+Australian+Open+1991%2C+primo+turno&foto=%2Ffoto-epoca%2Fpaolo-cane.jpg&cred=Paolo+Can%C3%A8+%C2%B7+Autore+sconosciuto+%2F+Wikimedia+Commons+%28Public+domain%29` (1x1)
 
 ```
@@ -280,7 +368,7 @@ Canè perde 7-6 4-6 6-3 6-4 e incassa 40 ace. Nel nostro archivio nessuna partit
 
 E il 1991 è proprio il primo anno in cui gli ace vengono contati ufficialmente.
 
-La scheda della partita: link in bio → stopvolley.it/partite/bryan-shelton-vs-paolo-cane-australian-open-1991-r128
+Tutti i numeri: link in bio → stopvolley.it/partite/bryan-shelton-vs-paolo-cane-australian-open-1991-r128
 
 Canè, Camporese, Pescosolido: chi era il vostro italiano di quegli anni?
 
@@ -298,7 +386,7 @@ Canè perde 7-6 4-6 6-3 6-4 e incassa 40 ace. Nel nostro archivio nessuna partit
 
 E il 1991 è proprio il primo anno in cui gli ace vengono contati ufficialmente.
 
-La scheda della partita: https://stopvolley.it/partite/bryan-shelton-vs-paolo-cane-australian-open-1991-r128?utm_source=facebook&utm_medium=social&utm_campaign=2027-01-12
+Tutti i numeri: https://stopvolley.it/partite/bryan-shelton-vs-paolo-cane-australian-open-1991-r128?utm_source=facebook&utm_medium=social&utm_campaign=2027-01-19
 
 Canè, Camporese, Pescosolido: chi era il vostro italiano di quegli anni?
 
@@ -307,11 +395,11 @@ Foto: Paolo Canè · Autore sconosciuto / Wikimedia Commons (Public domain).
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #AustralianOpen #TennisStats #GrandSlam
 ```
 
-**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/bryan-shelton-vs-paolo-cane-australian-open-1991-r128?utm_source=instagram&utm_medium=bio&utm_campaign=2027-01-12
+**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/bryan-shelton-vs-paolo-cane-australian-open-1991-r128?utm_source=instagram&utm_medium=bio&utm_campaign=2027-01-19
 
-**Storia**: Quiz «Indovinate il numero» (risposta: 40). Poi la card con adesivo link → https://stopvolley.it/partite/bryan-shelton-vs-paolo-cane-australian-open-1991-r128?utm_source=instagram&utm_medium=story&utm_campaign=2027-01-12
+**Storia**: Quiz «Indovinate il numero» (risposta: 40). Poi la card con adesivo link → https://stopvolley.it/partite/bryan-shelton-vs-paolo-cane-australian-open-1991-r128?utm_source=instagram&utm_medium=story&utm_campaign=2027-01-19
 
-### 2027-01-17 · domenica 11:00 · La partita
+### 2027-01-24 · domenica 11:00 · La partita
 
 **Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento+%C2%B7+2h50&winner=Boris+Becker&loser=Ivan+Lendl&score=1-6+6-4+6-4+6-4&tourn=Australian+Open&year=1991&round=finale&foto=%2Ffoto-epoca%2Fboris-becker-2.jpg&cred=Boris+Becker+%C2%B7+Mauritz+Antin+%2F+Wikimedia+Commons+%28CC+BY+4.0%29` (4x5)
 
@@ -322,9 +410,9 @@ Becker perde il primo set 1-6, poi vince i tre successivi 6-4. È il suo primo t
 
 Il lunedì successivo la classifica dice: Boris Becker, numero 1 del mondo. Per la prima volta.
 
-Scheda e video: link in bio → stopvolley.it/partite/boris-becker-vs-ivan-lendl-australian-open-1991-f
+Per rivederla: link in bio → stopvolley.it/partite/boris-becker-vs-ivan-lendl-australian-open-1991-f
 
-Qual è la prima immagine che vi torna in mente di questa partita?
+Dove eravate quel giorno? Raccontatecelo nei commenti.
 
 Foto: Boris Becker · Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 
@@ -340,24 +428,24 @@ Becker perde il primo set 1-6, poi vince i tre successivi 6-4. È il suo primo t
 
 Il lunedì successivo la classifica dice: Boris Becker, numero 1 del mondo. Per la prima volta.
 
-Scheda e video: https://stopvolley.it/partite/boris-becker-vs-ivan-lendl-australian-open-1991-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-01-17
+Per rivederla: https://stopvolley.it/partite/boris-becker-vs-ivan-lendl-australian-open-1991-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-01-24
 
-Qual è la prima immagine che vi torna in mente di questa partita?
+Dove eravate quel giorno? Raccontatecelo nei commenti.
 
 Foto: Boris Becker · Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #AustralianOpen #ClassicTennis #GrandSlam
 ```
 
-**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/boris-becker-vs-ivan-lendl-australian-open-1991-f?utm_source=instagram&utm_medium=bio&utm_campaign=2027-01-17
+**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/boris-becker-vs-ivan-lendl-australian-open-1991-f?utm_source=instagram&utm_medium=bio&utm_campaign=2027-01-24
 
-**Storia**: Sondaggio «Chi la vinse?»: Boris Becker / Ivan Lendl. Poi la card con adesivo link → https://stopvolley.it/partite/boris-becker-vs-ivan-lendl-australian-open-1991-f?utm_source=instagram&utm_medium=story&utm_campaign=2027-01-17
+**Storia**: Sondaggio «Chi la vinse?»: Boris Becker / Ivan Lendl. Poi la card con adesivo link → https://stopvolley.it/partite/boris-becker-vs-ivan-lendl-australian-open-1991-f?utm_source=instagram&utm_medium=story&utm_campaign=2027-01-24
 
 > Da rifinire: una riga di contesto narrativo sulla partita, se la conosci: il generatore non inventa il racconto
 
-## Settimana 5 — dal 2027-01-18 · Australian Open
+## Settimana 6 — dal 2027-01-25 · Australian Open
 
-### 2027-01-19 · martedì 19:30 · Il numero
+### 2027-01-26 · martedì 19:30 · Il numero
 
 **Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=24&h=palle+break+salvate+su+31&s=Hicham+Arazi+%E2%80%94+Australian+Open+1998%2C+terzo+turno&foto=%2Fplayers%2Fhicham-arazi.jpg&cred=Hicham+Arazi+%C2%B7+Moroccan+sky+at+English+Wikipedia+%2F+Wikimedia+Commons+%28CC+BY-SA+3.0%29` (1x1)
 
@@ -368,7 +456,7 @@ Contro Francisco Clavet concede 31 palle break. Ne salva 24. Sotto due set a uno
 
 Il talento, a volte, è anche resistere.
 
-Tutti i numeri: link in bio → stopvolley.it/partite/hicham-arazi-vs-francisco-clavet-australian-open-1998-r32
+Il tabellino completo, link in bio → stopvolley.it/partite/hicham-arazi-vs-francisco-clavet-australian-open-1998-r32
 
 Il rovescio a una mano più bello degli anni '90?
 
@@ -386,7 +474,7 @@ Contro Francisco Clavet concede 31 palle break. Ne salva 24. Sotto due set a uno
 
 Il talento, a volte, è anche resistere.
 
-Tutti i numeri: https://stopvolley.it/partite/hicham-arazi-vs-francisco-clavet-australian-open-1998-r32?utm_source=facebook&utm_medium=social&utm_campaign=2027-01-19
+Il tabellino completo, https://stopvolley.it/partite/hicham-arazi-vs-francisco-clavet-australian-open-1998-r32?utm_source=facebook&utm_medium=social&utm_campaign=2027-01-26
 
 Il rovescio a una mano più bello degli anni '90?
 
@@ -395,97 +483,9 @@ Foto: Hicham Arazi · Moroccan sky at English Wikipedia / Wikimedia Commons (CC 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #AustralianOpen #TennisStats #GrandSlam
 ```
 
-**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/hicham-arazi-vs-francisco-clavet-australian-open-1998-r32?utm_source=instagram&utm_medium=bio&utm_campaign=2027-01-19
+**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/hicham-arazi-vs-francisco-clavet-australian-open-1998-r32?utm_source=instagram&utm_medium=bio&utm_campaign=2027-01-26
 
-**Storia**: Quiz «Indovinate il numero» (risposta: 24). Poi la card con adesivo link → https://stopvolley.it/partite/hicham-arazi-vs-francisco-clavet-australian-open-1998-r32?utm_source=instagram&utm_medium=story&utm_campaign=2027-01-19
-
-### 2027-01-24 · domenica 11:00 · La partita
-
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=erba&winner=Stefan+Edberg&loser=Mats+Wilander&score=6-4+6-3+6-3&tourn=Australian+Open&year=1985&round=finale&foto=%2Fplayers%2Fstefan-edberg.jpg&cred=Stefan+Edberg+%C2%B7+Robin+Fritzson+%2F+Wikimedia+Commons+%28CC+BY+3.0%29` (4x5)
-
-```
-Kooyong, dicembre 1985. Due svedesi in finale, uno di 19 anni e uno di 21.
-
-Edberg serve e scende a rete, sempre. Wilander, campione delle due edizioni precedenti, non trova il modo: 6-4 6-3 6-3.
-
-Il primo Slam di Stefan Edberg. E l'ultima finale sull'erba di Kooyong giocata a dicembre: dal 1987 il torneo si sposta a gennaio.
-
-Per rivederla: link in bio → stopvolley.it/partite/stefan-edberg-vs-mats-wilander-australian-open-1985-f
-
-Dove eravate quel giorno? Raccontatecelo nei commenti.
-
-Foto: Stefan Edberg · Robin Fritzson / Wikimedia Commons (CC BY 3.0).
-
-#Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #AustralianOpen #ClassicTennis #GrandSlam
-```
-
-**Facebook** (link cliccabile):
-
-```
-Kooyong, dicembre 1985. Due svedesi in finale, uno di 19 anni e uno di 21.
-
-Edberg serve e scende a rete, sempre. Wilander, campione delle due edizioni precedenti, non trova il modo: 6-4 6-3 6-3.
-
-Il primo Slam di Stefan Edberg. E l'ultima finale sull'erba di Kooyong giocata a dicembre: dal 1987 il torneo si sposta a gennaio.
-
-Per rivederla: https://stopvolley.it/partite/stefan-edberg-vs-mats-wilander-australian-open-1985-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-01-24
-
-Dove eravate quel giorno? Raccontatecelo nei commenti.
-
-Foto: Stefan Edberg · Robin Fritzson / Wikimedia Commons (CC BY 3.0).
-
-#Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #AustralianOpen #ClassicTennis #GrandSlam
-```
-
-**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/stefan-edberg-vs-mats-wilander-australian-open-1985-f?utm_source=instagram&utm_medium=bio&utm_campaign=2027-01-24
-
-**Storia**: Sondaggio «Chi la vinse?»: Stefan Edberg / Mats Wilander. Poi la card con adesivo link → https://stopvolley.it/partite/stefan-edberg-vs-mats-wilander-australian-open-1985-f?utm_source=instagram&utm_medium=story&utm_campaign=2027-01-24
-
-> Da rifinire: una riga di contesto narrativo sulla partita, se la conosci: il generatore non inventa il racconto
-
-## Settimana 6 — dal 2027-01-25 · Australian Open
-
-### 2027-01-26 · martedì 19:30 · Il numero
-
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=30&h=ace.+E+fuori+al+primo+turno.&s=Gustavo+Kuerten+%E2%80%94+Australian+Open+2000%2C+primo+turno&foto=%2Ffoto-epoca%2Fgustavo-kuerten.jpg&cred=Gustavo+Kuerten+%C2%B7+Steff+%2F+Wikimedia+Commons+%28CC+BY+2.5%29` (1x1)
-
-```
-Guga Kuerten, testa di serie numero 5. Primo turno contro Albert Portas, numero 90 del mondo.
-
-Kuerten vince i primi due set. Al tie-break del quarto ha tre match point. Li perde tutti, e perde anche il quinto.
-
-30 ace, nel tabellino. Non sono serviti.
-
-Il tabellino completo, link in bio → stopvolley.it/partite/albert-portas-vs-gustavo-kuerten-australian-open-2000-r128
-
-Guga sul cemento: lo avete mai visto dal vivo?
-
-Foto: Gustavo Kuerten · Steff / Wikimedia Commons (CC BY 2.5).
-
-#Stopvolley #TennisHistory #ArchivioTennis #Tennis00s #AustralianOpen #TennisStats #GrandSlam
-```
-
-**Facebook** (link cliccabile):
-
-```
-Guga Kuerten, testa di serie numero 5. Primo turno contro Albert Portas, numero 90 del mondo.
-
-Kuerten vince i primi due set. Al tie-break del quarto ha tre match point. Li perde tutti, e perde anche il quinto.
-
-30 ace, nel tabellino. Non sono serviti.
-
-Il tabellino completo, https://stopvolley.it/partite/albert-portas-vs-gustavo-kuerten-australian-open-2000-r128?utm_source=facebook&utm_medium=social&utm_campaign=2027-01-26
-
-Guga sul cemento: lo avete mai visto dal vivo?
-
-Foto: Gustavo Kuerten · Steff / Wikimedia Commons (CC BY 2.5).
-
-#Stopvolley #TennisHistory #ArchivioTennis #Tennis00s #AustralianOpen #TennisStats #GrandSlam
-```
-
-**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/albert-portas-vs-gustavo-kuerten-australian-open-2000-r128?utm_source=instagram&utm_medium=bio&utm_campaign=2027-01-26
-
-**Storia**: Quiz «Indovinate il numero» (risposta: 30). Poi la card con adesivo link → https://stopvolley.it/partite/albert-portas-vs-gustavo-kuerten-australian-open-2000-r128?utm_source=instagram&utm_medium=story&utm_campaign=2027-01-26
+**Storia**: Quiz «Indovinate il numero» (risposta: 24). Poi la card con adesivo link → https://stopvolley.it/partite/hicham-arazi-vs-francisco-clavet-australian-open-1998-r32?utm_source=instagram&utm_medium=story&utm_campaign=2027-01-26
 
 ### 2027-01-31 · domenica 11:00 · La partita
 
@@ -535,6 +535,94 @@ Foto: Pete Sampras · James Phelps from USA / Wikimedia Commons (CC BY 2.0).
 
 ### 2027-02-02 · martedì 19:30 · Il numero
 
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=30&h=ace.+E+fuori+al+primo+turno.&s=Gustavo+Kuerten+%E2%80%94+Australian+Open+2000%2C+primo+turno&foto=%2Ffoto-epoca%2Fgustavo-kuerten.jpg&cred=Gustavo+Kuerten+%C2%B7+Steff+%2F+Wikimedia+Commons+%28CC+BY+2.5%29` (1x1)
+
+```
+Guga Kuerten, testa di serie numero 5. Primo turno contro Albert Portas, numero 90 del mondo.
+
+Kuerten vince i primi due set. Al tie-break del quarto ha tre match point. Li perde tutti, e perde anche il quinto.
+
+30 ace, nel tabellino. Non sono serviti.
+
+La scheda della partita: link in bio → stopvolley.it/partite/albert-portas-vs-gustavo-kuerten-australian-open-2000-r128
+
+Guga sul cemento: lo avete mai visto dal vivo?
+
+Foto: Gustavo Kuerten · Steff / Wikimedia Commons (CC BY 2.5).
+
+#Stopvolley #TennisHistory #ArchivioTennis #Tennis00s #AustralianOpen #TennisStats #GrandSlam
+```
+
+**Facebook** (link cliccabile):
+
+```
+Guga Kuerten, testa di serie numero 5. Primo turno contro Albert Portas, numero 90 del mondo.
+
+Kuerten vince i primi due set. Al tie-break del quarto ha tre match point. Li perde tutti, e perde anche il quinto.
+
+30 ace, nel tabellino. Non sono serviti.
+
+La scheda della partita: https://stopvolley.it/partite/albert-portas-vs-gustavo-kuerten-australian-open-2000-r128?utm_source=facebook&utm_medium=social&utm_campaign=2027-02-02
+
+Guga sul cemento: lo avete mai visto dal vivo?
+
+Foto: Gustavo Kuerten · Steff / Wikimedia Commons (CC BY 2.5).
+
+#Stopvolley #TennisHistory #ArchivioTennis #Tennis00s #AustralianOpen #TennisStats #GrandSlam
+```
+
+**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/albert-portas-vs-gustavo-kuerten-australian-open-2000-r128?utm_source=instagram&utm_medium=bio&utm_campaign=2027-02-02
+
+**Storia**: Quiz «Indovinate il numero» (risposta: 30). Poi la card con adesivo link → https://stopvolley.it/partite/albert-portas-vs-gustavo-kuerten-australian-open-2000-r128?utm_source=instagram&utm_medium=story&utm_campaign=2027-02-02
+
+### 2027-02-07 · domenica 11:00 · La partita
+
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=erba&winner=Stefan+Edberg&loser=Mats+Wilander&score=6-4+6-3+6-3&tourn=Australian+Open&year=1985&round=finale&foto=%2Fplayers%2Fstefan-edberg.jpg&cred=Stefan+Edberg+%C2%B7+Robin+Fritzson+%2F+Wikimedia+Commons+%28CC+BY+3.0%29` (4x5)
+
+```
+Kooyong, dicembre 1985. Due svedesi in finale, uno di 19 anni e uno di 21.
+
+Edberg serve e scende a rete, sempre. Wilander, campione delle due edizioni precedenti, non trova il modo: 6-4 6-3 6-3.
+
+Il primo Slam di Stefan Edberg. E l'ultima finale sull'erba di Kooyong giocata a dicembre: dal 1987 il torneo si sposta a gennaio.
+
+Scheda e video: link in bio → stopvolley.it/partite/stefan-edberg-vs-mats-wilander-australian-open-1985-f
+
+Per chi tifavate, quel giorno?
+
+Foto: Stefan Edberg · Robin Fritzson / Wikimedia Commons (CC BY 3.0).
+
+#Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #AustralianOpen #ClassicTennis #GrandSlam
+```
+
+**Facebook** (link cliccabile):
+
+```
+Kooyong, dicembre 1985. Due svedesi in finale, uno di 19 anni e uno di 21.
+
+Edberg serve e scende a rete, sempre. Wilander, campione delle due edizioni precedenti, non trova il modo: 6-4 6-3 6-3.
+
+Il primo Slam di Stefan Edberg. E l'ultima finale sull'erba di Kooyong giocata a dicembre: dal 1987 il torneo si sposta a gennaio.
+
+Scheda e video: https://stopvolley.it/partite/stefan-edberg-vs-mats-wilander-australian-open-1985-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-02-07
+
+Per chi tifavate, quel giorno?
+
+Foto: Stefan Edberg · Robin Fritzson / Wikimedia Commons (CC BY 3.0).
+
+#Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #AustralianOpen #ClassicTennis #GrandSlam
+```
+
+**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/stefan-edberg-vs-mats-wilander-australian-open-1985-f?utm_source=instagram&utm_medium=bio&utm_campaign=2027-02-07
+
+**Storia**: Sondaggio «Chi la vinse?»: Stefan Edberg / Mats Wilander. Poi la card con adesivo link → https://stopvolley.it/partite/stefan-edberg-vs-mats-wilander-australian-open-1985-f?utm_source=instagram&utm_medium=story&utm_campaign=2027-02-07
+
+> Da rifinire: una riga di contesto narrativo sulla partita, se la conosci: il generatore non inventa il racconto
+
+## Settimana 8 — dal 2027-02-08 · Australian Open
+
+### 2027-02-09 · martedì 19:30 · Il numero
+
 **Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=4h42&h=McEnroe%2C+a+quasi+33+anni&s=John+McEnroe+b.+Emilio+Sanchez+%E2%80%94+Australian+Open+1992&foto=%2Ffoto-epoca%2Fjohn-mcenroe.jpg&cred=John+McEnroe+%C2%B7+Rob+Croes+for+Anefo+%2F+Wikimedia+Commons+%28CC0%29` (1x1)
 
 ```
@@ -544,7 +632,7 @@ Due set a McEnroe, due a Sánchez. Il quinto finisce 8-6. In mezzo, tre match po
 
 4 ore e 42 minuti. Poi i quarti, persi con Wayne Ferreira.
 
-La scheda della partita: link in bio → stopvolley.it/partite/john-mcenroe-vs-emilio-sanchez-australian-open-1992-r16
+Tutti i numeri: link in bio → stopvolley.it/partite/john-mcenroe-vs-emilio-sanchez-australian-open-1992-r16
 
 McEnroe dei primi anni '80 o quello dell'ultimo giro?
 
@@ -562,7 +650,7 @@ Due set a McEnroe, due a Sánchez. Il quinto finisce 8-6. In mezzo, tre match po
 
 4 ore e 42 minuti. Poi i quarti, persi con Wayne Ferreira.
 
-La scheda della partita: https://stopvolley.it/partite/john-mcenroe-vs-emilio-sanchez-australian-open-1992-r16?utm_source=facebook&utm_medium=social&utm_campaign=2027-02-02
+Tutti i numeri: https://stopvolley.it/partite/john-mcenroe-vs-emilio-sanchez-australian-open-1992-r16?utm_source=facebook&utm_medium=social&utm_campaign=2027-02-09
 
 McEnroe dei primi anni '80 o quello dell'ultimo giro?
 
@@ -571,11 +659,11 @@ Foto: John McEnroe · Rob Croes for Anefo / Wikimedia Commons (CC0).
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #AustralianOpen #TennisStats #GrandSlam
 ```
 
-**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/john-mcenroe-vs-emilio-sanchez-australian-open-1992-r16?utm_source=instagram&utm_medium=bio&utm_campaign=2027-02-02
+**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/john-mcenroe-vs-emilio-sanchez-australian-open-1992-r16?utm_source=instagram&utm_medium=bio&utm_campaign=2027-02-09
 
-**Storia**: Quiz «Indovinate il numero» (risposta: 4h42). Poi la card con adesivo link → https://stopvolley.it/partite/john-mcenroe-vs-emilio-sanchez-australian-open-1992-r16?utm_source=instagram&utm_medium=story&utm_campaign=2027-02-02
+**Storia**: Quiz «Indovinate il numero» (risposta: 4h42). Poi la card con adesivo link → https://stopvolley.it/partite/john-mcenroe-vs-emilio-sanchez-australian-open-1992-r16?utm_source=instagram&utm_medium=story&utm_campaign=2027-02-09
 
-### 2027-02-07 · domenica 11:00 · La partita
+### 2027-02-14 · domenica 11:00 · La partita
 
 **Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento+%C2%B7+2h19&winner=Andre+Agassi&loser=Yevgeny+Kafelnikov&score=3-6+6-3+6-2+6-4&tourn=Australian+Open&year=2000&round=finale&foto=%2Ffoto-epoca%2Fandre-agassi.jpg&cred=Andre+Agassi+%C2%B7+H%C3%A9ctor+Maffuche+%2F+Wikimedia+Commons+%28Public+domain%29` (4x5)
 
@@ -586,9 +674,9 @@ Quattro finali Slam di fila per Andre Agassi, a 29 anni, dopo essere sceso al nu
 
 Kafelnikov, campione uscente, vince il primo set. Agassi gli lascia nove game nei tre successivi.
 
-Scheda e video: link in bio → stopvolley.it/partite/andre-agassi-vs-yevgeny-kafelnikov-australian-open-2000-f
+Per rivederla: link in bio → stopvolley.it/partite/andre-agassi-vs-yevgeny-kafelnikov-australian-open-2000-f
 
-Per chi tifavate, quel giorno?
+Qual è la prima immagine che vi torna in mente di questa partita?
 
 Foto: Andre Agassi · Héctor Maffuche / Wikimedia Commons (Public domain).
 
@@ -604,106 +692,18 @@ Quattro finali Slam di fila per Andre Agassi, a 29 anni, dopo essere sceso al nu
 
 Kafelnikov, campione uscente, vince il primo set. Agassi gli lascia nove game nei tre successivi.
 
-Scheda e video: https://stopvolley.it/partite/andre-agassi-vs-yevgeny-kafelnikov-australian-open-2000-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-02-07
+Per rivederla: https://stopvolley.it/partite/andre-agassi-vs-yevgeny-kafelnikov-australian-open-2000-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-02-14
 
-Per chi tifavate, quel giorno?
+Qual è la prima immagine che vi torna in mente di questa partita?
 
 Foto: Andre Agassi · Héctor Maffuche / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis00s #AustralianOpen #ClassicTennis #GrandSlam
 ```
 
-**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/andre-agassi-vs-yevgeny-kafelnikov-australian-open-2000-f?utm_source=instagram&utm_medium=bio&utm_campaign=2027-02-07
+**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/andre-agassi-vs-yevgeny-kafelnikov-australian-open-2000-f?utm_source=instagram&utm_medium=bio&utm_campaign=2027-02-14
 
-**Storia**: Sondaggio «Chi la vinse?»: Andre Agassi / Yevgeny Kafelnikov. Poi la card con adesivo link → https://stopvolley.it/partite/andre-agassi-vs-yevgeny-kafelnikov-australian-open-2000-f?utm_source=instagram&utm_medium=story&utm_campaign=2027-02-07
-
-> Da rifinire: una riga di contesto narrativo sulla partita, se la conosci: il generatore non inventa il racconto
-
-## Settimana 8 — dal 2027-02-08 · Australian Open
-
-### 2027-02-09 · martedì 19:30 · Il numero
-
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=n.188&h=il+campione+di+Wimbledon.+Fuori.&s=Michiel+Schapers+%E2%80%94+Australian+Open+1985%2C+secondo+turno&foto=%2Ffoto-epoca%2Fmichiel-schapers.jpg&cred=Michiel+Schapers+%C2%B7+Rob+Bogaerts+for+Anefo+%2F+Wikimedia+Commons+%28CC0%29` (1x1)
-
-```
-Novembre 1985. Boris Becker ha appena vinto Wimbledon, a 17 anni, ed è atteso a Melbourne.
-
-Secondo turno contro un olandese, numero 188 del mondo: Michiel Schapers. Cinque set, 3-6 6-4 7-6 4-6 6-3.
-
-In Olanda lo chiamarono per farsi spiegare com'era andata. Schapers arrivò fino ai quarti, il miglior risultato della sua carriera.
-
-Tutti i numeri: link in bio → stopvolley.it/partite/michiel-schapers-vs-boris-becker-australian-open-1985-r64
-
-Chi aveva scommesso su Schapers?
-
-Foto: Michiel Schapers · Rob Bogaerts for Anefo / Wikimedia Commons (CC0).
-
-#Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #AustralianOpen #TennisStats #GrandSlam
-```
-
-**Facebook** (link cliccabile):
-
-```
-Novembre 1985. Boris Becker ha appena vinto Wimbledon, a 17 anni, ed è atteso a Melbourne.
-
-Secondo turno contro un olandese, numero 188 del mondo: Michiel Schapers. Cinque set, 3-6 6-4 7-6 4-6 6-3.
-
-In Olanda lo chiamarono per farsi spiegare com'era andata. Schapers arrivò fino ai quarti, il miglior risultato della sua carriera.
-
-Tutti i numeri: https://stopvolley.it/partite/michiel-schapers-vs-boris-becker-australian-open-1985-r64?utm_source=facebook&utm_medium=social&utm_campaign=2027-02-09
-
-Chi aveva scommesso su Schapers?
-
-Foto: Michiel Schapers · Rob Bogaerts for Anefo / Wikimedia Commons (CC0).
-
-#Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #AustralianOpen #TennisStats #GrandSlam
-```
-
-**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/michiel-schapers-vs-boris-becker-australian-open-1985-r64?utm_source=instagram&utm_medium=bio&utm_campaign=2027-02-09
-
-**Storia**: Quiz «Indovinate il numero» (risposta: n.188). Poi la card con adesivo link → https://stopvolley.it/partite/michiel-schapers-vs-boris-becker-australian-open-1985-r64?utm_source=instagram&utm_medium=story&utm_campaign=2027-02-09
-
-### 2027-02-14 · domenica 11:00 · La partita
-
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento&winner=Ivan+Lendl&loser=Stefan+Edberg&score=4-6+7-6+5-2+RET&tourn=Australian+Open&year=1990&round=finale&foto=%2Ffoto-epoca%2Fivan-lendl.jpg&cred=Ivan+Lendl+%C2%B7+Mauritz+Antin+%2F+Wikimedia+Commons+%28CC+BY+4.0%29` (4x5)
-
-```
-La finale che non è finita. Lendl avanti 4-6 7-6 5-2, Edberg si ferma: uno strappo agli addominali, non riesce più a servire.
-
-È l'ottavo e ultimo Slam di Ivan Lendl. Il secondo di fila in Australia.
-
-Una vittoria piena a metà. Ma nel conto finale vale uguale.
-
-Per rivederla: link in bio → stopvolley.it/partite/ivan-lendl-vs-stefan-edberg-australian-open-1990-f
-
-Un titolo vinto per ritiro vale come gli altri?
-
-Foto: Ivan Lendl · Mauritz Antin / Wikimedia Commons (CC BY 4.0).
-
-#Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #AustralianOpen #ClassicTennis #GrandSlam
-```
-
-**Facebook** (link cliccabile):
-
-```
-La finale che non è finita. Lendl avanti 4-6 7-6 5-2, Edberg si ferma: uno strappo agli addominali, non riesce più a servire.
-
-È l'ottavo e ultimo Slam di Ivan Lendl. Il secondo di fila in Australia.
-
-Una vittoria piena a metà. Ma nel conto finale vale uguale.
-
-Per rivederla: https://stopvolley.it/partite/ivan-lendl-vs-stefan-edberg-australian-open-1990-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-02-14
-
-Un titolo vinto per ritiro vale come gli altri?
-
-Foto: Ivan Lendl · Mauritz Antin / Wikimedia Commons (CC BY 4.0).
-
-#Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #AustralianOpen #ClassicTennis #GrandSlam
-```
-
-**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/ivan-lendl-vs-stefan-edberg-australian-open-1990-f?utm_source=instagram&utm_medium=bio&utm_campaign=2027-02-14
-
-**Storia**: Sondaggio «Chi la vinse?»: Ivan Lendl / Stefan Edberg. Poi la card con adesivo link → https://stopvolley.it/partite/ivan-lendl-vs-stefan-edberg-australian-open-1990-f?utm_source=instagram&utm_medium=story&utm_campaign=2027-02-14
+**Storia**: Sondaggio «Chi la vinse?»: Andre Agassi / Yevgeny Kafelnikov. Poi la card con adesivo link → https://stopvolley.it/partite/andre-agassi-vs-yevgeny-kafelnikov-australian-open-2000-f?utm_source=instagram&utm_medium=story&utm_campaign=2027-02-14
 
 > Da rifinire: una riga di contesto narrativo sulla partita, se la conosci: il generatore non inventa il racconto
 
@@ -841,45 +841,45 @@ Foto: Darren Cahill · Jay Clark / Wikimedia Commons (CC BY 2.0).
 
 ### 2027-02-28 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento&winner=Mats+Wilander&loser=Pat+Cash&score=6-3+6-7+3-6+6-1+8-6&tourn=Australian+Open&year=1988&round=finale&foto=%2Ffoto-epoca%2Fmats-wilander.jpg&cred=Mats+Wilander+%C2%B7+Autore+sconosciuto+%2F+Wikimedia+Commons+%28Public+domain%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento+%C2%B7+2h54&winner=Jim+Courier&loser=Stefan+Edberg&score=6-3+3-6+6-4+6-2&tourn=Australian+Open&year=1992&round=finale&foto=%2Fplayers%2Fjim-courier.jpg&cred=Jim+Courier+%C2%B7+Wknight94+%2F+Wikimedia+Commons+%28CC+BY-SA+3.0%29` (4x5)
 
 ```
-Gennaio 1988, Flinders Park. Nuovo stadio, nuovo cemento, la prima finale dopo l'addio all'erba di Kooyong.
+Finale 1992. Jim Courier batte il campione uscente Stefan Edberg in quattro set, 6-3 3-6 6-4 6-2.
 
-Pat Cash, l'australiano campione di Wimbledon, contro Mats Wilander. Cinque set: 6-3 6-7 3-6 6-1 8-6.
+Poi esce dallo stadio e si tuffa nel fiume Yarra. Un mese dopo è numero 1 del mondo.
 
-È il primo dei tre Slam che Wilander vince quell'anno. A settembre sarà numero 1.
+Il tennis da fondo campo, potente e martellante, si prende il cemento: è l'inizio di un'altra epoca.
 
-Scheda e video: link in bio → stopvolley.it/partite/mats-wilander-vs-pat-cash-australian-open-1988-f
+Scheda e video: link in bio → stopvolley.it/partite/jim-courier-vs-stefan-edberg-australian-open-1992-f
 
-Kooyong o Flinders Park: l'erba vi manca?
+Il tuffo nello Yarra: ve lo ricordavate?
 
-Foto: Mats Wilander · Autore sconosciuto / Wikimedia Commons (Public domain).
+Foto: Jim Courier · Wknight94 / Wikimedia Commons (CC BY-SA 3.0).
 
-#Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #AustralianOpen #ClassicTennis #GrandSlam
+#Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #AustralianOpen #ClassicTennis #GrandSlam
 ```
 
 **Facebook** (link cliccabile):
 
 ```
-Gennaio 1988, Flinders Park. Nuovo stadio, nuovo cemento, la prima finale dopo l'addio all'erba di Kooyong.
+Finale 1992. Jim Courier batte il campione uscente Stefan Edberg in quattro set, 6-3 3-6 6-4 6-2.
 
-Pat Cash, l'australiano campione di Wimbledon, contro Mats Wilander. Cinque set: 6-3 6-7 3-6 6-1 8-6.
+Poi esce dallo stadio e si tuffa nel fiume Yarra. Un mese dopo è numero 1 del mondo.
 
-È il primo dei tre Slam che Wilander vince quell'anno. A settembre sarà numero 1.
+Il tennis da fondo campo, potente e martellante, si prende il cemento: è l'inizio di un'altra epoca.
 
-Scheda e video: https://stopvolley.it/partite/mats-wilander-vs-pat-cash-australian-open-1988-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-02-28
+Scheda e video: https://stopvolley.it/partite/jim-courier-vs-stefan-edberg-australian-open-1992-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-02-28
 
-Kooyong o Flinders Park: l'erba vi manca?
+Il tuffo nello Yarra: ve lo ricordavate?
 
-Foto: Mats Wilander · Autore sconosciuto / Wikimedia Commons (Public domain).
+Foto: Jim Courier · Wknight94 / Wikimedia Commons (CC BY-SA 3.0).
 
-#Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #AustralianOpen #ClassicTennis #GrandSlam
+#Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #AustralianOpen #ClassicTennis #GrandSlam
 ```
 
-**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/mats-wilander-vs-pat-cash-australian-open-1988-f?utm_source=instagram&utm_medium=bio&utm_campaign=2027-02-28
+**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/jim-courier-vs-stefan-edberg-australian-open-1992-f?utm_source=instagram&utm_medium=bio&utm_campaign=2027-02-28
 
-**Storia**: Sondaggio «Chi la vinse?»: Mats Wilander / Pat Cash. Poi la card con adesivo link → https://stopvolley.it/partite/mats-wilander-vs-pat-cash-australian-open-1988-f?utm_source=instagram&utm_medium=story&utm_campaign=2027-02-28
+**Storia**: Sondaggio «Chi la vinse?»: Jim Courier / Stefan Edberg. Poi la card con adesivo link → https://stopvolley.it/partite/jim-courier-vs-stefan-edberg-australian-open-1992-f?utm_source=instagram&utm_medium=story&utm_campaign=2027-02-28
 
 > Da rifinire: una riga di contesto narrativo sulla partita, se la conosci: il generatore non inventa il racconto
 
@@ -929,20 +929,20 @@ Foto: Todd Martin · Craig ONeal / Wikimedia Commons (CC BY-SA 2.0).
 
 ### 2027-03-07 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra&winner=Ivan+Lendl&loser=John+McEnroe&score=3-6+2-6+6-4+7-5+7-5&tourn=Roland+Garros&year=1984&round=finale&foto=%2Ffoto-epoca%2Fivan-lendl-3.jpg&cred=Ivan+Lendl+%C2%B7+Anefo+%2F+Croes%2C+R.C.+%2F+Wikimedia+Commons+%28CC+BY-SA+3.0+nl%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra&winner=Mats+Wilander&loser=Ivan+Lendl&score=3-6+6-4+6-2+6-2&tourn=Roland+Garros&year=1985&round=finale&foto=%2Ffoto-epoca%2Fmats-wilander.jpg&cred=Mats+Wilander+%C2%B7+Autore+sconosciuto+%2F+Wikimedia+Commons+%28Public+domain%29` (4x5)
 
 ```
-John McEnroe nel 1984 perde tre partite in tutto l'anno. Questa è una.
+Lendl campione in carica, numero 2 del mondo. Wilander perde il primo set 3-6.
 
-Vince i primi due set 6-3 6-2. Lendl sembra fuori dalla partita, e da tutte le finali: ne ha perse quattro.
+Poi Lendl non vince più un set: 6-4 6-2 6-2. Il secondo Roland Garros di Wilander, tre anni dopo il primo.
 
-Poi 6-4 7-5 7-5. Il primo Slam di Ivan Lendl. McEnroe a Parigi non vincerà mai.
+Due anni dopo Lendl si prenderà la rivincita, nella stessa finale.
 
-Per rivederla: link in bio → stopvolley.it/partite/ivan-lendl-vs-john-mcenroe-roland-garros-1984-f
+Per rivederla: link in bio → stopvolley.it/partite/mats-wilander-vs-ivan-lendl-roland-garros-1985-f
 
-La finale persa che vi brucia ancora?
+Wilander o Lendl: per chi tifavate negli anni '80?
 
-Foto: Ivan Lendl · Anefo / Croes, R.C. / Wikimedia Commons (CC BY-SA 3.0 nl).
+Foto: Mats Wilander · Autore sconosciuto / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #RolandGarros #ClassicTennis #GrandSlam
 ```
@@ -950,24 +950,24 @@ Foto: Ivan Lendl · Anefo / Croes, R.C. / Wikimedia Commons (CC BY-SA 3.0 nl).
 **Facebook** (link cliccabile):
 
 ```
-John McEnroe nel 1984 perde tre partite in tutto l'anno. Questa è una.
+Lendl campione in carica, numero 2 del mondo. Wilander perde il primo set 3-6.
 
-Vince i primi due set 6-3 6-2. Lendl sembra fuori dalla partita, e da tutte le finali: ne ha perse quattro.
+Poi Lendl non vince più un set: 6-4 6-2 6-2. Il secondo Roland Garros di Wilander, tre anni dopo il primo.
 
-Poi 6-4 7-5 7-5. Il primo Slam di Ivan Lendl. McEnroe a Parigi non vincerà mai.
+Due anni dopo Lendl si prenderà la rivincita, nella stessa finale.
 
-Per rivederla: https://stopvolley.it/partite/ivan-lendl-vs-john-mcenroe-roland-garros-1984-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-03-07
+Per rivederla: https://stopvolley.it/partite/mats-wilander-vs-ivan-lendl-roland-garros-1985-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-03-07
 
-La finale persa che vi brucia ancora?
+Wilander o Lendl: per chi tifavate negli anni '80?
 
-Foto: Ivan Lendl · Anefo / Croes, R.C. / Wikimedia Commons (CC BY-SA 3.0 nl).
+Foto: Mats Wilander · Autore sconosciuto / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #RolandGarros #ClassicTennis #GrandSlam
 ```
 
-**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/ivan-lendl-vs-john-mcenroe-roland-garros-1984-f?utm_source=instagram&utm_medium=bio&utm_campaign=2027-03-07
+**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/mats-wilander-vs-ivan-lendl-roland-garros-1985-f?utm_source=instagram&utm_medium=bio&utm_campaign=2027-03-07
 
-**Storia**: Sondaggio «Chi la vinse?»: Ivan Lendl / John McEnroe. Poi la card con adesivo link → https://stopvolley.it/partite/ivan-lendl-vs-john-mcenroe-roland-garros-1984-f?utm_source=instagram&utm_medium=story&utm_campaign=2027-03-07
+**Storia**: Sondaggio «Chi la vinse?»: Mats Wilander / Ivan Lendl. Poi la card con adesivo link → https://stopvolley.it/partite/mats-wilander-vs-ivan-lendl-roland-garros-1985-f?utm_source=instagram&utm_medium=story&utm_campaign=2027-03-07
 
 > Da rifinire: una riga di contesto narrativo sulla partita, se la conosci: il generatore non inventa il racconto
 
@@ -1017,20 +1017,20 @@ Foto: Alex Corretja · Alvaro Gandara Astray / Wikimedia Commons (CC BY 2.0).
 
 ### 2027-03-14 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra+%C2%B7+3h25&winner=Jim+Courier&loser=Andre+Agassi&score=3-6+6-4+2-6+6-1+6-4&tourn=Roland+Garros&year=1991&round=finale&foto=%2Fplayers%2Fjim-courier.jpg&cred=Jim+Courier+%C2%B7+Wknight94+%2F+Wikimedia+Commons+%28CC+BY-SA+3.0%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra&winner=Andres+Gomez&loser=Andre+Agassi&score=6-3+2-6+6-4+6-4&tourn=Roland+Garros&year=1990&round=finale&foto=%2Fplayers%2Fandres-gomez.jpg&cred=Andres+Gomez+%C2%B7+Pruneau+%2F+Wikimedia+Commons+%28CC+BY-SA+3.0%29` (4x5)
 
 ```
-Due americani in finale a Parigi, compagni di accademia da Bollettieri.
+Andrés Gómez ha 30 anni ed è alla sua prima finale Slam. Dall'altra parte Agassi, 20 anni, completi colorati e capelli lunghi.
 
-Agassi è avanti due set a uno. Poi la partita cambia padrone: 3-6 6-4 2-6 6-1 6-4.
+Anni dopo Agassi racconterà che quel giorno giocava con il terrore che gli cadesse il parrucchino.
 
-Il primo Slam di Courier. La seconda finale di fila persa a Parigi da Agassi.
+Vince Gómez, 6-3 2-6 6-4 6-4. Il primo Slam di un giocatore dell'Ecuador.
 
-Il video è sul sito, link in bio → stopvolley.it/partite/jim-courier-vs-andre-agassi-roland-garros-1991-f
+Il video è sul sito, link in bio → stopvolley.it/partite/andres-gomez-vs-andre-agassi-roland-garros-1990-f
 
-Quanto conta una pausa per pioggia?
+Avevate letto «Open» di Agassi? Che effetto vi ha fatto?
 
-Foto: Jim Courier · Wknight94 / Wikimedia Commons (CC BY-SA 3.0).
+Foto: Andres Gomez · Pruneau / Wikimedia Commons (CC BY-SA 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #RolandGarros #ClassicTennis #GrandSlam
 ```
@@ -1038,24 +1038,24 @@ Foto: Jim Courier · Wknight94 / Wikimedia Commons (CC BY-SA 3.0).
 **Facebook** (link cliccabile):
 
 ```
-Due americani in finale a Parigi, compagni di accademia da Bollettieri.
+Andrés Gómez ha 30 anni ed è alla sua prima finale Slam. Dall'altra parte Agassi, 20 anni, completi colorati e capelli lunghi.
 
-Agassi è avanti due set a uno. Poi la partita cambia padrone: 3-6 6-4 2-6 6-1 6-4.
+Anni dopo Agassi racconterà che quel giorno giocava con il terrore che gli cadesse il parrucchino.
 
-Il primo Slam di Courier. La seconda finale di fila persa a Parigi da Agassi.
+Vince Gómez, 6-3 2-6 6-4 6-4. Il primo Slam di un giocatore dell'Ecuador.
 
-Il video è sul sito, https://stopvolley.it/partite/jim-courier-vs-andre-agassi-roland-garros-1991-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-03-14
+Il video è sul sito, https://stopvolley.it/partite/andres-gomez-vs-andre-agassi-roland-garros-1990-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-03-14
 
-Quanto conta una pausa per pioggia?
+Avevate letto «Open» di Agassi? Che effetto vi ha fatto?
 
-Foto: Jim Courier · Wknight94 / Wikimedia Commons (CC BY-SA 3.0).
+Foto: Andres Gomez · Pruneau / Wikimedia Commons (CC BY-SA 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #RolandGarros #ClassicTennis #GrandSlam
 ```
 
-**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/jim-courier-vs-andre-agassi-roland-garros-1991-f?utm_source=instagram&utm_medium=bio&utm_campaign=2027-03-14
+**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/andres-gomez-vs-andre-agassi-roland-garros-1990-f?utm_source=instagram&utm_medium=bio&utm_campaign=2027-03-14
 
-**Storia**: Sondaggio «Chi la vinse?»: Jim Courier / Andre Agassi. Poi la card con adesivo link → https://stopvolley.it/partite/jim-courier-vs-andre-agassi-roland-garros-1991-f?utm_source=instagram&utm_medium=story&utm_campaign=2027-03-14
+**Storia**: Sondaggio «Chi la vinse?»: Andres Gomez / Andre Agassi. Poi la card con adesivo link → https://stopvolley.it/partite/andres-gomez-vs-andre-agassi-roland-garros-1990-f?utm_source=instagram&utm_medium=story&utm_campaign=2027-03-14
 
 > Da rifinire: una riga di contesto narrativo sulla partita, se la conosci: il generatore non inventa il racconto
 
@@ -1105,20 +1105,20 @@ Foto: Mariano Zabaleta · me (user:pfctdayelise) / Wikimedia Commons (CC BY-SA 2
 
 ### 2027-03-21 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra&winner=Yannick+Noah&loser=Mats+Wilander&score=6-2+7-5+7-6&tourn=Roland+Garros&year=1983&round=finale&foto=%2Ffoto-epoca%2Fyannick-noah.jpg&cred=Yannick+Noah+%C2%B7+Autore+sconosciuto+%2F+Wikimedia+Commons+%28Public+domain%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra&winner=Michael+Chang&loser=Stefan+Edberg&score=6-1+3-6+4-6+6-4+6-2&tourn=Roland+Garros&year=1989&round=finale&foto=%2Ffoto-epoca%2Fmichael-chang.jpg&cred=Michael+Chang+%C2%B7+James+Phelps+from+USA+%2F+Wikimedia+Commons+%28CC+BY+2.0%29` (4x5)
 
 ```
-Ultimo punto, Yannick Noah cade in ginocchio. Suo padre Zacharie scende in campo e lo abbraccia.
+Agli ottavi, contro Lendl, coi crampi, aveva servito dal basso. In finale c'è Stefan Edberg.
 
-Wilander era il campione uscente. Finisce 6-2 7-5 7-6.
+Chang perde il secondo e il terzo set ed è sotto due set a uno. Ne esce 6-4 6-2.
 
-Un francese che vince il Roland Garros. Da allora nessun francese ha più vinto uno Slam in singolare.
+A 17 anni e 3 mesi diventa il più giovane vincitore di uno Slam maschile. Un record che regge ancora.
 
-Scheda e video: link in bio → stopvolley.it/partite/yannick-noah-vs-mats-wilander-roland-garros-1983-f
+Scheda e video: link in bio → stopvolley.it/partite/michael-chang-vs-stefan-edberg-roland-garros-1989-f
 
-Dove eravate il giorno di Noah?
+Il servizio dal basso di Chang: furbizia o genio?
 
-Foto: Yannick Noah · Autore sconosciuto / Wikimedia Commons (Public domain).
+Foto: Michael Chang · James Phelps from USA / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #RolandGarros #ClassicTennis #GrandSlam
 ```
@@ -1126,24 +1126,24 @@ Foto: Yannick Noah · Autore sconosciuto / Wikimedia Commons (Public domain).
 **Facebook** (link cliccabile):
 
 ```
-Ultimo punto, Yannick Noah cade in ginocchio. Suo padre Zacharie scende in campo e lo abbraccia.
+Agli ottavi, contro Lendl, coi crampi, aveva servito dal basso. In finale c'è Stefan Edberg.
 
-Wilander era il campione uscente. Finisce 6-2 7-5 7-6.
+Chang perde il secondo e il terzo set ed è sotto due set a uno. Ne esce 6-4 6-2.
 
-Un francese che vince il Roland Garros. Da allora nessun francese ha più vinto uno Slam in singolare.
+A 17 anni e 3 mesi diventa il più giovane vincitore di uno Slam maschile. Un record che regge ancora.
 
-Scheda e video: https://stopvolley.it/partite/yannick-noah-vs-mats-wilander-roland-garros-1983-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-03-21
+Scheda e video: https://stopvolley.it/partite/michael-chang-vs-stefan-edberg-roland-garros-1989-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-03-21
 
-Dove eravate il giorno di Noah?
+Il servizio dal basso di Chang: furbizia o genio?
 
-Foto: Yannick Noah · Autore sconosciuto / Wikimedia Commons (Public domain).
+Foto: Michael Chang · James Phelps from USA / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #RolandGarros #ClassicTennis #GrandSlam
 ```
 
-**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/yannick-noah-vs-mats-wilander-roland-garros-1983-f?utm_source=instagram&utm_medium=bio&utm_campaign=2027-03-21
+**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/michael-chang-vs-stefan-edberg-roland-garros-1989-f?utm_source=instagram&utm_medium=bio&utm_campaign=2027-03-21
 
-**Storia**: Sondaggio «Chi la vinse?»: Yannick Noah / Mats Wilander. Poi la card con adesivo link → https://stopvolley.it/partite/yannick-noah-vs-mats-wilander-roland-garros-1983-f?utm_source=instagram&utm_medium=story&utm_campaign=2027-03-21
+**Storia**: Sondaggio «Chi la vinse?»: Michael Chang / Stefan Edberg. Poi la card con adesivo link → https://stopvolley.it/partite/michael-chang-vs-stefan-edberg-roland-garros-1989-f?utm_source=instagram&utm_medium=story&utm_campaign=2027-03-21
 
 > Da rifinire: una riga di contesto narrativo sulla partita, se la conosci: il generatore non inventa il racconto
 
@@ -1193,20 +1193,20 @@ Foto: Andy Roddick · Carine06 / Wikimedia Commons (CC BY-SA 2.0).
 
 ### 2027-03-28 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra&winner=Bjorn+Borg&loser=Ivan+Lendl&score=6-1+4-6+6-2+3-6+6-1&tourn=Roland+Garros&year=1981&round=finale&foto=%2Ffoto-epoca%2Fbjorn-borg-2.jpg&cred=Bjorn+Borg+%C2%B7+Rob+Croes+%2F+Anefo+%2F+Wikimedia+Commons+%28CC+BY-SA+3.0+nl%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra&winner=Ivan+Lendl&loser=John+McEnroe&score=3-6+2-6+6-4+7-5+7-5&tourn=Roland+Garros&year=1984&round=finale&foto=%2Ffoto-epoca%2Fivan-lendl-3.jpg&cred=Ivan+Lendl+%C2%B7+Anefo+%2F+Croes%2C+R.C.+%2F+Wikimedia+Commons+%28CC+BY-SA+3.0+nl%29` (4x5)
 
 ```
-Il sesto Roland Garros di Björn Borg. Davanti, un Lendl di 21 anni alla sua prima finale Slam.
+John McEnroe nel 1984 perde tre partite in tutto l'anno. Questa è una.
 
-Cinque set, 6-1 4-6 6-2 3-6 6-1.
+Vince i primi due set 6-3 6-2. Lendl sembra fuori dalla partita, e da tutte le finali: ne ha perse quattro.
 
-Nessuno lo sapeva, ma era l'ultimo Slam vinto da Borg. Un anno e mezzo dopo, a 26 anni, avrebbe smesso.
+Poi 6-4 7-5 7-5. Il primo Slam di Ivan Lendl. McEnroe a Parigi non vincerà mai.
 
-Per rivederla: link in bio → stopvolley.it/partite/bjorn-borg-vs-ivan-lendl-roland-garros-1981-f
+Per rivederla: link in bio → stopvolley.it/partite/ivan-lendl-vs-john-mcenroe-roland-garros-1984-f
 
-Perché Borg ha smesso così presto? Voi che idea vi siete fatti?
+La finale persa che vi brucia ancora?
 
-Foto: Bjorn Borg · Rob Croes / Anefo / Wikimedia Commons (CC BY-SA 3.0 nl).
+Foto: Ivan Lendl · Anefo / Croes, R.C. / Wikimedia Commons (CC BY-SA 3.0 nl).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #RolandGarros #ClassicTennis #GrandSlam
 ```
@@ -1214,24 +1214,24 @@ Foto: Bjorn Borg · Rob Croes / Anefo / Wikimedia Commons (CC BY-SA 3.0 nl).
 **Facebook** (link cliccabile):
 
 ```
-Il sesto Roland Garros di Björn Borg. Davanti, un Lendl di 21 anni alla sua prima finale Slam.
+John McEnroe nel 1984 perde tre partite in tutto l'anno. Questa è una.
 
-Cinque set, 6-1 4-6 6-2 3-6 6-1.
+Vince i primi due set 6-3 6-2. Lendl sembra fuori dalla partita, e da tutte le finali: ne ha perse quattro.
 
-Nessuno lo sapeva, ma era l'ultimo Slam vinto da Borg. Un anno e mezzo dopo, a 26 anni, avrebbe smesso.
+Poi 6-4 7-5 7-5. Il primo Slam di Ivan Lendl. McEnroe a Parigi non vincerà mai.
 
-Per rivederla: https://stopvolley.it/partite/bjorn-borg-vs-ivan-lendl-roland-garros-1981-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-03-28
+Per rivederla: https://stopvolley.it/partite/ivan-lendl-vs-john-mcenroe-roland-garros-1984-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-03-28
 
-Perché Borg ha smesso così presto? Voi che idea vi siete fatti?
+La finale persa che vi brucia ancora?
 
-Foto: Bjorn Borg · Rob Croes / Anefo / Wikimedia Commons (CC BY-SA 3.0 nl).
+Foto: Ivan Lendl · Anefo / Croes, R.C. / Wikimedia Commons (CC BY-SA 3.0 nl).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #RolandGarros #ClassicTennis #GrandSlam
 ```
 
-**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/bjorn-borg-vs-ivan-lendl-roland-garros-1981-f?utm_source=instagram&utm_medium=bio&utm_campaign=2027-03-28
+**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/ivan-lendl-vs-john-mcenroe-roland-garros-1984-f?utm_source=instagram&utm_medium=bio&utm_campaign=2027-03-28
 
-**Storia**: Sondaggio «Chi la vinse?»: Bjorn Borg / Ivan Lendl. Poi la card con adesivo link → https://stopvolley.it/partite/bjorn-borg-vs-ivan-lendl-roland-garros-1981-f?utm_source=instagram&utm_medium=story&utm_campaign=2027-03-28
+**Storia**: Sondaggio «Chi la vinse?»: Ivan Lendl / John McEnroe. Poi la card con adesivo link → https://stopvolley.it/partite/ivan-lendl-vs-john-mcenroe-roland-garros-1984-f?utm_source=instagram&utm_medium=story&utm_campaign=2027-03-28
 
 > Da rifinire: una riga di contesto narrativo sulla partita, se la conosci: il generatore non inventa il racconto
 
@@ -1281,20 +1281,20 @@ Foto: Greg Rusedski · Alexisrael / Wikimedia Commons (Public domain).
 
 ### 2027-04-04 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra&winner=Andres+Gomez&loser=Andre+Agassi&score=6-3+2-6+6-4+6-4&tourn=Roland+Garros&year=1990&round=finale&foto=%2Fplayers%2Fandres-gomez.jpg&cred=Andres+Gomez+%C2%B7+Pruneau+%2F+Wikimedia+Commons+%28CC+BY-SA+3.0%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra+%C2%B7+3h25&winner=Jim+Courier&loser=Andre+Agassi&score=3-6+6-4+2-6+6-1+6-4&tourn=Roland+Garros&year=1991&round=finale&foto=%2Fplayers%2Fjim-courier.jpg&cred=Jim+Courier+%C2%B7+Wknight94+%2F+Wikimedia+Commons+%28CC+BY-SA+3.0%29` (4x5)
 
 ```
-Andrés Gómez ha 30 anni ed è alla sua prima finale Slam. Dall'altra parte Agassi, 20 anni, completi colorati e capelli lunghi.
+Due americani in finale a Parigi, compagni di accademia da Bollettieri.
 
-Anni dopo Agassi racconterà che quel giorno giocava con il terrore che gli cadesse il parrucchino.
+Agassi è avanti due set a uno. Poi la partita cambia padrone: 3-6 6-4 2-6 6-1 6-4.
 
-Vince Gómez, 6-3 2-6 6-4 6-4. Il primo Slam di un giocatore dell'Ecuador.
+Il primo Slam di Courier. La seconda finale di fila persa a Parigi da Agassi.
 
-Il video è sul sito, link in bio → stopvolley.it/partite/andres-gomez-vs-andre-agassi-roland-garros-1990-f
+Il video è sul sito, link in bio → stopvolley.it/partite/jim-courier-vs-andre-agassi-roland-garros-1991-f
 
-Avevate letto «Open» di Agassi? Che effetto vi ha fatto?
+Quanto conta una pausa per pioggia?
 
-Foto: Andres Gomez · Pruneau / Wikimedia Commons (CC BY-SA 3.0).
+Foto: Jim Courier · Wknight94 / Wikimedia Commons (CC BY-SA 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #RolandGarros #ClassicTennis #GrandSlam
 ```
@@ -1302,24 +1302,24 @@ Foto: Andres Gomez · Pruneau / Wikimedia Commons (CC BY-SA 3.0).
 **Facebook** (link cliccabile):
 
 ```
-Andrés Gómez ha 30 anni ed è alla sua prima finale Slam. Dall'altra parte Agassi, 20 anni, completi colorati e capelli lunghi.
+Due americani in finale a Parigi, compagni di accademia da Bollettieri.
 
-Anni dopo Agassi racconterà che quel giorno giocava con il terrore che gli cadesse il parrucchino.
+Agassi è avanti due set a uno. Poi la partita cambia padrone: 3-6 6-4 2-6 6-1 6-4.
 
-Vince Gómez, 6-3 2-6 6-4 6-4. Il primo Slam di un giocatore dell'Ecuador.
+Il primo Slam di Courier. La seconda finale di fila persa a Parigi da Agassi.
 
-Il video è sul sito, https://stopvolley.it/partite/andres-gomez-vs-andre-agassi-roland-garros-1990-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-04-04
+Il video è sul sito, https://stopvolley.it/partite/jim-courier-vs-andre-agassi-roland-garros-1991-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-04-04
 
-Avevate letto «Open» di Agassi? Che effetto vi ha fatto?
+Quanto conta una pausa per pioggia?
 
-Foto: Andres Gomez · Pruneau / Wikimedia Commons (CC BY-SA 3.0).
+Foto: Jim Courier · Wknight94 / Wikimedia Commons (CC BY-SA 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #RolandGarros #ClassicTennis #GrandSlam
 ```
 
-**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/andres-gomez-vs-andre-agassi-roland-garros-1990-f?utm_source=instagram&utm_medium=bio&utm_campaign=2027-04-04
+**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/jim-courier-vs-andre-agassi-roland-garros-1991-f?utm_source=instagram&utm_medium=bio&utm_campaign=2027-04-04
 
-**Storia**: Sondaggio «Chi la vinse?»: Andres Gomez / Andre Agassi. Poi la card con adesivo link → https://stopvolley.it/partite/andres-gomez-vs-andre-agassi-roland-garros-1990-f?utm_source=instagram&utm_medium=story&utm_campaign=2027-04-04
+**Storia**: Sondaggio «Chi la vinse?»: Jim Courier / Andre Agassi. Poi la card con adesivo link → https://stopvolley.it/partite/jim-courier-vs-andre-agassi-roland-garros-1991-f?utm_source=instagram&utm_medium=story&utm_campaign=2027-04-04
 
 > Da rifinire: una riga di contesto narrativo sulla partita, se la conosci: il generatore non inventa il racconto
 
@@ -1369,20 +1369,20 @@ Foto: Jim Courier · Wknight94 / Wikimedia Commons (CC BY-SA 3.0).
 
 ### 2027-04-11 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra&winner=Mats+Wilander&loser=Guillermo+Vilas&score=1-6+7-6+6-0+6-4&tourn=Roland+Garros&year=1982&round=finale&foto=%2Ffoto-epoca%2Fmats-wilander.jpg&cred=Mats+Wilander+%C2%B7+Autore+sconosciuto+%2F+Wikimedia+Commons+%28Public+domain%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra&winner=Yannick+Noah&loser=Mats+Wilander&score=6-2+7-5+7-6&tourn=Roland+Garros&year=1983&round=finale&foto=%2Ffoto-epoca%2Fyannick-noah.jpg&cred=Yannick+Noah+%C2%B7+Autore+sconosciuto+%2F+Wikimedia+Commons+%28Public+domain%29` (4x5)
 
 ```
-Mats Wilander ha 17 anni e non è testa di serie. In semifinale, su un match point a suo favore, chiede all'arbitro di far ripetere il punto: la palla di Clerc, dice, era buona.
+Ultimo punto, Yannick Noah cade in ginocchio. Suo padre Zacharie scende in campo e lo abbraccia.
 
-In finale c'è Guillermo Vilas. Perde il primo set 1-6, poi 7-6 6-0 6-4.
+Wilander era il campione uscente. Finisce 6-2 7-5 7-6.
 
-Il più giovane vincitore del Roland Garros, fino ad allora.
+Un francese che vince il Roland Garros. Da allora nessun francese ha più vinto uno Slam in singolare.
 
-Scheda e video: link in bio → stopvolley.it/partite/mats-wilander-vs-guillermo-vilas-roland-garros-1982-f
+Scheda e video: link in bio → stopvolley.it/partite/yannick-noah-vs-mats-wilander-roland-garros-1983-f
 
-Il gesto di fair play più bello che ricordate?
+Dove eravate il giorno di Noah?
 
-Foto: Mats Wilander · Autore sconosciuto / Wikimedia Commons (Public domain).
+Foto: Yannick Noah · Autore sconosciuto / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #RolandGarros #ClassicTennis #GrandSlam
 ```
@@ -1390,24 +1390,24 @@ Foto: Mats Wilander · Autore sconosciuto / Wikimedia Commons (Public domain).
 **Facebook** (link cliccabile):
 
 ```
-Mats Wilander ha 17 anni e non è testa di serie. In semifinale, su un match point a suo favore, chiede all'arbitro di far ripetere il punto: la palla di Clerc, dice, era buona.
+Ultimo punto, Yannick Noah cade in ginocchio. Suo padre Zacharie scende in campo e lo abbraccia.
 
-In finale c'è Guillermo Vilas. Perde il primo set 1-6, poi 7-6 6-0 6-4.
+Wilander era il campione uscente. Finisce 6-2 7-5 7-6.
 
-Il più giovane vincitore del Roland Garros, fino ad allora.
+Un francese che vince il Roland Garros. Da allora nessun francese ha più vinto uno Slam in singolare.
 
-Scheda e video: https://stopvolley.it/partite/mats-wilander-vs-guillermo-vilas-roland-garros-1982-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-04-11
+Scheda e video: https://stopvolley.it/partite/yannick-noah-vs-mats-wilander-roland-garros-1983-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-04-11
 
-Il gesto di fair play più bello che ricordate?
+Dove eravate il giorno di Noah?
 
-Foto: Mats Wilander · Autore sconosciuto / Wikimedia Commons (Public domain).
+Foto: Yannick Noah · Autore sconosciuto / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #RolandGarros #ClassicTennis #GrandSlam
 ```
 
-**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/mats-wilander-vs-guillermo-vilas-roland-garros-1982-f?utm_source=instagram&utm_medium=bio&utm_campaign=2027-04-11
+**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/yannick-noah-vs-mats-wilander-roland-garros-1983-f?utm_source=instagram&utm_medium=bio&utm_campaign=2027-04-11
 
-**Storia**: Sondaggio «Chi la vinse?»: Mats Wilander / Guillermo Vilas. Poi la card con adesivo link → https://stopvolley.it/partite/mats-wilander-vs-guillermo-vilas-roland-garros-1982-f?utm_source=instagram&utm_medium=story&utm_campaign=2027-04-11
+**Storia**: Sondaggio «Chi la vinse?»: Yannick Noah / Mats Wilander. Poi la card con adesivo link → https://stopvolley.it/partite/yannick-noah-vs-mats-wilander-roland-garros-1983-f?utm_source=instagram&utm_medium=story&utm_campaign=2027-04-11
 
 > Da rifinire: una riga di contesto narrativo sulla partita, se la conosci: il generatore non inventa il racconto
 
@@ -1457,20 +1457,20 @@ Foto: Ivan Ljubicic · Orlovic / Wikimedia Commons (CC BY-SA 3.0).
 
 ### 2027-04-18 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra&winner=Ivan+Lendl&loser=Mikael+Pernfors&score=6-3+6-2+6-4&tourn=Roland+Garros&year=1986&round=finale&foto=%2Ffoto-epoca%2Fivan-lendl-3.jpg&cred=Ivan+Lendl+%C2%B7+Anefo+%2F+Croes%2C+R.C.+%2F+Wikimedia+Commons+%28CC+BY-SA+3.0+nl%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra&winner=Bjorn+Borg&loser=Ivan+Lendl&score=6-1+4-6+6-2+3-6+6-1&tourn=Roland+Garros&year=1981&round=finale&foto=%2Ffoto-epoca%2Fbjorn-borg-2.jpg&cred=Bjorn+Borg+%C2%B7+Rob+Croes+%2F+Anefo+%2F+Wikimedia+Commons+%28CC+BY-SA+3.0+nl%29` (4x5)
 
 ```
-Mikael Pernfors arrivava dai campionati universitari americani, dove aveva vinto due titoli con la University of Georgia. Al primo Roland Garros arriva fino in finale.
+Il sesto Roland Garros di Björn Borg. Davanti, un Lendl di 21 anni alla sua prima finale Slam.
 
-Lì c'è Lendl, numero 1 del mondo. 6-3 6-2 6-4, senza storia.
+Cinque set, 6-1 4-6 6-2 3-6 6-1.
 
-Il secondo Roland Garros di Lendl. Ne vincerà un terzo l'anno dopo.
+Nessuno lo sapeva, ma era l'ultimo Slam vinto da Borg. Un anno e mezzo dopo, a 26 anni, avrebbe smesso.
 
-Per rivederla: link in bio → stopvolley.it/partite/ivan-lendl-vs-mikael-pernfors-roland-garros-1986-f
+Per rivederla: link in bio → stopvolley.it/partite/bjorn-borg-vs-ivan-lendl-roland-garros-1981-f
 
-Dove eravate quel giorno? Raccontatecelo nei commenti.
+Perché Borg ha smesso così presto? Voi che idea vi siete fatti?
 
-Foto: Ivan Lendl · Anefo / Croes, R.C. / Wikimedia Commons (CC BY-SA 3.0 nl).
+Foto: Bjorn Borg · Rob Croes / Anefo / Wikimedia Commons (CC BY-SA 3.0 nl).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #RolandGarros #ClassicTennis #GrandSlam
 ```
@@ -1478,24 +1478,24 @@ Foto: Ivan Lendl · Anefo / Croes, R.C. / Wikimedia Commons (CC BY-SA 3.0 nl).
 **Facebook** (link cliccabile):
 
 ```
-Mikael Pernfors arrivava dai campionati universitari americani, dove aveva vinto due titoli con la University of Georgia. Al primo Roland Garros arriva fino in finale.
+Il sesto Roland Garros di Björn Borg. Davanti, un Lendl di 21 anni alla sua prima finale Slam.
 
-Lì c'è Lendl, numero 1 del mondo. 6-3 6-2 6-4, senza storia.
+Cinque set, 6-1 4-6 6-2 3-6 6-1.
 
-Il secondo Roland Garros di Lendl. Ne vincerà un terzo l'anno dopo.
+Nessuno lo sapeva, ma era l'ultimo Slam vinto da Borg. Un anno e mezzo dopo, a 26 anni, avrebbe smesso.
 
-Per rivederla: https://stopvolley.it/partite/ivan-lendl-vs-mikael-pernfors-roland-garros-1986-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-04-18
+Per rivederla: https://stopvolley.it/partite/bjorn-borg-vs-ivan-lendl-roland-garros-1981-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-04-18
 
-Dove eravate quel giorno? Raccontatecelo nei commenti.
+Perché Borg ha smesso così presto? Voi che idea vi siete fatti?
 
-Foto: Ivan Lendl · Anefo / Croes, R.C. / Wikimedia Commons (CC BY-SA 3.0 nl).
+Foto: Bjorn Borg · Rob Croes / Anefo / Wikimedia Commons (CC BY-SA 3.0 nl).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #RolandGarros #ClassicTennis #GrandSlam
 ```
 
-**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/ivan-lendl-vs-mikael-pernfors-roland-garros-1986-f?utm_source=instagram&utm_medium=bio&utm_campaign=2027-04-18
+**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/bjorn-borg-vs-ivan-lendl-roland-garros-1981-f?utm_source=instagram&utm_medium=bio&utm_campaign=2027-04-18
 
-**Storia**: Sondaggio «Chi la vinse?»: Ivan Lendl / Mikael Pernfors. Poi la card con adesivo link → https://stopvolley.it/partite/ivan-lendl-vs-mikael-pernfors-roland-garros-1986-f?utm_source=instagram&utm_medium=story&utm_campaign=2027-04-18
+**Storia**: Sondaggio «Chi la vinse?»: Bjorn Borg / Ivan Lendl. Poi la card con adesivo link → https://stopvolley.it/partite/bjorn-borg-vs-ivan-lendl-roland-garros-1981-f?utm_source=instagram&utm_medium=story&utm_campaign=2027-04-18
 
 > Da rifinire: una riga di contesto narrativo sulla partita, se la conosci: il generatore non inventa il racconto
 
@@ -1545,45 +1545,45 @@ Foto: Henri Leconte · Andrew Campbell / Wikimedia Commons (CC BY 2.0).
 
 ### 2027-04-25 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra&winner=Michael+Chang&loser=Stefan+Edberg&score=6-1+3-6+4-6+6-4+6-2&tourn=Roland+Garros&year=1989&round=finale&foto=%2Ffoto-epoca%2Fmichael-chang.jpg&cred=Michael+Chang+%C2%B7+James+Phelps+from+USA+%2F+Wikimedia+Commons+%28CC+BY+2.0%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra+%C2%B7+2h52&winner=Andre+Agassi&loser=Andrei+Medvedev&score=1-6+2-6+6-4+6-3+6-4&tourn=Roland+Garros&year=1999&round=finale&foto=%2Ffoto-epoca%2Fandre-agassi-2.jpg&cred=Andre+Agassi+%C2%B7+Wikigo+%2F+Wikimedia+Commons+%28CC+BY+3.0%29` (4x5)
 
 ```
-Agli ottavi, contro Lendl, coi crampi, aveva servito dal basso. In finale c'è Stefan Edberg.
+Due anni prima Andre Agassi era sceso al numero 141 del mondo e giocava i Challenger.
 
-Chang perde il secondo e il terzo set ed è sotto due set a uno. Ne esce 6-4 6-2.
+In finale perde i primi due set 1-6 2-6 contro Andrej Medvedev. Poi 6-4 6-3 6-4.
 
-A 17 anni e 3 mesi diventa il più giovane vincitore di uno Slam maschile. Un record che regge ancora.
+Con questo titolo Agassi ha vinto tutti e quattro gli Slam. Prima di lui, in era Open, c'era riuscito solo Rod Laver.
 
-Il video è sul sito, link in bio → stopvolley.it/partite/michael-chang-vs-stefan-edberg-roland-garros-1989-f
+Il video è sul sito, link in bio → stopvolley.it/partite/andre-agassi-vs-andrei-medvedev-roland-garros-1999-f
 
-Il servizio dal basso di Chang: furbizia o genio?
+La rimonta di Agassi: la ricordate in diretta?
 
-Foto: Michael Chang · James Phelps from USA / Wikimedia Commons (CC BY 2.0).
+Foto: Andre Agassi · Wikigo / Wikimedia Commons (CC BY 3.0).
 
-#Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #RolandGarros #ClassicTennis #GrandSlam
+#Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #RolandGarros #ClassicTennis #GrandSlam
 ```
 
 **Facebook** (link cliccabile):
 
 ```
-Agli ottavi, contro Lendl, coi crampi, aveva servito dal basso. In finale c'è Stefan Edberg.
+Due anni prima Andre Agassi era sceso al numero 141 del mondo e giocava i Challenger.
 
-Chang perde il secondo e il terzo set ed è sotto due set a uno. Ne esce 6-4 6-2.
+In finale perde i primi due set 1-6 2-6 contro Andrej Medvedev. Poi 6-4 6-3 6-4.
 
-A 17 anni e 3 mesi diventa il più giovane vincitore di uno Slam maschile. Un record che regge ancora.
+Con questo titolo Agassi ha vinto tutti e quattro gli Slam. Prima di lui, in era Open, c'era riuscito solo Rod Laver.
 
-Il video è sul sito, https://stopvolley.it/partite/michael-chang-vs-stefan-edberg-roland-garros-1989-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-04-25
+Il video è sul sito, https://stopvolley.it/partite/andre-agassi-vs-andrei-medvedev-roland-garros-1999-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-04-25
 
-Il servizio dal basso di Chang: furbizia o genio?
+La rimonta di Agassi: la ricordate in diretta?
 
-Foto: Michael Chang · James Phelps from USA / Wikimedia Commons (CC BY 2.0).
+Foto: Andre Agassi · Wikigo / Wikimedia Commons (CC BY 3.0).
 
-#Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #RolandGarros #ClassicTennis #GrandSlam
+#Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #RolandGarros #ClassicTennis #GrandSlam
 ```
 
-**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/michael-chang-vs-stefan-edberg-roland-garros-1989-f?utm_source=instagram&utm_medium=bio&utm_campaign=2027-04-25
+**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/andre-agassi-vs-andrei-medvedev-roland-garros-1999-f?utm_source=instagram&utm_medium=bio&utm_campaign=2027-04-25
 
-**Storia**: Sondaggio «Chi la vinse?»: Michael Chang / Stefan Edberg. Poi la card con adesivo link → https://stopvolley.it/partite/michael-chang-vs-stefan-edberg-roland-garros-1989-f?utm_source=instagram&utm_medium=story&utm_campaign=2027-04-25
+**Storia**: Sondaggio «Chi la vinse?»: Andre Agassi / Andrei Medvedev. Poi la card con adesivo link → https://stopvolley.it/partite/andre-agassi-vs-andrei-medvedev-roland-garros-1999-f?utm_source=instagram&utm_medium=story&utm_campaign=2027-04-25
 
 > Da rifinire: una riga di contesto narrativo sulla partita, se la conosci: il generatore non inventa il racconto
 
@@ -1633,45 +1633,45 @@ Foto: Marc Kevin Goellner · original picture taken by TwoWingsSr derivative wor
 
 ### 2027-05-02 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra+%C2%B7+2h52&winner=Andre+Agassi&loser=Andrei+Medvedev&score=1-6+2-6+6-4+6-3+6-4&tourn=Roland+Garros&year=1999&round=finale&foto=%2Ffoto-epoca%2Fandre-agassi-2.jpg&cred=Andre+Agassi+%C2%B7+Wikigo+%2F+Wikimedia+Commons+%28CC+BY+3.0%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra&winner=Mats+Wilander&loser=Guillermo+Vilas&score=1-6+7-6+6-0+6-4&tourn=Roland+Garros&year=1982&round=finale&foto=%2Ffoto-epoca%2Fmats-wilander.jpg&cred=Mats+Wilander+%C2%B7+Autore+sconosciuto+%2F+Wikimedia+Commons+%28Public+domain%29` (4x5)
 
 ```
-Due anni prima Andre Agassi era sceso al numero 141 del mondo e giocava i Challenger.
+Mats Wilander ha 17 anni e non è testa di serie. In semifinale, su un match point a suo favore, chiede all'arbitro di far ripetere il punto: la palla di Clerc, dice, era buona.
 
-In finale perde i primi due set 1-6 2-6 contro Andrej Medvedev. Poi 6-4 6-3 6-4.
+In finale c'è Guillermo Vilas. Perde il primo set 1-6, poi 7-6 6-0 6-4.
 
-Con questo titolo Agassi ha vinto tutti e quattro gli Slam. Prima di lui, in era Open, c'era riuscito solo Rod Laver.
+Il più giovane vincitore del Roland Garros, fino ad allora.
 
-Scheda e video: link in bio → stopvolley.it/partite/andre-agassi-vs-andrei-medvedev-roland-garros-1999-f
+Scheda e video: link in bio → stopvolley.it/partite/mats-wilander-vs-guillermo-vilas-roland-garros-1982-f
 
-La rimonta di Agassi: la ricordate in diretta?
+Il gesto di fair play più bello che ricordate?
 
-Foto: Andre Agassi · Wikigo / Wikimedia Commons (CC BY 3.0).
+Foto: Mats Wilander · Autore sconosciuto / Wikimedia Commons (Public domain).
 
-#Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #RolandGarros #ClassicTennis #GrandSlam
+#Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #RolandGarros #ClassicTennis #GrandSlam
 ```
 
 **Facebook** (link cliccabile):
 
 ```
-Due anni prima Andre Agassi era sceso al numero 141 del mondo e giocava i Challenger.
+Mats Wilander ha 17 anni e non è testa di serie. In semifinale, su un match point a suo favore, chiede all'arbitro di far ripetere il punto: la palla di Clerc, dice, era buona.
 
-In finale perde i primi due set 1-6 2-6 contro Andrej Medvedev. Poi 6-4 6-3 6-4.
+In finale c'è Guillermo Vilas. Perde il primo set 1-6, poi 7-6 6-0 6-4.
 
-Con questo titolo Agassi ha vinto tutti e quattro gli Slam. Prima di lui, in era Open, c'era riuscito solo Rod Laver.
+Il più giovane vincitore del Roland Garros, fino ad allora.
 
-Scheda e video: https://stopvolley.it/partite/andre-agassi-vs-andrei-medvedev-roland-garros-1999-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-05-02
+Scheda e video: https://stopvolley.it/partite/mats-wilander-vs-guillermo-vilas-roland-garros-1982-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-05-02
 
-La rimonta di Agassi: la ricordate in diretta?
+Il gesto di fair play più bello che ricordate?
 
-Foto: Andre Agassi · Wikigo / Wikimedia Commons (CC BY 3.0).
+Foto: Mats Wilander · Autore sconosciuto / Wikimedia Commons (Public domain).
 
-#Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #RolandGarros #ClassicTennis #GrandSlam
+#Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #RolandGarros #ClassicTennis #GrandSlam
 ```
 
-**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/andre-agassi-vs-andrei-medvedev-roland-garros-1999-f?utm_source=instagram&utm_medium=bio&utm_campaign=2027-05-02
+**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/mats-wilander-vs-guillermo-vilas-roland-garros-1982-f?utm_source=instagram&utm_medium=bio&utm_campaign=2027-05-02
 
-**Storia**: Sondaggio «Chi la vinse?»: Andre Agassi / Andrei Medvedev. Poi la card con adesivo link → https://stopvolley.it/partite/andre-agassi-vs-andrei-medvedev-roland-garros-1999-f?utm_source=instagram&utm_medium=story&utm_campaign=2027-05-02
+**Storia**: Sondaggio «Chi la vinse?»: Mats Wilander / Guillermo Vilas. Poi la card con adesivo link → https://stopvolley.it/partite/mats-wilander-vs-guillermo-vilas-roland-garros-1982-f?utm_source=instagram&utm_medium=story&utm_campaign=2027-05-02
 
 > Da rifinire: una riga di contesto narrativo sulla partita, se la conosci: il generatore non inventa il racconto
 
@@ -1721,20 +1721,20 @@ Foto: Bohdan Ulihrach · David Sedlecký / Wikimedia Commons (CC BY-SA 3.0).
 
 ### 2027-05-09 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra&winner=Mats+Wilander&loser=Ivan+Lendl&score=3-6+6-4+6-2+6-2&tourn=Roland+Garros&year=1985&round=finale&foto=%2Ffoto-epoca%2Fmats-wilander.jpg&cred=Mats+Wilander+%C2%B7+Autore+sconosciuto+%2F+Wikimedia+Commons+%28Public+domain%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra&winner=Ivan+Lendl&loser=Mikael+Pernfors&score=6-3+6-2+6-4&tourn=Roland+Garros&year=1986&round=finale&foto=%2Ffoto-epoca%2Fivan-lendl-3.jpg&cred=Ivan+Lendl+%C2%B7+Anefo+%2F+Croes%2C+R.C.+%2F+Wikimedia+Commons+%28CC+BY-SA+3.0+nl%29` (4x5)
 
 ```
-Lendl campione in carica, numero 2 del mondo. Wilander perde il primo set 3-6.
+Mikael Pernfors arrivava dai campionati universitari americani, dove aveva vinto due titoli con la University of Georgia. Al primo Roland Garros arriva fino in finale.
 
-Poi Lendl non vince più un set: 6-4 6-2 6-2. Il secondo Roland Garros di Wilander, tre anni dopo il primo.
+Lì c'è Lendl, numero 1 del mondo. 6-3 6-2 6-4, senza storia.
 
-Due anni dopo Lendl si prenderà la rivincita, nella stessa finale.
+Il secondo Roland Garros di Lendl. Ne vincerà un terzo l'anno dopo.
 
-Per rivederla: link in bio → stopvolley.it/partite/mats-wilander-vs-ivan-lendl-roland-garros-1985-f
+Per rivederla: link in bio → stopvolley.it/partite/ivan-lendl-vs-mikael-pernfors-roland-garros-1986-f
 
-Wilander o Lendl: per chi tifavate negli anni '80?
+Qual è la prima immagine che vi torna in mente di questa partita?
 
-Foto: Mats Wilander · Autore sconosciuto / Wikimedia Commons (Public domain).
+Foto: Ivan Lendl · Anefo / Croes, R.C. / Wikimedia Commons (CC BY-SA 3.0 nl).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #RolandGarros #ClassicTennis #GrandSlam
 ```
@@ -1742,24 +1742,24 @@ Foto: Mats Wilander · Autore sconosciuto / Wikimedia Commons (Public domain).
 **Facebook** (link cliccabile):
 
 ```
-Lendl campione in carica, numero 2 del mondo. Wilander perde il primo set 3-6.
+Mikael Pernfors arrivava dai campionati universitari americani, dove aveva vinto due titoli con la University of Georgia. Al primo Roland Garros arriva fino in finale.
 
-Poi Lendl non vince più un set: 6-4 6-2 6-2. Il secondo Roland Garros di Wilander, tre anni dopo il primo.
+Lì c'è Lendl, numero 1 del mondo. 6-3 6-2 6-4, senza storia.
 
-Due anni dopo Lendl si prenderà la rivincita, nella stessa finale.
+Il secondo Roland Garros di Lendl. Ne vincerà un terzo l'anno dopo.
 
-Per rivederla: https://stopvolley.it/partite/mats-wilander-vs-ivan-lendl-roland-garros-1985-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-05-09
+Per rivederla: https://stopvolley.it/partite/ivan-lendl-vs-mikael-pernfors-roland-garros-1986-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-05-09
 
-Wilander o Lendl: per chi tifavate negli anni '80?
+Qual è la prima immagine che vi torna in mente di questa partita?
 
-Foto: Mats Wilander · Autore sconosciuto / Wikimedia Commons (Public domain).
+Foto: Ivan Lendl · Anefo / Croes, R.C. / Wikimedia Commons (CC BY-SA 3.0 nl).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #RolandGarros #ClassicTennis #GrandSlam
 ```
 
-**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/mats-wilander-vs-ivan-lendl-roland-garros-1985-f?utm_source=instagram&utm_medium=bio&utm_campaign=2027-05-09
+**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/ivan-lendl-vs-mikael-pernfors-roland-garros-1986-f?utm_source=instagram&utm_medium=bio&utm_campaign=2027-05-09
 
-**Storia**: Sondaggio «Chi la vinse?»: Mats Wilander / Ivan Lendl. Poi la card con adesivo link → https://stopvolley.it/partite/mats-wilander-vs-ivan-lendl-roland-garros-1985-f?utm_source=instagram&utm_medium=story&utm_campaign=2027-05-09
+**Storia**: Sondaggio «Chi la vinse?»: Ivan Lendl / Mikael Pernfors. Poi la card con adesivo link → https://stopvolley.it/partite/ivan-lendl-vs-mikael-pernfors-roland-garros-1986-f?utm_source=instagram&utm_medium=story&utm_campaign=2027-05-09
 
 > Da rifinire: una riga di contesto narrativo sulla partita, se la conosci: il generatore non inventa il racconto
 
@@ -1897,20 +1897,20 @@ Foto: Andrei Cherkasov · Leo Medvedev / Wikimedia Commons (CC BY-SA 4.0).
 
 ### 2027-05-23 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra&winner=Bjorn+Borg&loser=Vitas+Gerulaitis&score=6-4+6-1+6-2&tourn=Roland+Garros&year=1980&round=finale&foto=%2Ffoto-epoca%2Fbjorn-borg.jpg&cred=Bjorn+Borg+%C2%B7+Cornel+Mocanu+%2F+agerpres.ro+%2F+Wikimedia+Commons+%28Public+domain%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra&winner=Mats+Wilander&loser=Henri+Leconte&score=7-5+6-2+6-1&tourn=Roland+Garros&year=1988&round=finale&foto=%2Ffoto-epoca%2Fmats-wilander.jpg&cred=Mats+Wilander+%C2%B7+Autore+sconosciuto+%2F+Wikimedia+Commons+%28Public+domain%29` (4x5)
 
 ```
-Il quinto Roland Garros di Björn Borg, il terzo di fila.
+Henri Leconte, mancino, imprevedibile, idolo di casa. Tutto lo stadio è con lui.
 
-Dall'altra parte Vitas Gerulaitis, l'amico newyorkese delle notti allo Studio 54. 6-4 6-1 6-2.
+Wilander non gli lascia spazio: 7-5 6-2 6-1.
 
-Un mese dopo Borg vincerà il quinto Wimbledon di fila, al tie-break più famoso della storia.
+Il terzo Roland Garros di Wilander e il secondo dei tre Slam di quel 1988.
 
-Scheda e video: link in bio → stopvolley.it/partite/bjorn-borg-vs-vitas-gerulaitis-roland-garros-1980-f
+Scheda e video: link in bio → stopvolley.it/partite/mats-wilander-vs-henri-leconte-roland-garros-1988-f
 
-Borg aveva un punto debole? Diteci quale.
+Leconte: genio o incompiuto?
 
-Foto: Bjorn Borg · Cornel Mocanu / agerpres.ro / Wikimedia Commons (Public domain).
+Foto: Mats Wilander · Autore sconosciuto / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #RolandGarros #ClassicTennis #GrandSlam
 ```
@@ -1918,24 +1918,24 @@ Foto: Bjorn Borg · Cornel Mocanu / agerpres.ro / Wikimedia Commons (Public doma
 **Facebook** (link cliccabile):
 
 ```
-Il quinto Roland Garros di Björn Borg, il terzo di fila.
+Henri Leconte, mancino, imprevedibile, idolo di casa. Tutto lo stadio è con lui.
 
-Dall'altra parte Vitas Gerulaitis, l'amico newyorkese delle notti allo Studio 54. 6-4 6-1 6-2.
+Wilander non gli lascia spazio: 7-5 6-2 6-1.
 
-Un mese dopo Borg vincerà il quinto Wimbledon di fila, al tie-break più famoso della storia.
+Il terzo Roland Garros di Wilander e il secondo dei tre Slam di quel 1988.
 
-Scheda e video: https://stopvolley.it/partite/bjorn-borg-vs-vitas-gerulaitis-roland-garros-1980-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-05-23
+Scheda e video: https://stopvolley.it/partite/mats-wilander-vs-henri-leconte-roland-garros-1988-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-05-23
 
-Borg aveva un punto debole? Diteci quale.
+Leconte: genio o incompiuto?
 
-Foto: Bjorn Borg · Cornel Mocanu / agerpres.ro / Wikimedia Commons (Public domain).
+Foto: Mats Wilander · Autore sconosciuto / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #RolandGarros #ClassicTennis #GrandSlam
 ```
 
-**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/bjorn-borg-vs-vitas-gerulaitis-roland-garros-1980-f?utm_source=instagram&utm_medium=bio&utm_campaign=2027-05-23
+**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/mats-wilander-vs-henri-leconte-roland-garros-1988-f?utm_source=instagram&utm_medium=bio&utm_campaign=2027-05-23
 
-**Storia**: Sondaggio «Chi la vinse?»: Bjorn Borg / Vitas Gerulaitis. Poi la card con adesivo link → https://stopvolley.it/partite/bjorn-borg-vs-vitas-gerulaitis-roland-garros-1980-f?utm_source=instagram&utm_medium=story&utm_campaign=2027-05-23
+**Storia**: Sondaggio «Chi la vinse?»: Mats Wilander / Henri Leconte. Poi la card con adesivo link → https://stopvolley.it/partite/mats-wilander-vs-henri-leconte-roland-garros-1988-f?utm_source=instagram&utm_medium=story&utm_campaign=2027-05-23
 
 > Da rifinire: una riga di contesto narrativo sulla partita, se la conosci: il generatore non inventa il racconto
 
@@ -1985,20 +1985,20 @@ Foto: Eric Winogradsky · Mamiejeanjean / Wikimedia Commons (CC BY-SA 3.0).
 
 ### 2027-05-30 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra&winner=Mats+Wilander&loser=Henri+Leconte&score=7-5+6-2+6-1&tourn=Roland+Garros&year=1988&round=finale&foto=%2Ffoto-epoca%2Fmats-wilander.jpg&cred=Mats+Wilander+%C2%B7+Autore+sconosciuto+%2F+Wikimedia+Commons+%28Public+domain%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra&winner=Bjorn+Borg&loser=Vitas+Gerulaitis&score=6-4+6-1+6-2&tourn=Roland+Garros&year=1980&round=finale&foto=%2Ffoto-epoca%2Fbjorn-borg.jpg&cred=Bjorn+Borg+%C2%B7+Cornel+Mocanu+%2F+agerpres.ro+%2F+Wikimedia+Commons+%28Public+domain%29` (4x5)
 
 ```
-Henri Leconte, mancino, imprevedibile, idolo di casa. Tutto lo stadio è con lui.
+Il quinto Roland Garros di Björn Borg, il terzo di fila.
 
-Wilander non gli lascia spazio: 7-5 6-2 6-1.
+Dall'altra parte Vitas Gerulaitis, l'amico newyorkese delle notti allo Studio 54. 6-4 6-1 6-2.
 
-Il terzo Roland Garros di Wilander e il secondo dei tre Slam di quel 1988.
+Un mese dopo Borg vincerà il quinto Wimbledon di fila, al tie-break più famoso della storia.
 
-Per rivederla: link in bio → stopvolley.it/partite/mats-wilander-vs-henri-leconte-roland-garros-1988-f
+Per rivederla: link in bio → stopvolley.it/partite/bjorn-borg-vs-vitas-gerulaitis-roland-garros-1980-f
 
-Leconte: genio o incompiuto?
+Borg aveva un punto debole? Diteci quale.
 
-Foto: Mats Wilander · Autore sconosciuto / Wikimedia Commons (Public domain).
+Foto: Bjorn Borg · Cornel Mocanu / agerpres.ro / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #RolandGarros #ClassicTennis #GrandSlam
 ```
@@ -2006,24 +2006,24 @@ Foto: Mats Wilander · Autore sconosciuto / Wikimedia Commons (Public domain).
 **Facebook** (link cliccabile):
 
 ```
-Henri Leconte, mancino, imprevedibile, idolo di casa. Tutto lo stadio è con lui.
+Il quinto Roland Garros di Björn Borg, il terzo di fila.
 
-Wilander non gli lascia spazio: 7-5 6-2 6-1.
+Dall'altra parte Vitas Gerulaitis, l'amico newyorkese delle notti allo Studio 54. 6-4 6-1 6-2.
 
-Il terzo Roland Garros di Wilander e il secondo dei tre Slam di quel 1988.
+Un mese dopo Borg vincerà il quinto Wimbledon di fila, al tie-break più famoso della storia.
 
-Per rivederla: https://stopvolley.it/partite/mats-wilander-vs-henri-leconte-roland-garros-1988-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-05-30
+Per rivederla: https://stopvolley.it/partite/bjorn-borg-vs-vitas-gerulaitis-roland-garros-1980-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-05-30
 
-Leconte: genio o incompiuto?
+Borg aveva un punto debole? Diteci quale.
 
-Foto: Mats Wilander · Autore sconosciuto / Wikimedia Commons (Public domain).
+Foto: Bjorn Borg · Cornel Mocanu / agerpres.ro / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #RolandGarros #ClassicTennis #GrandSlam
 ```
 
-**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/mats-wilander-vs-henri-leconte-roland-garros-1988-f?utm_source=instagram&utm_medium=bio&utm_campaign=2027-05-30
+**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/bjorn-borg-vs-vitas-gerulaitis-roland-garros-1980-f?utm_source=instagram&utm_medium=bio&utm_campaign=2027-05-30
 
-**Storia**: Sondaggio «Chi la vinse?»: Mats Wilander / Henri Leconte. Poi la card con adesivo link → https://stopvolley.it/partite/mats-wilander-vs-henri-leconte-roland-garros-1988-f?utm_source=instagram&utm_medium=story&utm_campaign=2027-05-30
+**Storia**: Sondaggio «Chi la vinse?»: Bjorn Borg / Vitas Gerulaitis. Poi la card con adesivo link → https://stopvolley.it/partite/bjorn-borg-vs-vitas-gerulaitis-roland-garros-1980-f?utm_source=instagram&utm_medium=story&utm_campaign=2027-05-30
 
 > Da rifinire: una riga di contesto narrativo sulla partita, se la conosci: il generatore non inventa il racconto
 
