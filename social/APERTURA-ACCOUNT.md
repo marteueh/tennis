@@ -13,7 +13,9 @@ escono firmati «Stopvolley».
 
 1. facebook.com/pages/create → nome `Stopvolley`, categoria *Sito web di
    sport*, stessa foto profilo, sito `https://stopvolley.it`.
-2. Nome utente della Pagina: `stopvolley.it` se libero.
+2. Nome utente della Pagina: **`stopvolley.it`**, lo stesso di Instagram
+   (Impostazioni → Nome utente). Se fosse occupato, `stopvolleyit`, e lo
+   stesso va usato anche su Instagram: i due account devono chiamarsi uguale.
 
 ## 2. Instagram (dal telefono, 10 minuti)
 
@@ -24,7 +26,8 @@ escono firmati «Stopvolley».
    usa la Gmail e cambia l'email dopo, da Impostazioni → Centro gestione
    account → Dati personali.
 2. Nome utente: **`stopvolley.it`** (`stopvolley` risulta occupato).
-3. Nome: `Stopvolley — archivio del tennis 1980-2002`
+3. Nome: `Stopvolley`, identico a quello della Pagina. Il «di cosa si
+   tratta» lo dicono la bio e la categoria.
 4. Foto profilo: `social/profilo-instagram.png` (monogramma SV).
 5. Impostazioni → **Tipo di account e strumenti → Passa a un account per
    professionisti → Azienda**, categoria *Sito web di sport* (oppure
