@@ -47,9 +47,12 @@ escono firmati «Stopvolley».
    https://stopvolley.it/?utm_source=instagram&utm_medium=bio&utm_campaign=profilo
    ```
 
+   Titolo del link: `stopvolley.it — l'archivio`.
+
    Instagram ne accetta fino a 5: la domenica aggiungi in cima il link della
    partita del giorno (lo trovi nella didascalia del calendario) con
-   `?utm_source=instagram&utm_medium=bio&utm_campaign=partita`.
+   `?utm_source=instagram&utm_medium=bio&utm_campaign=partita`. Titolo: `La partita di oggi ▶`;
+   il lunedì si toglie.
 
 8. **Collega Instagram alla Pagina** (indispensabile per la pubblicazione
    automatica): dal computer, come Pagina Stopvolley, Impostazioni →
