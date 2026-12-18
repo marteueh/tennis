@@ -58,10 +58,11 @@ Orari: martedì 19:30 «Il numero», domenica 11:00 «La partita».
 
 ## 4. Il giorno dell'apertura (lunedì 21 dicembre)
 
-Pubblica il post di apertura (card `cards/2026-12-21-apertura.png`,
-didascalia sotto) e **fissalo in alto** (… → Fissa sul profilo). Il giorno
-dopo parte il calendario. Non cercare visibilità prima di avere 5-6 post in
-griglia, cioè per le prime tre settimane.
+Prima pubblica i cinque post extra di `apertura-extra.md`, nell'ordine,
+a qualche minuto l'uno dall'altro. Per ultimo il post di apertura (card
+`cards/2026-12-21-apertura.png`, didascalia sotto), da **fissare in alto**
+(… → Fissa sul profilo). Così il profilo parte con due righe piene. Il giorno
+dopo parte il calendario.
 
 Didascalia del post di apertura:
 
