@@ -12,6 +12,7 @@
  */
 import fs from 'node:fs'
 import path from 'node:path'
+import { nomeCard } from './social_nomi.mjs'
 
 const RADICE = path.join(import.meta.dirname, '..')
 const CALENDARIO = path.join(RADICE, 'social', 'calendario.json')
@@ -41,7 +42,7 @@ let fatti = 0
 let falliti = 0
 
 for (const p of post) {
-  const nome = `${p.data}-${p.tipo}-${(p.slug ?? p.titolo ?? '').toString().slice(0, 40).replace(/[^a-z0-9]+/gi, '-').replace(/^-|-$/g, '').toLowerCase()}.png`
+  const nome = `${nomeCard(p)}.png`
   const dest = path.join(DESTINAZIONE, nome)
 
   try {
