@@ -1,5 +1,17 @@
 # Piano editoriale Instagram — Stopvolley
 
+> **Aggiornamento 18 dicembre 2026 — vale sopra il resto del documento.**
+> - Frequenza ridotta a **2 post a settimana**: martedì 19:30 «Il numero»,
+>   domenica 11:00 «La partita». «Fuori dal campo» e «Il ritratto» sono
+>   sospese (le righe sono commentate in `SCHEMA` del generatore).
+> - Partenza **4 gennaio 2027**; le prime 3 settimane a tema Australian Open
+>   (`--tema "Australian Open" --settimane-tema 3`).
+> - Il prerequisito del dominio è risolto: il sito è su stopvolley.it ed è
+>   aperto ai motori di ricerca dal 18/12.
+> - Foto dei giocatori verificate il 18/12 (48 tolte perché omonimi): restano
+>   comunque fuori dalle card.
+> - Istruzioni per aprire gli account: `APERTURA-ACCOUNT.md`.
+
 Versione 1, 15 agosto 2026. Sostituisce la sezione 8 del brief per la parte
 Instagram: il brief era stato scritto prima che l'archivio esistesse, questo
 piano parte da quello che l'archivio contiene davvero.
