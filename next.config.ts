@@ -12,6 +12,17 @@ const nextConfig: NextConfig = {
       { protocol: 'https', hostname: 'upload.wikimedia.org' },
     ],
   },
+  // Un solo indirizzo pubblico: www e il dominio di prova Eurhosting rimandano
+  // in modo permanente a stopvolley.it (stesso percorso, stessa query).
+  // Il cron della newsletter chiama 127.0.0.1:3000 e non è toccato.
+  async redirects() {
+    return ['www.stopvolley.it', 'tennis.customerserver083004.eurhosting.net'].map((host) => ({
+      source: '/:path*',
+      has: [{ type: 'host' as const, value: host }],
+      destination: 'https://stopvolley.it/:path*',
+      permanent: true,
+    }))
+  },
 }
 
 export default nextConfig
