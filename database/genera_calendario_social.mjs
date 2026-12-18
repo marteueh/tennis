@@ -84,20 +84,22 @@ const tag = (tipo, anno, torneo) =>
 // ── Foto ────────────────────────────────────────────────────────────────
 
 /**
- * Foto sulle card solo se la licenza è stata ritrovata su Commons (verifica
- * del 18/12/2026). Queste nove hanno il soggetto giusto ma nessuna fonte
- * ritrovata; i crediti rimasti con il «(CC-BY-SA)» generico sono nello stesso
- * caso. Il credito va sulla card e in didascalia.
+ * Foto sulle card: solo foto d'epoca (1976-2003) scelte a mano su Commons,
+ * con licenza libera, ritagliate in public/foto-epoca/ (elenco e crediti in
+ * database/foto_epoca.json). Le foto della scheda sul sito spesso ritraggono
+ * i giocatori oggi: accanto a una finale del 1983 stonano. Dove non c'è una
+ * foto d'epoca la card resta tipografica. Il credito va sulla card e in
+ * didascalia.
  */
-const FOTO_NON_VERIFICATE = new Set([
-  'roger-smith', 'mahesh-bhupathi', 'ricardo-cano', 'tomas-smid', 'fernando-vicente',
-  'mike-bryan', 'alex-kim', 'bjorn-phau', 'adriano-panatta',
-])
-function fotoDi(slug, url, credito) {
-  if (!url || !credito || FOTO_NON_VERIFICATE.has(slug)) return {}
-  const c = credito.replace(/\s+/g, ' ').trim()
-  if (/\(CC-BY-SA\)$/.test(c)) return {}
-  return { foto: url, credFoto: c.slice(0, 140) }
+const FOTO_EPOCA = JSON.parse(fs.readFileSync(path.join(RADICE, 'database', 'foto_epoca.json'), 'utf8'))
+// più foto per lo stesso giocatore: si usano a turno, così Sampras non
+// compare dieci volte con la stessa immagine
+const giroFoto = {}
+function fotoDi(slug) {
+  const elenco = FOTO_EPOCA[slug]
+  if (!elenco?.length) return {}
+  const i = (giroFoto[slug] = (giroFoto[slug] ?? -1) + 1) % elenco.length
+  return { foto: `/foto-epoca/${elenco[i].file}`, credFoto: elenco[i].credito }
 }
 const CAMPI_FOTO = (db) => db`, w.slug AS w_slug, w.photo_url AS w_foto, w.photo_credit AS w_cred,
   l.slug AS l_slug, l.photo_url AS l_foto, l.photo_credit AS l_cred`

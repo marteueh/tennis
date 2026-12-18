@@ -46,15 +46,15 @@ async function caricaFont(nome: string): Promise<ArrayBuffer | null> {
 
 /**
  * Foto del giocatore, letta dal disco come per i font. Si accettano solo i
- * file di public/players: il parametro arriva dall'URL e non deve poter
+ * file di public/players e public/foto-epoca: il parametro arriva dall'URL e non deve poter
  * puntare altrove.
  */
 async function caricaFoto(percorso: string): Promise<string | null> {
-  const m = percorso.match(/^\/players\/([a-z0-9-]+\.(jpg|png))$/)
+  const m = percorso.match(/^\/(players|foto-epoca)\/([a-z0-9-]+\.(jpg|png))$/)
   if (!m) return null
   try {
-    const b = await readFile(path.join(process.cwd(), 'public', 'players', m[1]))
-    return `data:image/${m[2] === 'png' ? 'png' : 'jpeg'};base64,${b.toString('base64')}`
+    const b = await readFile(path.join(process.cwd(), 'public', m[1], m[2]))
+    return `data:image/${m[3] === 'png' ? 'png' : 'jpeg'};base64,${b.toString('base64')}`
   } catch {
     return null
   }
