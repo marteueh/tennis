@@ -46,10 +46,16 @@ const mancano = servono.filter((p) => !u.permessi.includes(p))
 if (mancano.length) esci(`Al token mancano le autorizzazioni: ${mancano.join(', ')}`)
 
 const { data: pagine = [] } = await graph('me/accounts', { fields: 'id,name,access_token,instagram_business_account{id,username}' }, utente)
-const pagina = pagine.find((p) => /stopvolley/i.test(p.name)) || (pagine.length === 1 ? pagine[0] : null)
-if (!pagina) esci(`Nessuna Pagina «Stopvolley» tra quelle del token (${pagine.map((p) => p.name).join(', ') || 'nessuna'}).`)
+// può esserci più di una Pagina «Stopvolley» (una creata per sbaglio): vale
+// solo quella con Instagram collegato, e deve essere una sola
+const candidate = pagine.filter((p) => /stopvolley/i.test(p.name))
+if (!candidate.length) esci(`Nessuna Pagina «Stopvolley» tra quelle del token (${pagine.map((p) => p.name).join(', ') || 'nessuna'}).`)
+const collegate = candidate.filter((p) => p.instagram_business_account)
+if (!collegate.length) esci(`Nessuna Pagina «Stopvolley» ha un account Instagram professionale collegato (id: ${candidate.map((p) => p.id).join(', ')}).`)
+if (collegate.length > 1) esci(`Più Pagine «Stopvolley» con Instagram collegato (id: ${collegate.map((p) => p.id).join(', ')}): lasciane una sola.`)
+const pagina = collegate[0]
 const ig = pagina.instagram_business_account
-if (!ig) esci(`La Pagina «${pagina.name}» non ha un account Instagram professionale collegato.`)
+if (candidate.length > 1) console.log(`Attenzione: ${candidate.length} Pagine «Stopvolley»; uso ${pagina.id}, quella con Instagram.`)
 
 const p = await scadenza(pagina.access_token)
 console.log(`Pagina: ${pagina.name} · Instagram: @${ig.username} · token della Pagina ${p.scade ? 'con scadenza (!)' : 'senza scadenza'}`)
