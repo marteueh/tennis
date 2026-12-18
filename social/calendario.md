@@ -52,7 +52,7 @@ Foto: Pete Sampras · James Phelps from USA / Wikimedia Commons (CC BY 2.0).
 **Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=erba&winner=Mats+Wilander&loser=Ivan+Lendl&score=6-1+6-4+6-4&tourn=Australian+Open&year=1983&round=finale&foto=%2Ffoto-epoca%2Fmats-wilander.jpg&cred=Mats+Wilander+%C2%B7+Autore+sconosciuto+%2F+Wikimedia+Commons+%28Public+domain%29` (4x5)
 
 ```
-Dicembre 1983, erba di Kooyong. L'Australian Open si gioca prima di Natale e molti dei big restano a casa.
+Dicembre 1983, erba di Kooyong. L'Australian Open si gioca prima di Natale e non tutti i big fanno il viaggio.
 
 Wilander ha 19 anni e un Roland Garros già in tasca. Dall'altra parte c'è Lendl, che a quel punto ha perso tre finali Slam e non ne ha vinta nessuna.
 
@@ -70,7 +70,7 @@ Foto: Mats Wilander · Autore sconosciuto / Wikimedia Commons (Public domain).
 **Facebook** (link cliccabile):
 
 ```
-Dicembre 1983, erba di Kooyong. L'Australian Open si gioca prima di Natale e molti dei big restano a casa.
+Dicembre 1983, erba di Kooyong. L'Australian Open si gioca prima di Natale e non tutti i big fanno il viaggio.
 
 Wilander ha 19 anni e un Roland Garros già in tasca. Dall'altra parte c'è Lendl, che a quel punto ha perso tre finali Slam e non ne ha vinta nessuna.
 
@@ -102,7 +102,7 @@ Il bolognese Omar Camporese, 22 anni, contro Boris Becker. Terzo turno, Melbourn
 
 Due tie-break a Becker, poi Camporese gli lascia zero game nel terzo set e vince anche il quarto. Al quinto non c'è tie-break: si va avanti fino al 14-12.
 
-5 ore e 11 minuti, record del torneo per più di vent'anni. Due settimane dopo Becker vinceva il titolo e diventava numero 1 del mondo per la prima volta.
+5 ore e 11 minuti, record del torneo per più di vent'anni. Nove giorni dopo Becker vinceva il titolo e diventava numero 1 del mondo per la prima volta.
 
 Tutti i numeri: link in bio → stopvolley.it/partite/boris-becker-vs-omar-camporese-australian-open-1991-r32
 
@@ -120,7 +120,7 @@ Il bolognese Omar Camporese, 22 anni, contro Boris Becker. Terzo turno, Melbourn
 
 Due tie-break a Becker, poi Camporese gli lascia zero game nel terzo set e vince anche il quarto. Al quinto non c'è tie-break: si va avanti fino al 14-12.
 
-5 ore e 11 minuti, record del torneo per più di vent'anni. Due settimane dopo Becker vinceva il titolo e diventava numero 1 del mondo per la prima volta.
+5 ore e 11 minuti, record del torneo per più di vent'anni. Nove giorni dopo Becker vinceva il titolo e diventava numero 1 del mondo per la prima volta.
 
 Tutti i numeri: https://stopvolley.it/partite/boris-becker-vs-omar-camporese-australian-open-1991-r32?utm_source=facebook&utm_medium=social&utm_campaign=2026-12-29
 
@@ -186,11 +186,11 @@ Foto: Ivan Lendl · Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 **Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=n.188&h=il+campione+di+Wimbledon.+Fuori.&s=Michiel+Schapers+%E2%80%94+Australian+Open+1985%2C+secondo+turno&foto=%2Ffoto-epoca%2Fmichiel-schapers.jpg&cred=Michiel+Schapers+%C2%B7+Rob+Bogaerts+for+Anefo+%2F+Wikimedia+Commons+%28CC0%29` (1x1)
 
 ```
-Novembre 1985. Boris Becker ha appena vinto Wimbledon, a 17 anni, ed è atteso a Melbourne.
+Novembre 1985. Boris Becker ha appena vinto Wimbledon, a 17 anni, ed è tra i favoriti a Melbourne.
 
 Secondo turno contro un olandese, numero 188 del mondo: Michiel Schapers. Cinque set, 3-6 6-4 7-6 4-6 6-3.
 
-In Olanda lo chiamarono per farsi spiegare com'era andata. Schapers arrivò fino ai quarti, il miglior risultato della sua carriera.
+Schapers arrivò fino ai quarti, il miglior risultato della sua carriera. Per tutti, da allora, fu «quello che aveva battuto Becker».
 
 Il tabellino completo, link in bio → stopvolley.it/partite/michiel-schapers-vs-boris-becker-australian-open-1985-r64
 
@@ -204,11 +204,11 @@ Foto: Michiel Schapers · Rob Bogaerts for Anefo / Wikimedia Commons (CC0).
 **Facebook** (link cliccabile):
 
 ```
-Novembre 1985. Boris Becker ha appena vinto Wimbledon, a 17 anni, ed è atteso a Melbourne.
+Novembre 1985. Boris Becker ha appena vinto Wimbledon, a 17 anni, ed è tra i favoriti a Melbourne.
 
 Secondo turno contro un olandese, numero 188 del mondo: Michiel Schapers. Cinque set, 3-6 6-4 7-6 4-6 6-3.
 
-In Olanda lo chiamarono per farsi spiegare com'era andata. Schapers arrivò fino ai quarti, il miglior risultato della sua carriera.
+Schapers arrivò fino ai quarti, il miglior risultato della sua carriera. Per tutti, da allora, fu «quello che aveva battuto Becker».
 
 Il tabellino completo, https://stopvolley.it/partite/michiel-schapers-vs-boris-becker-australian-open-1985-r64?utm_source=facebook&utm_medium=social&utm_campaign=2027-01-05
 
@@ -228,7 +228,7 @@ Foto: Michiel Schapers · Rob Bogaerts for Anefo / Wikimedia Commons (CC0).
 **Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento&winner=Andre+Agassi&loser=Pete+Sampras&score=4-6+6-1+7-6%286%29+6-4&tourn=Australian+Open&year=1995&round=finale&foto=%2Ffoto-epoca%2Fandre-agassi-2.jpg&cred=Andre+Agassi+%C2%B7+Wikigo+%2F+Wikimedia+Commons+%28CC+BY+3.0%29` (4x5)
 
 ```
-Prima volta di Agassi agli Australian Open. Testa rasata, bandana sparita, e la vittoria alla prima partecipazione.
+Prima volta di Agassi agli Australian Open. Testa rasata, bandana in fronte, e la vittoria alla prima partecipazione.
 
 In finale c'è Sampras, il numero 1. Agassi perde il primo set e poi non lo lascia più respirare: 4-6 6-1 7-6 6-4.
 
@@ -246,7 +246,7 @@ Foto: Andre Agassi · Wikigo / Wikimedia Commons (CC BY 3.0).
 **Facebook** (link cliccabile):
 
 ```
-Prima volta di Agassi agli Australian Open. Testa rasata, bandana sparita, e la vittoria alla prima partecipazione.
+Prima volta di Agassi agli Australian Open. Testa rasata, bandana in fronte, e la vittoria alla prima partecipazione.
 
 In finale c'è Sampras, il numero 1. Agassi perde il primo set e poi non lo lascia più respirare: 4-6 6-1 7-6 6-4.
 
