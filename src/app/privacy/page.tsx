@@ -8,6 +8,10 @@ export const metadata: Metadata = {
     'Che cosa misura Stopvolley, con quali strumenti, per quanto tempo e come revocare il consenso.',
 }
 
+/** Titolare del trattamento: nome e recapito compaiono nella sezione «Chi tratta i dati». */
+const TITOLARE = 'Mario Testa, curatore di Stopvolley'
+const EMAIL_PRIVACY = 'redazione@stopvolley.it'
+
 const TITOLO: React.CSSProperties = {
   fontFamily: 'var(--font-serif)',
   fontSize: 20,
@@ -60,19 +64,22 @@ export default function PrivacyPage() {
 
       <h2 style={TITOLO}>Chi tratta i dati</h2>
       <p style={TESTO}>
-        Il titolare del trattamento è il curatore di Stopvolley, contattabile
-        all&apos;indirizzo indicato nella pagina newsletter. Il sito è ospitato su
-        server situati nell&apos;Unione Europea.
+        Il titolare del trattamento è {TITOLARE}. Per qualsiasi richiesta sui tuoi
+        dati scrivi a <a href={`mailto:${EMAIL_PRIVACY}`} style={{ color: 'var(--accent)' }}>{EMAIL_PRIVACY}</a>.
+        Il sito è ospitato su server situati nell&apos;Unione Europea.
       </p>
 
       <h2 style={TITOLO}>Che cosa misuriamo</h2>
       <p style={TESTO}>
-        Usiamo Google Analytics 4, caricato tramite Google Tag Manager, per sapere
-        quali pagine dell&apos;archivio vengono lette, da quali fonti arrivano i
-        visitatori e quali contenuti (video, articoli, iscrizioni alla newsletter)
-        vengono aperti. Le informazioni raccolte sono aggregate: pagina visitata,
-        provenienza, tipo di dispositivo, area geografica approssimata, indirizzo
-        IP troncato.
+        Solo se acconsenti, usiamo Google Analytics 4, caricato tramite Google Tag
+        Manager, per sapere quali pagine dell&apos;archivio vengono lette, da quali
+        fonti arrivano i visitatori e quali contenuti (video, ricerche, iscrizioni
+        alla newsletter) vengono aperti. Le informazioni raccolte sono aggregate:
+        pagina visitata, provenienza, tipo di dispositivo, area geografica
+        approssimata. La base giuridica è il tuo consenso, che puoi revocare in
+        ogni momento. Google agisce come responsabile del trattamento; alcuni dati
+        possono essere trasferiti negli Stati Uniti nell&apos;ambito del Data Privacy
+        Framework UE-USA.
       </p>
       <p style={TESTO}>
         Non raccogliamo nome, email o altri dati identificativi tramite le
@@ -84,7 +91,8 @@ export default function PrivacyPage() {
         Se ti iscrivi alla newsletter mensile conserviamo il tuo indirizzo email,
         la data e il testo del consenso che hai dato e lo stato dell&apos;iscrizione.
         L&apos;elenco degli iscritti resta nel database di Stopvolley e non viene
-        ceduto né venduto a nessuno. L&apos;iscrizione vale solo dopo che hai
+        ceduto né venduto a nessuno. La base giuridica è il tuo consenso.
+        L&apos;iscrizione vale solo dopo che hai
         confermato dal link che ti mandiamo per email; le richieste mai confermate
         vengono cancellate dopo 30 giorni.
       </p>
@@ -103,6 +111,24 @@ export default function PrivacyPage() {
         scrivici.
       </p>
 
+      <h2 style={TITOLO}>Account e commenti</h2>
+      <p style={TESTO}>
+        Per commentare le partite accedi con il tuo indirizzo email: ti mandiamo
+        un link di accesso (spedito tramite Brevo) valido 24 ore. Conserviamo
+        l&apos;indirizzo email, la data di registrazione e i commenti che scrivi.
+        I commenti sono pubblici e firmati come «Utente»: il tuo indirizzo email
+        non viene mai mostrato. Di ogni commento conserviamo anche un&apos;impronta
+        cifrata dell&apos;indirizzo IP (non l&apos;IP in chiaro), usata solo per
+        contrastare lo spam. La base giuridica è l&apos;erogazione del servizio che
+        richiedi registrandoti.
+      </p>
+      <p style={TESTO}>
+        Puoi eliminare il tuo account in ogni momento dalla pagina{' '}
+        <a href="/account" style={{ color: 'var(--accent)' }}>Il mio account</a>:
+        vengono cancellati l&apos;indirizzo email, le sessioni di accesso e tutti
+        i tuoi commenti.
+      </p>
+
       <h2 style={TITOLO}>Cookie e consenso</h2>
       <p style={TESTO}>
         Finché non esprimi una scelta, Google Analytics lavora in{' '}
@@ -114,15 +140,26 @@ export default function PrivacyPage() {
       <p style={TESTO}>
         La tua scelta viene memorizzata nel browser (chiave <code>ac_consent</code>{' '}
         in localStorage) e non viene trasmessa a nessuno. I cookie necessari al
-        funzionamento del sito — sessione di accesso, se ti registri — non
-        richiedono consenso.
+        funzionamento del sito, cioè quelli della sessione di accesso se ti
+        registri, non richiedono consenso.
       </p>
 
       <h2 style={TITOLO}>Video e contenuti esterni</h2>
       <p style={TESTO}>
-        I video sono incorporati da YouTube in modalità <code>youtube-nocookie</code>:
-        YouTube non scrive cookie di profilazione finché non avvii la riproduzione.
-        Avviando un video accetti le condizioni di Google per quel servizio.
+        Nelle pagine delle partite il video compare come immagine di anteprima,
+        caricata dai server di YouTube (Google): per mostrarla il tuo browser
+        comunica a Google il proprio indirizzo IP, ma non viene scritto alcun
+        cookie. Il lettore vero e proprio si carica solo quando premi il pulsante
+        di riproduzione, in modalità <code>youtube-nocookie</code>; da quel momento
+        valgono le condizioni di Google per il servizio YouTube.
+      </p>
+
+      <h2 style={TITOLO}>Registri del server</h2>
+      <p style={TESTO}>
+        Come ogni sito, il server registra le richieste ricevute (indirizzo IP,
+        pagina, data e ora, browser) per motivi di sicurezza e per risolvere
+        malfunzionamenti. Questi registri non vengono usati per altri scopi e sono
+        conservati per il tempo strettamente necessario.
       </p>
 
       <h2 style={TITOLO}>Per quanto tempo</h2>
@@ -135,18 +172,19 @@ export default function PrivacyPage() {
 
       <h2 style={TITOLO}>I tuoi diritti</h2>
       <p style={TESTO}>
-        Puoi chiedere in ogni momento accesso, rettifica o cancellazione dei dati
-        che ti riguardano, e revocare il consenso alla misurazione. Per la revoca è
-        sufficiente il pulsante qui sotto.
+        Puoi chiedere in ogni momento accesso, rettifica, cancellazione o
+        portabilità dei dati che ti riguardano, opporti al trattamento e revocare
+        il consenso, scrivendo a{' '}
+        <a href={`mailto:${EMAIL_PRIVACY}`} style={{ color: 'var(--accent)' }}>{EMAIL_PRIVACY}</a>.
+        Hai anche diritto di presentare reclamo al Garante per la protezione dei
+        dati personali (<a href="https://www.garanteprivacy.it" style={{ color: 'var(--accent)' }}>garanteprivacy.it</a>).
+        Per revocare il consenso alla misurazione basta il pulsante qui sotto.
       </p>
 
       <ResetConsent />
 
       <p style={{ ...TESTO, marginTop: 40, fontSize: 12, color: 'var(--muted)' }}>
-        Ultimo aggiornamento: agosto 2026. Questa pagina descrive in modo puntuale
-        gli strumenti effettivamente installati sul sito; per un&apos;informativa
-        con valore legale completo va integrata con i dati identificativi del
-        titolare.
+        Ultimo aggiornamento: dicembre 2026.
       </p>
     </div>
   )
