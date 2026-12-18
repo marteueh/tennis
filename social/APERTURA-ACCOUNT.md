@@ -1,21 +1,35 @@
 # Apertura account social — Stopvolley
 
-Versione 18/12/2026 (sera). Piano: 2 post a settimana su Instagram e sulla
+Versione 18/12/2026 (aggiornata con la pubblicazione automatica). Piano: 2 post a settimana su Instagram e sulla
 Pagina Facebook. Partenza **lunedì 21 dicembre 2026**, calendario stagionale:
 dicembre-febbraio Australian Open, marzo-maggio Roland Garros, giugno-metà
 agosto Wimbledon, metà agosto-ottobre US Open, novembre i numeri uno.
 
-## 1. Instagram (dal telefono, 10 minuti)
+## 1. Pagina Facebook (dal computer, 5 minuti)
+
+Una Pagina si crea sempre da un profilo Facebook personale, che ne diventa
+amministratore: usa il tuo. Il tuo nome non compare sulla Pagina, i post
+escono firmati «Stopvolley».
+
+1. facebook.com/pages/create → nome `Stopvolley`, categoria *Sito web di
+   sport*, stessa foto profilo, sito `https://stopvolley.it`.
+2. Nome utente della Pagina: `stopvolley.it` se libero.
+
+## 2. Instagram (dal telefono, 10 minuti)
 
 1. Esci dal tuo profilo personale e scegli **Aggiungi account → Crea nuovo
    account**. Usa come email `redazione@stopvolley.it` (non la Gmail
-   personale): l'account resta legato al progetto.
+   personale): l'account resta legato al progetto. Se il codice di verifica
+   non arriva (la posta di redazione@ dipende ancora dal ticket Eurhosting),
+   usa la Gmail e cambia l'email dopo, da Impostazioni → Centro gestione
+   account → Dati personali.
 2. Nome utente: **`stopvolley.it`** (`stopvolley` risulta occupato).
 3. Nome: `Stopvolley — archivio del tennis 1980-2002`
 4. Foto profilo: `social/profilo-instagram.png` (monogramma SV).
 5. Impostazioni → **Tipo di account e strumenti → Passa a un account per
    professionisti → Azienda**, categoria *Sito web di sport* (oppure
-   *Editore*). Serve per statistiche e programmazione.
+   *Editore*). **Indispensabile**: senza account Azienda la pubblicazione
+   automatica non funziona.
 6. Bio (copia così):
 
    ```
@@ -34,21 +48,29 @@ agosto Wimbledon, metà agosto-ottobre US Open, novembre i numeri uno.
    partita del giorno (lo trovi nella didascalia del calendario) con
    `?utm_source=instagram&utm_medium=bio&utm_campaign=partita`.
 
-## 2. Pagina Facebook (dal computer, 5 minuti)
+8. **Collega Instagram alla Pagina** (indispensabile per la pubblicazione
+   automatica): dal computer, come Pagina Stopvolley, Impostazioni →
+   **Account collegati** → Instagram → Collega l'account; oppure da
+   business.facebook.com → Impostazioni → Account → Account Instagram →
+   Collega. Per controllare: in Meta Business Suite, in alto, devono comparire
+   insieme la Pagina e @stopvolley.it.
 
-1. facebook.com/pages/create → nome `Stopvolley`, categoria *Sito web di
-   sport*, stessa foto profilo, sito `https://stopvolley.it`.
-2. Nome utente della Pagina: `stopvolley.it` se libero.
-3. Collega Instagram alla Pagina: business.facebook.com → Impostazioni →
-   Account → Account Instagram → Collega.
+Fatto questo, si passa a `PUBBLICAZIONE-AUTOMATICA.md` (passi 3-5: app su
+Meta for Developers e token).
 
-## 3. Programmazione (Meta Business Suite)
+## 3. Programmazione
 
-business.facebook.com → **Planner** → Crea post: seleziona sia Instagram sia
+**Dal 27/12 i post del calendario escono da soli** (vedi
+`PUBBLICAZIONE-AUTOMATICA.md`), a parte le Storie. Il Planner serve solo per
+martedì 22/12, se la pubblicazione automatica non è ancora accesa, o per
+pubblicare a mano un post che il server non è riuscito a far uscire (arriva
+una mail).
+
+Per programmare a mano: business.facebook.com → **Planner** → Crea post: seleziona sia Instagram sia
 Facebook, carica la card da `social/cards/`, poi **Personalizza il post per
 piattaforma**: su Instagram la didascalia normale, su Facebook quella marcata
 «Facebook» in `social/calendario.md` (lì il link è cliccabile). Imposta data e
-ora indicate. Conviene programmare un mese per volta.
+ora indicate.
 
 Le storie non si programmano dal Planner con l'adesivo link: si pubblicano dal
 telefono il giorno del post, seguendo la riga «Storia» del calendario
