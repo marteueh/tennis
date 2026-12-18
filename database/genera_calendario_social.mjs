@@ -91,16 +91,63 @@ const tag = (tipo, anno, torneo) =>
  * foto d'epoca la card resta tipografica. Il credito va sulla card e in
  * didascalia.
  */
+/**
+ * Testi scritti a mano, post per post (social/testi.json): riga grande della
+ * card, corpo della didascalia e domanda. I fatti sono verificati su fonti
+ * giornalistiche; dove un post non ha testo resta quello generato.
+ */
+const TESTI = JSON.parse(fs.readFileSync(path.join(RADICE, 'social', 'testi.json'), 'utf8'))
+
+// la riga del link cambia a rotazione: deve contenere «link in bio → indirizzo»,
+// che su Facebook viene sostituito dall'indirizzo cliccabile
+const RIGHE_LINK = {
+  match: ['Scheda e video: link in bio → {u}', 'Per rivederla: link in bio → {u}', 'Il video è sul sito, link in bio → {u}'],
+  stat: ['La scheda della partita: link in bio → {u}', 'Tutti i numeri: link in bio → {u}', 'Il tabellino completo, link in bio → {u}'],
+  player: ['Tutte le sue partite: link in bio → {u}'],
+}
+const giroLink = { match: 0, stat: 0, player: 0 }
+
 const FOTO_EPOCA = JSON.parse(fs.readFileSync(path.join(RADICE, 'database', 'foto_epoca.json'), 'utf8'))
 // più foto per lo stesso giocatore: si usano a turno, così Sampras non
 // compare dieci volte con la stessa immagine
 const giroFoto = {}
-function fotoDi(slug) {
+function fotoEpoca(slug) {
   const elenco = FOTO_EPOCA[slug]
-  if (!elenco?.length) return {}
+  if (!elenco?.length) return null
   const i = (giroFoto[slug] = (giroFoto[slug] ?? -1) + 1) % elenco.length
-  return { foto: `/foto-epoca/${elenco[i].file}`, credFoto: elenco[i].credito }
+  return { foto: `/foto-epoca/${elenco[i].file}`, credito: elenco[i].credito }
 }
+
+// Foto della scheda sul sito (spesso recente), licenza verificata il 18/12:
+// si usa solo se manca una foto d'epoca. Escluse quelle non verificate e i
+// crediti generici senza autore.
+const FOTO_NON_VERIFICATE = new Set([
+  'roger-smith', 'mahesh-bhupathi', 'ricardo-cano', 'tomas-smid', 'fernando-vicente',
+  'mike-bryan', 'alex-kim', 'adriano-panatta',
+])
+function fotoScheda(slug, url, credito) {
+  if (!url || !credito || FOTO_NON_VERIFICATE.has(slug)) return null
+  const c = credito.replace(/\s+/g, ' ').trim()
+  if (/\(CC-BY-SA\)$/.test(c)) return null
+  return { foto: url, credito: c }
+}
+
+/**
+ * Nessuna card senza foto: prima il protagonista (foto d'epoca, altrimenti
+ * quella della scheda), poi l'avversario, se del protagonista non c'è nulla. Il credito porta anche il nome di chi è ritratto.
+ */
+function fotoDi(...giocatori) {
+  for (const g of giocatori) {
+    for (const cerca of [(x) => fotoEpoca(x.slug), (x) => fotoScheda(x.slug, x.url, x.cred)]) {
+      const f = g.slug && cerca(g)
+      if (f) return { foto: f.foto, fotoNome: g.nome, credFoto: `${g.nome} · ${f.credito}`.slice(0, 140) }
+    }
+  }
+  return {}
+}
+const vincente = (r) => ({ slug: r.w_slug, url: r.w_foto, cred: r.w_cred, nome: r.vincitore })
+const perdente = (r) => ({ slug: r.l_slug, url: r.l_foto, cred: r.l_cred, nome: r.sconfitto })
+
 const CAMPI_FOTO = (db) => db`, w.slug AS w_slug, w.photo_url AS w_foto, w.photo_credit AS w_cred,
   l.slug AS l_slug, l.photo_url AS l_foto, l.photo_credit AS l_cred`
 
@@ -166,7 +213,7 @@ async function bacinoStat(torneo = '') {
     slug: r.slug,
     anno: r.year,
     ...costruisciStat(chiave, r, lista.filter((x) => Number(x.valore) > Number(r.valore)).length, torneo),
-    ...(chiave === 'ace_sconfitto' ? fotoDi(r.l_slug, r.l_foto, r.l_cred) : fotoDi(r.w_slug, r.w_foto, r.w_cred)),
+    ...(chiave === 'ace_sconfitto' ? fotoDi(perdente(r), vincente(r)) : fotoDi(vincente(r), perdente(r))),
   })
 
   // alterno le famiglie di statistica: cinque lunedì di fila sugli ace stancano
@@ -358,7 +405,7 @@ async function bacinoPartite() {
     tipo: 'match',
     richiamo: Number(r.richiamo),
     evidenza: r.featured,
-    ...fotoDi(r.w_slug, r.w_foto, r.w_cred),
+    ...fotoDi(vincente(r), perdente(r)),
     slug: r.slug,
     anno: r.year,
     vincitore: r.vincitore,
@@ -498,7 +545,7 @@ async function bacinoGiocatori(soloNumeriUno = false) {
         tipo: 'player',
         slug: r.slug,
         vincitore: r.nome,
-        ...fotoDi(r.slug, r.photo_url, r.photo_credit),
+        ...fotoDi({ slug: r.slug, url: r.photo_url, cred: r.photo_credit, nome: r.nome }),
         titolo: r.nome,
         numero: `${v}-${p}`,
         sottotitolo: `Slam 1980–2002 · ${pct}% di vittorie`,
@@ -617,7 +664,7 @@ async function main() {
     const coppia = (x) => [x.vincitore, x.sconfitto].sort().join('|')
     const coppieRecenti = new Set(fatti.filter((x) => x.tipo === 'match').slice(-4).map(coppia))
     const candidate = partite
-      .filter((x) => libero(x) && filtro(x))
+      .filter((x) => libero(x) && x.foto && filtro(x))
       .sort((a, b) => Number(b.evidenza) - Number(a.evidenza) || b.richiamo - a.richiamo)
     const senzaGiocatori = (x) => !occupati.has(x.vincitore) && !occupati.has(x.sconfitto)
     return candidate.find((x) => senzaGiocatori(x) && !coppieRecenti.has(coppia(x)))
@@ -643,7 +690,8 @@ async function main() {
           contenuto = scegliPartita((x) => n1 && x.vincitore === n1.titolo)
         }
       } else if (voce.bacino === 'stat') {
-        contenuto = statPer[tema].find(libero)
+        // nessuna card senza foto: si salta la statistica di chi non ne ha una
+        contenuto = statPer[tema].find((x) => libero(x) && x.foto)
       } else {
         contenuto = scegliPartita((x) => x.torneo === tema)
       }
@@ -663,8 +711,16 @@ async function main() {
         ...contenuto,
         hashtag: tag(contenuto.tipo, contenuto.anno, contenuto.torneo),
       }
+      const scritto = TESTI[p.chiave]
+      if (scritto) {
+        if (scritto.titolo && p.tipo === 'stat') p.titolo = scritto.titolo
+        const righe = RIGHE_LINK[p.tipo]
+        const riga = righe[giroLink[p.tipo]++ % righe.length].replace('{u}', pagina(p).replace('https://', ''))
+        p.didascalia = `${scritto.testo}\n\n${riga}`
+      }
       const domande = DOMANDE[p.tipo]
-      p.domanda = domande[conta[p.tipo]++ % domande.length]
+      const domandaGirata = domande[conta[p.tipo]++ % domande.length]
+      p.domanda = scritto?.domanda ?? domandaGirata
       const crediti = p.foto ? `Foto: ${p.credFoto}.` : ''
       const base = p.didascalia
       p.didascalia = [base, p.domanda, crediti].filter(Boolean).join('\n\n')

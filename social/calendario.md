@@ -7,19 +7,20 @@ Ogni didascalia usa solo dati presenti in archivio. Dove serve una rifinitura um
 
 ### 2026-12-22 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=37&h=ace.+E+ha+perso.&s=Pete+Sampras+%E2%80%94+Australian+Open+2000%2C+semifinale&foto=%2Ffoto-epoca%2Fpete-sampras.jpg&cred=James+Phelps+from+USA+%2F+Wikimedia+Commons+%28CC+BY+2.0%29` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=37&h=ace.+Non+sono+bastati.&s=Pete+Sampras+%E2%80%94+Australian+Open+2000%2C+semifinale&foto=%2Ffoto-epoca%2Fpete-sampras.jpg&cred=Pete+Sampras+%C2%B7+James+Phelps+from+USA+%2F+Wikimedia+Commons+%28CC+BY+2.0%29` (1x1)
 
 ```
-37 ace non sono bastati.
+Trentasette volte Agassi ha guardato passare la palla senza toccarla.
 
-Pete Sampras li serve agli Australian Open 2000, semifinale. Vince Andre Agassi: 6-4 3-6 6-7(0) 7-6(5) 6-1.
-La statistica che nessuno ricorda: il servizio vince i punti, non le partite.
+E alla fine ha vinto lui: 6-4 3-6 6-7 7-6 6-1, semifinale degli Australian Open 2000. Nel quinto set Sampras ha fatto un game.
 
-La partita sul sito: link in bio → stopvolley.it/partite/andre-agassi-vs-pete-sampras-australian-open-2000-sf
+In finale Agassi avrebbe battuto Kafelnikov.
 
-Ve lo ricordavate? Ditecelo nei commenti.
+La scheda della partita: link in bio → stopvolley.it/partite/andre-agassi-vs-pete-sampras-australian-open-2000-sf
 
-Foto: James Phelps from USA / Wikimedia Commons (CC BY 2.0).
+Il servizio più bello degli anni '90: Sampras, Ivanišević o Krajicek?
+
+Foto: Pete Sampras · James Phelps from USA / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis00s #AustralianOpen #TennisStats #GrandSlam
 ```
@@ -27,16 +28,17 @@ Foto: James Phelps from USA / Wikimedia Commons (CC BY 2.0).
 **Facebook** (link cliccabile):
 
 ```
-37 ace non sono bastati.
+Trentasette volte Agassi ha guardato passare la palla senza toccarla.
 
-Pete Sampras li serve agli Australian Open 2000, semifinale. Vince Andre Agassi: 6-4 3-6 6-7(0) 7-6(5) 6-1.
-La statistica che nessuno ricorda: il servizio vince i punti, non le partite.
+E alla fine ha vinto lui: 6-4 3-6 6-7 7-6 6-1, semifinale degli Australian Open 2000. Nel quinto set Sampras ha fatto un game.
 
-La partita sul sito: https://stopvolley.it/partite/andre-agassi-vs-pete-sampras-australian-open-2000-sf?utm_source=facebook&utm_medium=social&utm_campaign=2026-12-22
+In finale Agassi avrebbe battuto Kafelnikov.
 
-Ve lo ricordavate? Ditecelo nei commenti.
+La scheda della partita: https://stopvolley.it/partite/andre-agassi-vs-pete-sampras-australian-open-2000-sf?utm_source=facebook&utm_medium=social&utm_campaign=2026-12-22
 
-Foto: James Phelps from USA / Wikimedia Commons (CC BY 2.0).
+Il servizio più bello degli anni '90: Sampras, Ivanišević o Krajicek?
+
+Foto: Pete Sampras · James Phelps from USA / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis00s #AustralianOpen #TennisStats #GrandSlam
 ```
@@ -47,20 +49,20 @@ Foto: James Phelps from USA / Wikimedia Commons (CC BY 2.0).
 
 ### 2026-12-27 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=erba&winner=Mats+Wilander&loser=Ivan+Lendl&score=6-1+6-4+6-4&tourn=Australian+Open&year=1983&round=finale&foto=%2Ffoto-epoca%2Fmats-wilander.jpg&cred=Autore+sconosciuto+%2F+Wikimedia+Commons+%28Public+domain%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=erba&winner=Mats+Wilander&loser=Ivan+Lendl&score=6-1+6-4+6-4&tourn=Australian+Open&year=1983&round=finale&foto=%2Ffoto-epoca%2Fmats-wilander.jpg&cred=Mats+Wilander+%C2%B7+Autore+sconosciuto+%2F+Wikimedia+Commons+%28Public+domain%29` (4x5)
 
 ```
-Australian Open 1983, finale.
+Dicembre 1983, erba di Kooyong. L'Australian Open si gioca prima di Natale e molti dei big restano a casa.
 
-Mats Wilander batte Ivan Lendl 6-1 6-4 6-4.
-Allora l'Australian Open si giocava a dicembre, sull'erba di Kooyong.
-Sul sito la scheda completa e il video della partita.
+Wilander ha 19 anni e un Roland Garros già in tasca. Dall'altra parte c'è Lendl, che a quel punto ha perso tre finali Slam e non ne ha vinta nessuna.
 
-Link in bio → stopvolley.it/partite/mats-wilander-vs-ivan-lendl-australian-open-1983-f
+6-1 6-4 6-4. La quarta finale persa, per Lendl. Il primo Slam arriverà sei mesi dopo, a Parigi.
+
+Scheda e video: link in bio → stopvolley.it/partite/mats-wilander-vs-ivan-lendl-australian-open-1983-f
 
 Dove eravate quel giorno? Raccontatecelo nei commenti.
 
-Foto: Autore sconosciuto / Wikimedia Commons (Public domain).
+Foto: Mats Wilander · Autore sconosciuto / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #AustralianOpen #ClassicTennis #GrandSlam
 ```
@@ -68,17 +70,17 @@ Foto: Autore sconosciuto / Wikimedia Commons (Public domain).
 **Facebook** (link cliccabile):
 
 ```
-Australian Open 1983, finale.
+Dicembre 1983, erba di Kooyong. L'Australian Open si gioca prima di Natale e molti dei big restano a casa.
 
-Mats Wilander batte Ivan Lendl 6-1 6-4 6-4.
-Allora l'Australian Open si giocava a dicembre, sull'erba di Kooyong.
-Sul sito la scheda completa e il video della partita.
+Wilander ha 19 anni e un Roland Garros già in tasca. Dall'altra parte c'è Lendl, che a quel punto ha perso tre finali Slam e non ne ha vinta nessuna.
 
-https://stopvolley.it/partite/mats-wilander-vs-ivan-lendl-australian-open-1983-f?utm_source=facebook&utm_medium=social&utm_campaign=2026-12-27
+6-1 6-4 6-4. La quarta finale persa, per Lendl. Il primo Slam arriverà sei mesi dopo, a Parigi.
+
+Scheda e video: https://stopvolley.it/partite/mats-wilander-vs-ivan-lendl-australian-open-1983-f?utm_source=facebook&utm_medium=social&utm_campaign=2026-12-27
 
 Dove eravate quel giorno? Raccontatecelo nei commenti.
 
-Foto: Autore sconosciuto / Wikimedia Commons (Public domain).
+Foto: Mats Wilander · Autore sconosciuto / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #AustralianOpen #ClassicTennis #GrandSlam
 ```
@@ -93,22 +95,20 @@ Foto: Autore sconosciuto / Wikimedia Commons (Public domain).
 
 ### 2026-12-29 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=5h11&h=in+campo%2C+una+partita+sola&s=Boris+Becker+b.+Omar+Camporese+%E2%80%94+Australian+Open+1991&foto=%2Ffoto-epoca%2Fboris-becker.jpg&cred=Mauritz+Antin+%2F+Wikimedia+Commons+%28CC+BY+4.0%29` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=5h11&h=Becker+contro+Camporese&s=Boris+Becker+b.+Omar+Camporese+%E2%80%94+Australian+Open+1991&foto=%2Ffoto-epoca%2Fboris-becker.jpg&cred=Boris+Becker+%C2%B7+Mauritz+Antin+%2F+Wikimedia+Commons+%28CC+BY+4.0%29` (1x1)
 
 ```
-5 ore e 11 minuti.
+Il bolognese Omar Camporese, 22 anni, contro Boris Becker. Terzo turno, Melbourne 1991.
 
-Boris Becker batte Omar Camporese 7-6(4) 7-6(5) 0-6 4-6 14-12, Australian Open 1991, terzo turno.
+Due tie-break a Becker, poi Camporese gli lascia zero game nel terzo set e vince anche il quarto. Al quinto non c'è tie-break: si va avanti fino al 14-12.
 
-È la partita più lunga degli Australian Open nell'archivio.
+5 ore e 11 minuti, record del torneo per più di vent'anni. Due settimane dopo Becker vinceva il titolo e diventava numero 1 del mondo per la prima volta.
 
-Il set decisivo si è chiuso 14-12: al quinto non si giocava il tie-break, si andava avanti finché uno dei due non cedeva di due game.
+Tutti i numeri: link in bio → stopvolley.it/partite/boris-becker-vs-omar-camporese-australian-open-1991-r32
 
-La partita sul sito: link in bio → stopvolley.it/partite/boris-becker-vs-omar-camporese-australian-open-1991-r32
+Vi ricordate Camporese? Che giocatore era?
 
-Quale altro numero di quegli anni vi è rimasto in testa?
-
-Foto: Mauritz Antin / Wikimedia Commons (CC BY 4.0).
+Foto: Boris Becker · Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #AustralianOpen #TennisStats #GrandSlam
 ```
@@ -116,19 +116,17 @@ Foto: Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 **Facebook** (link cliccabile):
 
 ```
-5 ore e 11 minuti.
+Il bolognese Omar Camporese, 22 anni, contro Boris Becker. Terzo turno, Melbourne 1991.
 
-Boris Becker batte Omar Camporese 7-6(4) 7-6(5) 0-6 4-6 14-12, Australian Open 1991, terzo turno.
+Due tie-break a Becker, poi Camporese gli lascia zero game nel terzo set e vince anche il quarto. Al quinto non c'è tie-break: si va avanti fino al 14-12.
 
-È la partita più lunga degli Australian Open nell'archivio.
+5 ore e 11 minuti, record del torneo per più di vent'anni. Due settimane dopo Becker vinceva il titolo e diventava numero 1 del mondo per la prima volta.
 
-Il set decisivo si è chiuso 14-12: al quinto non si giocava il tie-break, si andava avanti finché uno dei due non cedeva di due game.
+Tutti i numeri: https://stopvolley.it/partite/boris-becker-vs-omar-camporese-australian-open-1991-r32?utm_source=facebook&utm_medium=social&utm_campaign=2026-12-29
 
-La partita sul sito: https://stopvolley.it/partite/boris-becker-vs-omar-camporese-australian-open-1991-r32?utm_source=facebook&utm_medium=social&utm_campaign=2026-12-29
+Vi ricordate Camporese? Che giocatore era?
 
-Quale altro numero di quegli anni vi è rimasto in testa?
-
-Foto: Mauritz Antin / Wikimedia Commons (CC BY 4.0).
+Foto: Boris Becker · Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #AustralianOpen #TennisStats #GrandSlam
 ```
@@ -139,17 +137,20 @@ Foto: Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 
 ### 2027-01-03 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento+%C2%B7+2h54&winner=Jim+Courier&loser=Stefan+Edberg&score=6-3+3-6+6-4+6-2&tourn=Australian+Open&year=1992&round=finale` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento+%C2%B7+2h54&winner=Jim+Courier&loser=Stefan+Edberg&score=6-3+3-6+6-4+6-2&tourn=Australian+Open&year=1992&round=finale&foto=%2Fplayers%2Fjim-courier.jpg&cred=Jim+Courier+%C2%B7+Wknight94+%2F+Wikimedia+Commons+%28CC+BY-SA+3.0%29` (4x5)
 
 ```
-Australian Open 1992, finale.
+Finale 1992. Jim Courier batte il campione uscente Stefan Edberg in quattro set, 6-3 3-6 6-4 6-2.
 
-Jim Courier batte Stefan Edberg 6-3 3-6 6-4 6-2 in 2h54.
-Sul sito la scheda completa: le statistiche della partita e il video.
+Poi esce dallo stadio e si tuffa nel fiume Yarra. Un mese dopo è numero 1 del mondo.
 
-Link in bio → stopvolley.it/partite/jim-courier-vs-stefan-edberg-australian-open-1992-f
+Il tennis da fondo campo, potente e martellante, si prende il cemento: è l'inizio di un'altra epoca.
 
-L'avete vista in diretta? Con chi, e dove?
+Per rivederla: link in bio → stopvolley.it/partite/jim-courier-vs-stefan-edberg-australian-open-1992-f
+
+Il tuffo nello Yarra: ve lo ricordavate?
+
+Foto: Jim Courier · Wknight94 / Wikimedia Commons (CC BY-SA 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #AustralianOpen #ClassicTennis #GrandSlam
 ```
@@ -157,14 +158,17 @@ L'avete vista in diretta? Con chi, e dove?
 **Facebook** (link cliccabile):
 
 ```
-Australian Open 1992, finale.
+Finale 1992. Jim Courier batte il campione uscente Stefan Edberg in quattro set, 6-3 3-6 6-4 6-2.
 
-Jim Courier batte Stefan Edberg 6-3 3-6 6-4 6-2 in 2h54.
-Sul sito la scheda completa: le statistiche della partita e il video.
+Poi esce dallo stadio e si tuffa nel fiume Yarra. Un mese dopo è numero 1 del mondo.
 
-https://stopvolley.it/partite/jim-courier-vs-stefan-edberg-australian-open-1992-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-01-03
+Il tennis da fondo campo, potente e martellante, si prende il cemento: è l'inizio di un'altra epoca.
 
-L'avete vista in diretta? Con chi, e dove?
+Per rivederla: https://stopvolley.it/partite/jim-courier-vs-stefan-edberg-australian-open-1992-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-01-03
+
+Il tuffo nello Yarra: ve lo ricordavate?
+
+Foto: Jim Courier · Wknight94 / Wikimedia Commons (CC BY-SA 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #AustralianOpen #ClassicTennis #GrandSlam
 ```
@@ -179,17 +183,20 @@ L'avete vista in diretta? Con chi, e dove?
 
 ### 2027-01-05 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=n.234&h=batte+il+numero+4+del+mondo&s=Alex+Kim+%E2%80%94+Australian+Open+2002%2C+secondo+turno` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=n.234&h=contro+il+numero+4.+Ha+vinto+lui.&s=Alex+Kim+%E2%80%94+Australian+Open+2002%2C+secondo+turno&foto=%2Fplayers%2Fyevgeny-kafelnikov.jpg&cred=Yevgeny+Kafelnikov+%C2%B7+%D0%9C%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D0%B5%D1%80%D1%81%D1%82%D0%B2%D0%BE+%D1%81%D0%BF%D0%BE%D1%80%D1%82%D0%B0+%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B8+%D0%A2%D0%B0%D1%82%D0%B0%D1%80%D1%81%D1%82%D0%B0%D0%BD+%2F+Wikimedia+Commons+%28CC+BY+4.0%29` (1x1)
 
 ```
-Numero 234 del mondo contro numero 4.
+Alex Kim veniva dalle qualificazioni e da una laurea in economia a Stanford. Numero 234 del mondo.
 
-Australian Open 2002, secondo turno: Alex Kim batte Yevgeny Kafelnikov 6-3 7-5 6-3.
-230 posizioni di classifica saltate in un pomeriggio.
+Kafelnikov era la testa di serie numero 4 e aveva vinto a Melbourne nel 1999. 6-3 7-5 6-3, in tre set.
 
-La partita sul sito: link in bio → stopvolley.it/partite/alex-kim-vs-yevgeny-kafelnikov-australian-open-2002-r64
+Con quella sconfitta, per la prima volta in 97 anni di torneo, nessuna delle prime cinque teste di serie arrivava al terzo turno.
 
-Lo sapevate? Taggate chi se lo ricorda.
+Il tabellino completo, link in bio → stopvolley.it/partite/alex-kim-vs-yevgeny-kafelnikov-australian-open-2002-r64
+
+La sorpresa più grande che avete visto in uno Slam?
+
+Foto: Yevgeny Kafelnikov · Министерство спорта Республики Татарстан / Wikimedia Commons (CC BY 4.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis00s #AustralianOpen #TennisStats #GrandSlam
 ```
@@ -197,14 +204,17 @@ Lo sapevate? Taggate chi se lo ricorda.
 **Facebook** (link cliccabile):
 
 ```
-Numero 234 del mondo contro numero 4.
+Alex Kim veniva dalle qualificazioni e da una laurea in economia a Stanford. Numero 234 del mondo.
 
-Australian Open 2002, secondo turno: Alex Kim batte Yevgeny Kafelnikov 6-3 7-5 6-3.
-230 posizioni di classifica saltate in un pomeriggio.
+Kafelnikov era la testa di serie numero 4 e aveva vinto a Melbourne nel 1999. 6-3 7-5 6-3, in tre set.
 
-La partita sul sito: https://stopvolley.it/partite/alex-kim-vs-yevgeny-kafelnikov-australian-open-2002-r64?utm_source=facebook&utm_medium=social&utm_campaign=2027-01-05
+Con quella sconfitta, per la prima volta in 97 anni di torneo, nessuna delle prime cinque teste di serie arrivava al terzo turno.
 
-Lo sapevate? Taggate chi se lo ricorda.
+Il tabellino completo, https://stopvolley.it/partite/alex-kim-vs-yevgeny-kafelnikov-australian-open-2002-r64?utm_source=facebook&utm_medium=social&utm_campaign=2027-01-05
+
+La sorpresa più grande che avete visto in uno Slam?
+
+Foto: Yevgeny Kafelnikov · Министерство спорта Республики Татарстан / Wikimedia Commons (CC BY 4.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis00s #AustralianOpen #TennisStats #GrandSlam
 ```
@@ -215,17 +225,20 @@ Lo sapevate? Taggate chi se lo ricorda.
 
 ### 2027-01-10 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento&winner=Andre+Agassi&loser=Pete+Sampras&score=4-6+6-1+7-6%286%29+6-4&tourn=Australian+Open&year=1995&round=finale` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento&winner=Andre+Agassi&loser=Pete+Sampras&score=4-6+6-1+7-6%286%29+6-4&tourn=Australian+Open&year=1995&round=finale&foto=%2Ffoto-epoca%2Fandre-agassi-2.jpg&cred=Andre+Agassi+%C2%B7+Wikigo+%2F+Wikimedia+Commons+%28CC+BY+3.0%29` (4x5)
 
 ```
-Australian Open 1995, finale.
+Prima volta di Agassi agli Australian Open. Testa rasata, bandana sparita, e la vittoria alla prima partecipazione.
 
-Andre Agassi batte Pete Sampras 4-6 6-1 7-6(6) 6-4.
-Sul sito la scheda completa: le statistiche della partita e il video.
+In finale c'è Sampras, il numero 1. Agassi perde il primo set e poi non lo lascia più respirare: 4-6 6-1 7-6 6-4.
 
-Link in bio → stopvolley.it/partite/andre-agassi-vs-pete-sampras-australian-open-1995-f
+La loro seconda finale Slam, dopo quella degli US Open 1990. Con questa, uno a uno.
 
-Per chi tifavate, quel giorno?
+Il video è sul sito, link in bio → stopvolley.it/partite/andre-agassi-vs-pete-sampras-australian-open-1995-f
+
+Agassi coi capelli lunghi o rasato?
+
+Foto: Andre Agassi · Wikigo / Wikimedia Commons (CC BY 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #AustralianOpen #ClassicTennis #GrandSlam
 ```
@@ -233,14 +246,17 @@ Per chi tifavate, quel giorno?
 **Facebook** (link cliccabile):
 
 ```
-Australian Open 1995, finale.
+Prima volta di Agassi agli Australian Open. Testa rasata, bandana sparita, e la vittoria alla prima partecipazione.
 
-Andre Agassi batte Pete Sampras 4-6 6-1 7-6(6) 6-4.
-Sul sito la scheda completa: le statistiche della partita e il video.
+In finale c'è Sampras, il numero 1. Agassi perde il primo set e poi non lo lascia più respirare: 4-6 6-1 7-6 6-4.
 
-https://stopvolley.it/partite/andre-agassi-vs-pete-sampras-australian-open-1995-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-01-10
+La loro seconda finale Slam, dopo quella degli US Open 1990. Con questa, uno a uno.
 
-Per chi tifavate, quel giorno?
+Il video è sul sito, https://stopvolley.it/partite/andre-agassi-vs-pete-sampras-australian-open-1995-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-01-10
+
+Agassi coi capelli lunghi o rasato?
+
+Foto: Andre Agassi · Wikigo / Wikimedia Commons (CC BY 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #AustralianOpen #ClassicTennis #GrandSlam
 ```
@@ -255,17 +271,20 @@ Per chi tifavate, quel giorno?
 
 ### 2027-01-12 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=40&h=ace+in+una+sola+partita&s=Bryan+Shelton+%E2%80%94+Australian+Open+1991%2C+primo+turno` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=40&h=ace+a+Paolo+Can%C3%A8&s=Bryan+Shelton+%E2%80%94+Australian+Open+1991%2C+primo+turno&foto=%2Fplayers%2Fbryan-shelton.jpg&cred=Bryan+Shelton+%C2%B7+Hameltion+%2F+Wikimedia+Commons+%28CC+BY-SA+4.0%29` (1x1)
 
 ```
-40 ace. In una partita sola.
+Primo turno a Melbourne, 1991. Bryan Shelton, americano dell'Alabama, contro Paolo Canè.
 
-Bryan Shelton contro Paolo Cane, Australian Open 1991, primo turno. Finita 7-6(3) 4-6 6-3 6-4.
-Nessuna partita degli Australian Open dell'archivio ne conta di più (statistiche di servizio registrate dal 1991 al 2002).
+Canè perde 7-6 4-6 6-3 6-4 e incassa 40 ace. Nel nostro archivio nessuna partita degli Australian Open, fino al 2002, ne conta di più.
 
-La partita sul sito: link in bio → stopvolley.it/partite/bryan-shelton-vs-paolo-cane-australian-open-1991-r128
+E il 1991 è proprio il primo anno in cui gli ace vengono contati ufficialmente.
 
-Ve lo ricordavate? Ditecelo nei commenti.
+La scheda della partita: link in bio → stopvolley.it/partite/bryan-shelton-vs-paolo-cane-australian-open-1991-r128
+
+Canè, Camporese, Pescosolido: chi era il vostro italiano di quegli anni?
+
+Foto: Bryan Shelton · Hameltion / Wikimedia Commons (CC BY-SA 4.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #AustralianOpen #TennisStats #GrandSlam
 ```
@@ -273,14 +292,17 @@ Ve lo ricordavate? Ditecelo nei commenti.
 **Facebook** (link cliccabile):
 
 ```
-40 ace. In una partita sola.
+Primo turno a Melbourne, 1991. Bryan Shelton, americano dell'Alabama, contro Paolo Canè.
 
-Bryan Shelton contro Paolo Cane, Australian Open 1991, primo turno. Finita 7-6(3) 4-6 6-3 6-4.
-Nessuna partita degli Australian Open dell'archivio ne conta di più (statistiche di servizio registrate dal 1991 al 2002).
+Canè perde 7-6 4-6 6-3 6-4 e incassa 40 ace. Nel nostro archivio nessuna partita degli Australian Open, fino al 2002, ne conta di più.
 
-La partita sul sito: https://stopvolley.it/partite/bryan-shelton-vs-paolo-cane-australian-open-1991-r128?utm_source=facebook&utm_medium=social&utm_campaign=2027-01-12
+E il 1991 è proprio il primo anno in cui gli ace vengono contati ufficialmente.
 
-Ve lo ricordavate? Ditecelo nei commenti.
+La scheda della partita: https://stopvolley.it/partite/bryan-shelton-vs-paolo-cane-australian-open-1991-r128?utm_source=facebook&utm_medium=social&utm_campaign=2027-01-12
+
+Canè, Camporese, Pescosolido: chi era il vostro italiano di quegli anni?
+
+Foto: Bryan Shelton · Hameltion / Wikimedia Commons (CC BY-SA 4.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #AustralianOpen #TennisStats #GrandSlam
 ```
@@ -291,19 +313,20 @@ Ve lo ricordavate? Ditecelo nei commenti.
 
 ### 2027-01-17 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento+%C2%B7+2h50&winner=Boris+Becker&loser=Ivan+Lendl&score=1-6+6-4+6-4+6-4&tourn=Australian+Open&year=1991&round=finale&foto=%2Ffoto-epoca%2Fboris-becker.jpg&cred=Mauritz+Antin+%2F+Wikimedia+Commons+%28CC+BY+4.0%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento+%C2%B7+2h50&winner=Boris+Becker&loser=Ivan+Lendl&score=1-6+6-4+6-4+6-4&tourn=Australian+Open&year=1991&round=finale&foto=%2Ffoto-epoca%2Fboris-becker-2.jpg&cred=Boris+Becker+%C2%B7+Mauritz+Antin+%2F+Wikimedia+Commons+%28CC+BY+4.0%29` (4x5)
 
 ```
-Australian Open 1991, finale.
+Due settimane, 5 ore e 11 minuti contro Camporese al terzo turno, e alla fine Lendl in finale.
 
-Boris Becker batte Ivan Lendl 1-6 6-4 6-4 6-4 in 2h50.
-Sul sito la scheda completa: le statistiche della partita e il video.
+Becker perde il primo set 1-6, poi vince i tre successivi 6-4. È il suo primo titolo in Australia.
 
-Link in bio → stopvolley.it/partite/boris-becker-vs-ivan-lendl-australian-open-1991-f
+Il lunedì successivo la classifica dice: Boris Becker, numero 1 del mondo. Per la prima volta.
+
+Scheda e video: link in bio → stopvolley.it/partite/boris-becker-vs-ivan-lendl-australian-open-1991-f
 
 Qual è la prima immagine che vi torna in mente di questa partita?
 
-Foto: Mauritz Antin / Wikimedia Commons (CC BY 4.0).
+Foto: Boris Becker · Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #AustralianOpen #ClassicTennis #GrandSlam
 ```
@@ -311,16 +334,17 @@ Foto: Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 **Facebook** (link cliccabile):
 
 ```
-Australian Open 1991, finale.
+Due settimane, 5 ore e 11 minuti contro Camporese al terzo turno, e alla fine Lendl in finale.
 
-Boris Becker batte Ivan Lendl 1-6 6-4 6-4 6-4 in 2h50.
-Sul sito la scheda completa: le statistiche della partita e il video.
+Becker perde il primo set 1-6, poi vince i tre successivi 6-4. È il suo primo titolo in Australia.
 
-https://stopvolley.it/partite/boris-becker-vs-ivan-lendl-australian-open-1991-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-01-17
+Il lunedì successivo la classifica dice: Boris Becker, numero 1 del mondo. Per la prima volta.
+
+Scheda e video: https://stopvolley.it/partite/boris-becker-vs-ivan-lendl-australian-open-1991-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-01-17
 
 Qual è la prima immagine che vi torna in mente di questa partita?
 
-Foto: Mauritz Antin / Wikimedia Commons (CC BY 4.0).
+Foto: Boris Becker · Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #AustralianOpen #ClassicTennis #GrandSlam
 ```
@@ -335,17 +359,20 @@ Foto: Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 
 ### 2027-01-19 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=24&h=palle+break+annullate+su+31&s=Hicham+Arazi+%E2%80%94+Australian+Open+1998%2C+terzo+turno` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=24&h=palle+break+salvate+su+31&s=Hicham+Arazi+%E2%80%94+Australian+Open+1998%2C+terzo+turno&foto=%2Fplayers%2Fhicham-arazi.jpg&cred=Hicham+Arazi+%C2%B7+Moroccan+sky+at+English+Wikipedia+%2F+Wikimedia+Commons+%28CC+BY-SA+3.0%29` (1x1)
 
 ```
-24 palle break annullate su 31 affrontate.
+Hicham Arazi, mancino di Casablanca, uno dei rovesci più belli che si siano visti in quegli anni.
 
-Hicham Arazi contro Francisco Clavet, Australian Open 1998, terzo turno: 4-6 6-4 3-6 6-2 6-1.
-Ha perso il servizio 7 volte su 31 occasioni concesse. La partita, però, l'ha vinta lui.
+Contro Francisco Clavet concede 31 palle break. Ne salva 24. Sotto due set a uno, vince gli ultimi due 6-2 6-1.
 
-La partita sul sito: link in bio → stopvolley.it/partite/hicham-arazi-vs-francisco-clavet-australian-open-1998-r32
+Il talento, a volte, è anche resistere.
 
-Quale altro numero di quegli anni vi è rimasto in testa?
+Tutti i numeri: link in bio → stopvolley.it/partite/hicham-arazi-vs-francisco-clavet-australian-open-1998-r32
+
+Il rovescio a una mano più bello degli anni '90?
+
+Foto: Hicham Arazi · Moroccan sky at English Wikipedia / Wikimedia Commons (CC BY-SA 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #AustralianOpen #TennisStats #GrandSlam
 ```
@@ -353,14 +380,17 @@ Quale altro numero di quegli anni vi è rimasto in testa?
 **Facebook** (link cliccabile):
 
 ```
-24 palle break annullate su 31 affrontate.
+Hicham Arazi, mancino di Casablanca, uno dei rovesci più belli che si siano visti in quegli anni.
 
-Hicham Arazi contro Francisco Clavet, Australian Open 1998, terzo turno: 4-6 6-4 3-6 6-2 6-1.
-Ha perso il servizio 7 volte su 31 occasioni concesse. La partita, però, l'ha vinta lui.
+Contro Francisco Clavet concede 31 palle break. Ne salva 24. Sotto due set a uno, vince gli ultimi due 6-2 6-1.
 
-La partita sul sito: https://stopvolley.it/partite/hicham-arazi-vs-francisco-clavet-australian-open-1998-r32?utm_source=facebook&utm_medium=social&utm_campaign=2027-01-19
+Il talento, a volte, è anche resistere.
 
-Quale altro numero di quegli anni vi è rimasto in testa?
+Tutti i numeri: https://stopvolley.it/partite/hicham-arazi-vs-francisco-clavet-australian-open-1998-r32?utm_source=facebook&utm_medium=social&utm_campaign=2027-01-19
+
+Il rovescio a una mano più bello degli anni '90?
+
+Foto: Hicham Arazi · Moroccan sky at English Wikipedia / Wikimedia Commons (CC BY-SA 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #AustralianOpen #TennisStats #GrandSlam
 ```
@@ -371,18 +401,20 @@ Quale altro numero di quegli anni vi è rimasto in testa?
 
 ### 2027-01-24 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=erba&winner=Stefan+Edberg&loser=Mats+Wilander&score=6-4+6-3+6-3&tourn=Australian+Open&year=1985&round=finale` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=erba&winner=Stefan+Edberg&loser=Mats+Wilander&score=6-4+6-3+6-3&tourn=Australian+Open&year=1985&round=finale&foto=%2Fplayers%2Fstefan-edberg.jpg&cred=Stefan+Edberg+%C2%B7+Robin+Fritzson+%2F+Wikimedia+Commons+%28CC+BY+3.0%29` (4x5)
 
 ```
-Australian Open 1985, finale.
+Kooyong, dicembre 1985. Due svedesi in finale, uno di 19 anni e uno di 21.
 
-Stefan Edberg batte Mats Wilander 6-4 6-3 6-3.
-Allora l'Australian Open si giocava a dicembre, sull'erba di Kooyong.
-Sul sito la scheda completa e il video della partita.
+Edberg serve e scende a rete, sempre. Wilander, campione delle due edizioni precedenti, non trova il modo: 6-4 6-3 6-3.
 
-Link in bio → stopvolley.it/partite/stefan-edberg-vs-mats-wilander-australian-open-1985-f
+Il primo Slam di Stefan Edberg. E l'ultima finale sull'erba di Kooyong giocata a dicembre: dal 1987 il torneo si sposta a gennaio.
+
+Per rivederla: link in bio → stopvolley.it/partite/stefan-edberg-vs-mats-wilander-australian-open-1985-f
 
 Dove eravate quel giorno? Raccontatecelo nei commenti.
+
+Foto: Stefan Edberg · Robin Fritzson / Wikimedia Commons (CC BY 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #AustralianOpen #ClassicTennis #GrandSlam
 ```
@@ -390,15 +422,17 @@ Dove eravate quel giorno? Raccontatecelo nei commenti.
 **Facebook** (link cliccabile):
 
 ```
-Australian Open 1985, finale.
+Kooyong, dicembre 1985. Due svedesi in finale, uno di 19 anni e uno di 21.
 
-Stefan Edberg batte Mats Wilander 6-4 6-3 6-3.
-Allora l'Australian Open si giocava a dicembre, sull'erba di Kooyong.
-Sul sito la scheda completa e il video della partita.
+Edberg serve e scende a rete, sempre. Wilander, campione delle due edizioni precedenti, non trova il modo: 6-4 6-3 6-3.
 
-https://stopvolley.it/partite/stefan-edberg-vs-mats-wilander-australian-open-1985-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-01-24
+Il primo Slam di Stefan Edberg. E l'ultima finale sull'erba di Kooyong giocata a dicembre: dal 1987 il torneo si sposta a gennaio.
+
+Per rivederla: https://stopvolley.it/partite/stefan-edberg-vs-mats-wilander-australian-open-1985-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-01-24
 
 Dove eravate quel giorno? Raccontatecelo nei commenti.
+
+Foto: Stefan Edberg · Robin Fritzson / Wikimedia Commons (CC BY 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #AustralianOpen #ClassicTennis #GrandSlam
 ```
@@ -413,17 +447,20 @@ Dove eravate quel giorno? Raccontatecelo nei commenti.
 
 ### 2027-01-26 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=30&h=ace.+E+ha+perso.&s=Gustavo+Kuerten+%E2%80%94+Australian+Open+2000%2C+primo+turno` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=30&h=ace.+E+fuori+al+primo+turno.&s=Gustavo+Kuerten+%E2%80%94+Australian+Open+2000%2C+primo+turno&foto=%2Ffoto-epoca%2Fgustavo-kuerten.jpg&cred=Gustavo+Kuerten+%C2%B7+Steff+%2F+Wikimedia+Commons+%28CC+BY+2.5%29` (1x1)
 
 ```
-30 ace non sono bastati.
+Guga Kuerten, testa di serie numero 5. Primo turno contro Albert Portas, numero 90 del mondo.
 
-Gustavo Kuerten li serve agli Australian Open 2000, primo turno. Vince Albert Portas: 4-6 4-6 6-4 7-6(8) 6-4.
-La statistica che nessuno ricorda: il servizio vince i punti, non le partite.
+Kuerten vince i primi due set. Al tie-break del quarto ha tre match point. Li perde tutti, e perde anche il quinto.
 
-La partita sul sito: link in bio → stopvolley.it/partite/albert-portas-vs-gustavo-kuerten-australian-open-2000-r128
+30 ace, nel tabellino. Non sono serviti.
 
-Lo sapevate? Taggate chi se lo ricorda.
+Il tabellino completo, link in bio → stopvolley.it/partite/albert-portas-vs-gustavo-kuerten-australian-open-2000-r128
+
+Guga sul cemento: lo avete mai visto dal vivo?
+
+Foto: Gustavo Kuerten · Steff / Wikimedia Commons (CC BY 2.5).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis00s #AustralianOpen #TennisStats #GrandSlam
 ```
@@ -431,14 +468,17 @@ Lo sapevate? Taggate chi se lo ricorda.
 **Facebook** (link cliccabile):
 
 ```
-30 ace non sono bastati.
+Guga Kuerten, testa di serie numero 5. Primo turno contro Albert Portas, numero 90 del mondo.
 
-Gustavo Kuerten li serve agli Australian Open 2000, primo turno. Vince Albert Portas: 4-6 4-6 6-4 7-6(8) 6-4.
-La statistica che nessuno ricorda: il servizio vince i punti, non le partite.
+Kuerten vince i primi due set. Al tie-break del quarto ha tre match point. Li perde tutti, e perde anche il quinto.
 
-La partita sul sito: https://stopvolley.it/partite/albert-portas-vs-gustavo-kuerten-australian-open-2000-r128?utm_source=facebook&utm_medium=social&utm_campaign=2027-01-26
+30 ace, nel tabellino. Non sono serviti.
 
-Lo sapevate? Taggate chi se lo ricorda.
+Il tabellino completo, https://stopvolley.it/partite/albert-portas-vs-gustavo-kuerten-australian-open-2000-r128?utm_source=facebook&utm_medium=social&utm_campaign=2027-01-26
+
+Guga sul cemento: lo avete mai visto dal vivo?
+
+Foto: Gustavo Kuerten · Steff / Wikimedia Commons (CC BY 2.5).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis00s #AustralianOpen #TennisStats #GrandSlam
 ```
@@ -449,19 +489,20 @@ Lo sapevate? Taggate chi se lo ricorda.
 
 ### 2027-01-31 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento&winner=Pete+Sampras&loser=Michael+Chang&score=6-7%286%29+6-3+6-4+6-4&tourn=Australian+Open&year=1995&round=semifinale&foto=%2Ffoto-epoca%2Fpete-sampras.jpg&cred=James+Phelps+from+USA+%2F+Wikimedia+Commons+%28CC+BY+2.0%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento&winner=Pete+Sampras&loser=Michael+Chang&score=6-7%286%29+6-3+6-4+6-4&tourn=Australian+Open&year=1995&round=semifinale&foto=%2Ffoto-epoca%2Fpete-sampras.jpg&cred=Pete+Sampras+%C2%B7+James+Phelps+from+USA+%2F+Wikimedia+Commons+%28CC+BY+2.0%29` (4x5)
 
 ```
-Australian Open 1995, semifinale.
+Due giorni prima, nei quarti contro Courier, Sampras aveva giocato piangendo: il suo allenatore Tim Gullikson si era sentito male ed era tornato in America. Più tardi gli avrebbero diagnosticato un tumore al cervello.
 
-Pete Sampras batte Michael Chang 6-7(6) 6-3 6-4 6-4.
-Sul sito la scheda completa: le statistiche della partita e il video.
+In semifinale c'è Michael Chang. Sampras perde il primo set al tie-break e vince i tre successivi.
 
-Link in bio → stopvolley.it/partite/pete-sampras-vs-michael-chang-australian-open-1995-sf
+In finale lo aspettava Agassi.
 
-L'avete vista in diretta? Con chi, e dove?
+Il video è sul sito, link in bio → stopvolley.it/partite/pete-sampras-vs-michael-chang-australian-open-1995-sf
 
-Foto: James Phelps from USA / Wikimedia Commons (CC BY 2.0).
+Vi ricordate le lacrime di Sampras in quei quarti?
+
+Foto: Pete Sampras · James Phelps from USA / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #AustralianOpen #ClassicTennis #GrandSlam
 ```
@@ -469,16 +510,17 @@ Foto: James Phelps from USA / Wikimedia Commons (CC BY 2.0).
 **Facebook** (link cliccabile):
 
 ```
-Australian Open 1995, semifinale.
+Due giorni prima, nei quarti contro Courier, Sampras aveva giocato piangendo: il suo allenatore Tim Gullikson si era sentito male ed era tornato in America. Più tardi gli avrebbero diagnosticato un tumore al cervello.
 
-Pete Sampras batte Michael Chang 6-7(6) 6-3 6-4 6-4.
-Sul sito la scheda completa: le statistiche della partita e il video.
+In semifinale c'è Michael Chang. Sampras perde il primo set al tie-break e vince i tre successivi.
 
-https://stopvolley.it/partite/pete-sampras-vs-michael-chang-australian-open-1995-sf?utm_source=facebook&utm_medium=social&utm_campaign=2027-01-31
+In finale lo aspettava Agassi.
 
-L'avete vista in diretta? Con chi, e dove?
+Il video è sul sito, https://stopvolley.it/partite/pete-sampras-vs-michael-chang-australian-open-1995-sf?utm_source=facebook&utm_medium=social&utm_campaign=2027-01-31
 
-Foto: James Phelps from USA / Wikimedia Commons (CC BY 2.0).
+Vi ricordate le lacrime di Sampras in quei quarti?
+
+Foto: Pete Sampras · James Phelps from USA / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #AustralianOpen #ClassicTennis #GrandSlam
 ```
@@ -493,20 +535,20 @@ Foto: James Phelps from USA / Wikimedia Commons (CC BY 2.0).
 
 ### 2027-02-02 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=4h42&h=in+campo%2C+una+partita+sola&s=John+McEnroe+b.+Emilio+Sanchez+%E2%80%94+Australian+Open+1992&foto=%2Ffoto-epoca%2Fjohn-mcenroe.jpg&cred=Rob+Croes+for+Anefo+%2F+Wikimedia+Commons+%28CC0%29` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=4h42&h=McEnroe%2C+a+quasi+33+anni&s=John+McEnroe+b.+Emilio+Sanchez+%E2%80%94+Australian+Open+1992&foto=%2Ffoto-epoca%2Fjohn-mcenroe.jpg&cred=John+McEnroe+%C2%B7+Rob+Croes+for+Anefo+%2F+Wikimedia+Commons+%28CC0%29` (1x1)
 
 ```
-4 ore e 42 minuti.
+John McEnroe ha quasi 33 anni ed è al suo ultimo Australian Open. Agli ottavi c'è Emilio Sánchez, testa di serie numero 13.
 
-John McEnroe batte Emilio Sanchez 7-5 7-6(4) 4-6 2-6 8-6, Australian Open 1992, ottavi.
+Due set a McEnroe, due a Sánchez. Il quinto finisce 8-6. In mezzo, tre match point per Sánchez e sei per McEnroe.
 
-Il set decisivo si è chiuso 8-6: al quinto non si giocava il tie-break, si andava avanti finché uno dei due non cedeva di due game.
+4 ore e 42 minuti. Poi i quarti, persi con Wayne Ferreira.
 
-La partita sul sito: link in bio → stopvolley.it/partite/john-mcenroe-vs-emilio-sanchez-australian-open-1992-r16
+La scheda della partita: link in bio → stopvolley.it/partite/john-mcenroe-vs-emilio-sanchez-australian-open-1992-r16
 
-Ve lo ricordavate? Ditecelo nei commenti.
+McEnroe dei primi anni '80 o quello dell'ultimo giro?
 
-Foto: Rob Croes for Anefo / Wikimedia Commons (CC0).
+Foto: John McEnroe · Rob Croes for Anefo / Wikimedia Commons (CC0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #AustralianOpen #TennisStats #GrandSlam
 ```
@@ -514,17 +556,17 @@ Foto: Rob Croes for Anefo / Wikimedia Commons (CC0).
 **Facebook** (link cliccabile):
 
 ```
-4 ore e 42 minuti.
+John McEnroe ha quasi 33 anni ed è al suo ultimo Australian Open. Agli ottavi c'è Emilio Sánchez, testa di serie numero 13.
 
-John McEnroe batte Emilio Sanchez 7-5 7-6(4) 4-6 2-6 8-6, Australian Open 1992, ottavi.
+Due set a McEnroe, due a Sánchez. Il quinto finisce 8-6. In mezzo, tre match point per Sánchez e sei per McEnroe.
 
-Il set decisivo si è chiuso 8-6: al quinto non si giocava il tie-break, si andava avanti finché uno dei due non cedeva di due game.
+4 ore e 42 minuti. Poi i quarti, persi con Wayne Ferreira.
 
-La partita sul sito: https://stopvolley.it/partite/john-mcenroe-vs-emilio-sanchez-australian-open-1992-r16?utm_source=facebook&utm_medium=social&utm_campaign=2027-02-02
+La scheda della partita: https://stopvolley.it/partite/john-mcenroe-vs-emilio-sanchez-australian-open-1992-r16?utm_source=facebook&utm_medium=social&utm_campaign=2027-02-02
 
-Ve lo ricordavate? Ditecelo nei commenti.
+McEnroe dei primi anni '80 o quello dell'ultimo giro?
 
-Foto: Rob Croes for Anefo / Wikimedia Commons (CC0).
+Foto: John McEnroe · Rob Croes for Anefo / Wikimedia Commons (CC0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #AustralianOpen #TennisStats #GrandSlam
 ```
@@ -535,17 +577,20 @@ Foto: Rob Croes for Anefo / Wikimedia Commons (CC0).
 
 ### 2027-02-07 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento+%C2%B7+2h19&winner=Andre+Agassi&loser=Yevgeny+Kafelnikov&score=3-6+6-3+6-2+6-4&tourn=Australian+Open&year=2000&round=finale` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento+%C2%B7+2h19&winner=Andre+Agassi&loser=Yevgeny+Kafelnikov&score=3-6+6-3+6-2+6-4&tourn=Australian+Open&year=2000&round=finale&foto=%2Ffoto-epoca%2Fandre-agassi.jpg&cred=Andre+Agassi+%C2%B7+H%C3%A9ctor+Maffuche+%2F+Wikimedia+Commons+%28Public+domain%29` (4x5)
 
 ```
-Australian Open 2000, finale.
+Roland Garros 1999 vinto. Wimbledon 1999 in finale. US Open 1999 vinto. Australian Open 2000: di nuovo in finale.
 
-Andre Agassi batte Yevgeny Kafelnikov 3-6 6-3 6-2 6-4 in 2h19.
-Sul sito la scheda completa: le statistiche della partita e il video.
+Quattro finali Slam di fila per Andre Agassi, a 29 anni, dopo essere sceso al numero 141 del mondo appena due stagioni prima.
 
-Link in bio → stopvolley.it/partite/andre-agassi-vs-yevgeny-kafelnikov-australian-open-2000-f
+Kafelnikov, campione uscente, vince il primo set. Agassi gli lascia nove game nei tre successivi.
+
+Scheda e video: link in bio → stopvolley.it/partite/andre-agassi-vs-yevgeny-kafelnikov-australian-open-2000-f
 
 Per chi tifavate, quel giorno?
+
+Foto: Andre Agassi · Héctor Maffuche / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis00s #AustralianOpen #ClassicTennis #GrandSlam
 ```
@@ -553,14 +598,17 @@ Per chi tifavate, quel giorno?
 **Facebook** (link cliccabile):
 
 ```
-Australian Open 2000, finale.
+Roland Garros 1999 vinto. Wimbledon 1999 in finale. US Open 1999 vinto. Australian Open 2000: di nuovo in finale.
 
-Andre Agassi batte Yevgeny Kafelnikov 3-6 6-3 6-2 6-4 in 2h19.
-Sul sito la scheda completa: le statistiche della partita e il video.
+Quattro finali Slam di fila per Andre Agassi, a 29 anni, dopo essere sceso al numero 141 del mondo appena due stagioni prima.
 
-https://stopvolley.it/partite/andre-agassi-vs-yevgeny-kafelnikov-australian-open-2000-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-02-07
+Kafelnikov, campione uscente, vince il primo set. Agassi gli lascia nove game nei tre successivi.
+
+Scheda e video: https://stopvolley.it/partite/andre-agassi-vs-yevgeny-kafelnikov-australian-open-2000-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-02-07
 
 Per chi tifavate, quel giorno?
+
+Foto: Andre Agassi · Héctor Maffuche / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis00s #AustralianOpen #ClassicTennis #GrandSlam
 ```
@@ -575,19 +623,20 @@ Per chi tifavate, quel giorno?
 
 ### 2027-02-09 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=n.188&h=batte+il+numero+5+del+mondo&s=Michiel+Schapers+%E2%80%94+Australian+Open+1985%2C+secondo+turno&foto=%2Ffoto-epoca%2Fmichiel-schapers.jpg&cred=Rob+Bogaerts+for+Anefo+%2F+Wikimedia+Commons+%28CC0%29` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=n.188&h=il+campione+di+Wimbledon.+Fuori.&s=Michiel+Schapers+%E2%80%94+Australian+Open+1985%2C+secondo+turno&foto=%2Ffoto-epoca%2Fmichiel-schapers.jpg&cred=Michiel+Schapers+%C2%B7+Rob+Bogaerts+for+Anefo+%2F+Wikimedia+Commons+%28CC0%29` (1x1)
 
 ```
-Numero 188 del mondo contro numero 5.
+Novembre 1985. Boris Becker ha appena vinto Wimbledon, a 17 anni, ed è atteso a Melbourne.
 
-Australian Open 1985, secondo turno: Michiel Schapers batte Boris Becker 3-6 6-4 7-6 4-6 6-3.
-183 posizioni di classifica saltate in un pomeriggio.
+Secondo turno contro un olandese, numero 188 del mondo: Michiel Schapers. Cinque set, 3-6 6-4 7-6 4-6 6-3.
 
-La partita sul sito: link in bio → stopvolley.it/partite/michiel-schapers-vs-boris-becker-australian-open-1985-r64
+In Olanda lo chiamarono per farsi spiegare com'era andata. Schapers arrivò fino ai quarti, il miglior risultato della sua carriera.
 
-Quale altro numero di quegli anni vi è rimasto in testa?
+Tutti i numeri: link in bio → stopvolley.it/partite/michiel-schapers-vs-boris-becker-australian-open-1985-r64
 
-Foto: Rob Bogaerts for Anefo / Wikimedia Commons (CC0).
+Chi aveva scommesso su Schapers?
+
+Foto: Michiel Schapers · Rob Bogaerts for Anefo / Wikimedia Commons (CC0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #AustralianOpen #TennisStats #GrandSlam
 ```
@@ -595,16 +644,17 @@ Foto: Rob Bogaerts for Anefo / Wikimedia Commons (CC0).
 **Facebook** (link cliccabile):
 
 ```
-Numero 188 del mondo contro numero 5.
+Novembre 1985. Boris Becker ha appena vinto Wimbledon, a 17 anni, ed è atteso a Melbourne.
 
-Australian Open 1985, secondo turno: Michiel Schapers batte Boris Becker 3-6 6-4 7-6 4-6 6-3.
-183 posizioni di classifica saltate in un pomeriggio.
+Secondo turno contro un olandese, numero 188 del mondo: Michiel Schapers. Cinque set, 3-6 6-4 7-6 4-6 6-3.
 
-La partita sul sito: https://stopvolley.it/partite/michiel-schapers-vs-boris-becker-australian-open-1985-r64?utm_source=facebook&utm_medium=social&utm_campaign=2027-02-09
+In Olanda lo chiamarono per farsi spiegare com'era andata. Schapers arrivò fino ai quarti, il miglior risultato della sua carriera.
 
-Quale altro numero di quegli anni vi è rimasto in testa?
+Tutti i numeri: https://stopvolley.it/partite/michiel-schapers-vs-boris-becker-australian-open-1985-r64?utm_source=facebook&utm_medium=social&utm_campaign=2027-02-09
 
-Foto: Rob Bogaerts for Anefo / Wikimedia Commons (CC0).
+Chi aveva scommesso su Schapers?
+
+Foto: Michiel Schapers · Rob Bogaerts for Anefo / Wikimedia Commons (CC0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #AustralianOpen #TennisStats #GrandSlam
 ```
@@ -615,19 +665,20 @@ Foto: Rob Bogaerts for Anefo / Wikimedia Commons (CC0).
 
 ### 2027-02-14 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento&winner=Ivan+Lendl&loser=Stefan+Edberg&score=4-6+7-6+5-2+RET&tourn=Australian+Open&year=1990&round=finale&foto=%2Ffoto-epoca%2Fivan-lendl.jpg&cred=Mauritz+Antin+%2F+Wikimedia+Commons+%28CC+BY+4.0%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento&winner=Ivan+Lendl&loser=Stefan+Edberg&score=4-6+7-6+5-2+RET&tourn=Australian+Open&year=1990&round=finale&foto=%2Ffoto-epoca%2Fivan-lendl.jpg&cred=Ivan+Lendl+%C2%B7+Mauritz+Antin+%2F+Wikimedia+Commons+%28CC+BY+4.0%29` (4x5)
 
 ```
-Australian Open 1990, finale.
+La finale che non è finita. Lendl avanti 4-6 7-6 5-2, Edberg si ferma: uno strappo agli addominali, non riesce più a servire.
 
-Ivan Lendl è avanti 4-6 7-6 5-2 quando Stefan Edberg si ritira.
-Sul sito la scheda completa e il video della partita.
+È l'ottavo e ultimo Slam di Ivan Lendl. Il secondo di fila in Australia.
 
-Link in bio → stopvolley.it/partite/ivan-lendl-vs-stefan-edberg-australian-open-1990-f
+Una vittoria piena a metà. Ma nel conto finale vale uguale.
 
-Qual è la prima immagine che vi torna in mente di questa partita?
+Per rivederla: link in bio → stopvolley.it/partite/ivan-lendl-vs-stefan-edberg-australian-open-1990-f
 
-Foto: Mauritz Antin / Wikimedia Commons (CC BY 4.0).
+Un titolo vinto per ritiro vale come gli altri?
+
+Foto: Ivan Lendl · Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #AustralianOpen #ClassicTennis #GrandSlam
 ```
@@ -635,16 +686,17 @@ Foto: Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 **Facebook** (link cliccabile):
 
 ```
-Australian Open 1990, finale.
+La finale che non è finita. Lendl avanti 4-6 7-6 5-2, Edberg si ferma: uno strappo agli addominali, non riesce più a servire.
 
-Ivan Lendl è avanti 4-6 7-6 5-2 quando Stefan Edberg si ritira.
-Sul sito la scheda completa e il video della partita.
+È l'ottavo e ultimo Slam di Ivan Lendl. Il secondo di fila in Australia.
 
-https://stopvolley.it/partite/ivan-lendl-vs-stefan-edberg-australian-open-1990-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-02-14
+Una vittoria piena a metà. Ma nel conto finale vale uguale.
 
-Qual è la prima immagine che vi torna in mente di questa partita?
+Per rivederla: https://stopvolley.it/partite/ivan-lendl-vs-stefan-edberg-australian-open-1990-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-02-14
 
-Foto: Mauritz Antin / Wikimedia Commons (CC BY 4.0).
+Un titolo vinto per ritiro vale come gli altri?
+
+Foto: Ivan Lendl · Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #AustralianOpen #ClassicTennis #GrandSlam
 ```
@@ -659,17 +711,20 @@ Foto: Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 
 ### 2027-02-16 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=39&h=ace+in+una+sola+partita&s=Goran+Ivanisevic+%E2%80%94+Australian+Open+1997%2C+ottavi` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=39&h=ace.+Agli+ottavi.&s=Goran+Ivanisevic+%E2%80%94+Australian+Open+1997%2C+ottavi&foto=%2Ffoto-epoca%2Fgoran-ivanisevic.jpg&cred=Goran+Ivanisevic+%C2%B7+daramot%2C+Danyele+%2F+Wikimedia+Commons+%28CC+BY+2.0%29` (1x1)
 
 ```
-39 ace. In una partita sola.
+Mancino, alto un metro e 93, Goran Ivanišević contro il norvegese Christian Ruud.
 
-Goran Ivanisevic contro Christian Ruud, Australian Open 1997, ottavi. Finita 4-6 6-2 6-7(7) 6-3 6-3.
-Tra le partite degli Australian Open dell'archivio (statistiche di servizio dal 1991 al 2002) solo una ne conta di più.
+Ruud vince il primo set e il terzo. Goran risponde a modo suo: 39 ace, cinque set, 4-6 6-2 6-7 6-3 6-3.
 
-La partita sul sito: link in bio → stopvolley.it/partite/goran-ivanisevic-vs-christian-ruud-australian-open-1997-r16
+Se il cognome Ruud vi dice qualcosa è normale: è il padre di Casper.
 
-Lo sapevate? Taggate chi se lo ricorda.
+Il tabellino completo, link in bio → stopvolley.it/partite/goran-ivanisevic-vs-christian-ruud-australian-open-1997-r16
+
+Chi rispondeva meglio al servizio di Goran?
+
+Foto: Goran Ivanisevic · daramot, Danyele / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #AustralianOpen #TennisStats #GrandSlam
 ```
@@ -677,14 +732,17 @@ Lo sapevate? Taggate chi se lo ricorda.
 **Facebook** (link cliccabile):
 
 ```
-39 ace. In una partita sola.
+Mancino, alto un metro e 93, Goran Ivanišević contro il norvegese Christian Ruud.
 
-Goran Ivanisevic contro Christian Ruud, Australian Open 1997, ottavi. Finita 4-6 6-2 6-7(7) 6-3 6-3.
-Tra le partite degli Australian Open dell'archivio (statistiche di servizio dal 1991 al 2002) solo una ne conta di più.
+Ruud vince il primo set e il terzo. Goran risponde a modo suo: 39 ace, cinque set, 4-6 6-2 6-7 6-3 6-3.
 
-La partita sul sito: https://stopvolley.it/partite/goran-ivanisevic-vs-christian-ruud-australian-open-1997-r16?utm_source=facebook&utm_medium=social&utm_campaign=2027-02-16
+Se il cognome Ruud vi dice qualcosa è normale: è il padre di Casper.
 
-Lo sapevate? Taggate chi se lo ricorda.
+Il tabellino completo, https://stopvolley.it/partite/goran-ivanisevic-vs-christian-ruud-australian-open-1997-r16?utm_source=facebook&utm_medium=social&utm_campaign=2027-02-16
+
+Chi rispondeva meglio al servizio di Goran?
+
+Foto: Goran Ivanisevic · daramot, Danyele / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #AustralianOpen #TennisStats #GrandSlam
 ```
@@ -695,19 +753,20 @@ Lo sapevate? Taggate chi se lo ricorda.
 
 ### 2027-02-21 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento+%C2%B7+1h26&winner=Pete+Sampras&loser=Carlos+Moya&score=6-2+6-3+6-3&tourn=Australian+Open&year=1997&round=finale&foto=%2Ffoto-epoca%2Fpete-sampras-2.jpg&cred=James+Marvin+Phelps+%2F+Wikimedia+Commons+%28CC+BY+2.0%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento+%C2%B7+1h26&winner=Pete+Sampras&loser=Carlos+Moya&score=6-2+6-3+6-3&tourn=Australian+Open&year=1997&round=finale&foto=%2Ffoto-epoca%2Fpete-sampras-2.jpg&cred=Pete+Sampras+%C2%B7+James+Marvin+Phelps+%2F+Wikimedia+Commons+%28CC+BY+2.0%29` (4x5)
 
 ```
-Australian Open 1997, finale.
+Carlos Moyà, 20 anni, non testa di serie. Al primo turno aveva eliminato Becker, campione uscente. Poi altre cinque vittorie fino alla finale.
 
-Pete Sampras batte Carlos Moya 6-2 6-3 6-3 in 1h26.
-Sul sito la scheda completa: le statistiche della partita e il video.
+Lì trova Sampras. 6-2 6-3 6-3, in un'ora e 26 minuti.
 
-Link in bio → stopvolley.it/partite/pete-sampras-vs-carlos-moya-australian-open-1997-f
+Moyà si rifarà un anno dopo, a Parigi.
+
+Il video è sul sito, link in bio → stopvolley.it/partite/pete-sampras-vs-carlos-moya-australian-open-1997-f
 
 Dove eravate quel giorno? Raccontatecelo nei commenti.
 
-Foto: James Marvin Phelps / Wikimedia Commons (CC BY 2.0).
+Foto: Pete Sampras · James Marvin Phelps / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #AustralianOpen #ClassicTennis #GrandSlam
 ```
@@ -715,16 +774,17 @@ Foto: James Marvin Phelps / Wikimedia Commons (CC BY 2.0).
 **Facebook** (link cliccabile):
 
 ```
-Australian Open 1997, finale.
+Carlos Moyà, 20 anni, non testa di serie. Al primo turno aveva eliminato Becker, campione uscente. Poi altre cinque vittorie fino alla finale.
 
-Pete Sampras batte Carlos Moya 6-2 6-3 6-3 in 1h26.
-Sul sito la scheda completa: le statistiche della partita e il video.
+Lì trova Sampras. 6-2 6-3 6-3, in un'ora e 26 minuti.
 
-https://stopvolley.it/partite/pete-sampras-vs-carlos-moya-australian-open-1997-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-02-21
+Moyà si rifarà un anno dopo, a Parigi.
+
+Il video è sul sito, https://stopvolley.it/partite/pete-sampras-vs-carlos-moya-australian-open-1997-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-02-21
 
 Dove eravate quel giorno? Raccontatecelo nei commenti.
 
-Foto: James Marvin Phelps / Wikimedia Commons (CC BY 2.0).
+Foto: Pete Sampras · James Marvin Phelps / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #AustralianOpen #ClassicTennis #GrandSlam
 ```
@@ -739,17 +799,20 @@ Foto: James Marvin Phelps / Wikimedia Commons (CC BY 2.0).
 
 ### 2027-02-23 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=23&h=palle+break+annullate+su+29&s=Darren+Cahill+%E2%80%94+Australian+Open+1991%2C+secondo+turno` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=23&h=volte+nei+guai.+6+volte+break.&s=Darren+Cahill+%E2%80%94+Australian+Open+1991%2C+secondo+turno&foto=%2Fplayers%2Fdarren-cahill.jpg&cred=Darren+Cahill+%C2%B7+Jay+Clark+%2F+Wikimedia+Commons+%28CC+BY+2.0%29` (1x1)
 
 ```
-23 palle break annullate su 29 affrontate.
+Darren Cahill, australiano, sotto 4-6 2-6 contro il russo Andrei Cherkasov, davanti al pubblico di casa.
 
-Darren Cahill contro Andrei Cherkasov, Australian Open 1991, secondo turno: 4-6 2-6 6-3 7-5 7-5.
-Ha perso il servizio 6 volte su 29 occasioni concesse. La partita, però, l'ha vinta lui.
+Ne esce 6-3 7-5 7-5. Nel frattempo concede 29 palle break e ne salva 23.
 
-La partita sul sito: link in bio → stopvolley.it/partite/darren-cahill-vs-andrei-cherkasov-australian-open-1991-r64
+Anni dopo diventerà l'allenatore di Hewitt e di Agassi: uno che di partite rimesse in piedi se ne intendeva.
 
-Ve lo ricordavate? Ditecelo nei commenti.
+La scheda della partita: link in bio → stopvolley.it/partite/darren-cahill-vs-andrei-cherkasov-australian-open-1991-r64
+
+Rimonte da due set sotto: quale vi è rimasta in mente?
+
+Foto: Darren Cahill · Jay Clark / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #AustralianOpen #TennisStats #GrandSlam
 ```
@@ -757,14 +820,17 @@ Ve lo ricordavate? Ditecelo nei commenti.
 **Facebook** (link cliccabile):
 
 ```
-23 palle break annullate su 29 affrontate.
+Darren Cahill, australiano, sotto 4-6 2-6 contro il russo Andrei Cherkasov, davanti al pubblico di casa.
 
-Darren Cahill contro Andrei Cherkasov, Australian Open 1991, secondo turno: 4-6 2-6 6-3 7-5 7-5.
-Ha perso il servizio 6 volte su 29 occasioni concesse. La partita, però, l'ha vinta lui.
+Ne esce 6-3 7-5 7-5. Nel frattempo concede 29 palle break e ne salva 23.
 
-La partita sul sito: https://stopvolley.it/partite/darren-cahill-vs-andrei-cherkasov-australian-open-1991-r64?utm_source=facebook&utm_medium=social&utm_campaign=2027-02-23
+Anni dopo diventerà l'allenatore di Hewitt e di Agassi: uno che di partite rimesse in piedi se ne intendeva.
 
-Ve lo ricordavate? Ditecelo nei commenti.
+La scheda della partita: https://stopvolley.it/partite/darren-cahill-vs-andrei-cherkasov-australian-open-1991-r64?utm_source=facebook&utm_medium=social&utm_campaign=2027-02-23
+
+Rimonte da due set sotto: quale vi è rimasta in mente?
+
+Foto: Darren Cahill · Jay Clark / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #AustralianOpen #TennisStats #GrandSlam
 ```
@@ -775,20 +841,20 @@ Ve lo ricordavate? Ditecelo nei commenti.
 
 ### 2027-02-28 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento&winner=Mats+Wilander&loser=Pat+Cash&score=6-3+6-7+3-6+6-1+8-6&tourn=Australian+Open&year=1988&round=finale&foto=%2Ffoto-epoca%2Fmats-wilander.jpg&cred=Autore+sconosciuto+%2F+Wikimedia+Commons+%28Public+domain%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento&winner=Mats+Wilander&loser=Pat+Cash&score=6-3+6-7+3-6+6-1+8-6&tourn=Australian+Open&year=1988&round=finale&foto=%2Ffoto-epoca%2Fmats-wilander.jpg&cred=Mats+Wilander+%C2%B7+Autore+sconosciuto+%2F+Wikimedia+Commons+%28Public+domain%29` (4x5)
 
 ```
-Australian Open 1988, finale.
+Gennaio 1988, Flinders Park. Nuovo stadio, nuovo cemento, la prima finale dopo l'addio all'erba di Kooyong.
 
-Mats Wilander batte Pat Cash 6-3 6-7 3-6 6-1 8-6.
-È il primo anno a Flinders Park, sul cemento: fino al 1987 si giocava sull'erba di Kooyong.
-Sul sito la scheda completa e il video della partita.
+Pat Cash, l'australiano campione di Wimbledon, contro Mats Wilander. Cinque set: 6-3 6-7 3-6 6-1 8-6.
 
-Link in bio → stopvolley.it/partite/mats-wilander-vs-pat-cash-australian-open-1988-f
+È il primo dei tre Slam che Wilander vince quell'anno. A settembre sarà numero 1.
 
-L'avete vista in diretta? Con chi, e dove?
+Scheda e video: link in bio → stopvolley.it/partite/mats-wilander-vs-pat-cash-australian-open-1988-f
 
-Foto: Autore sconosciuto / Wikimedia Commons (Public domain).
+Kooyong o Flinders Park: l'erba vi manca?
+
+Foto: Mats Wilander · Autore sconosciuto / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #AustralianOpen #ClassicTennis #GrandSlam
 ```
@@ -796,17 +862,17 @@ Foto: Autore sconosciuto / Wikimedia Commons (Public domain).
 **Facebook** (link cliccabile):
 
 ```
-Australian Open 1988, finale.
+Gennaio 1988, Flinders Park. Nuovo stadio, nuovo cemento, la prima finale dopo l'addio all'erba di Kooyong.
 
-Mats Wilander batte Pat Cash 6-3 6-7 3-6 6-1 8-6.
-È il primo anno a Flinders Park, sul cemento: fino al 1987 si giocava sull'erba di Kooyong.
-Sul sito la scheda completa e il video della partita.
+Pat Cash, l'australiano campione di Wimbledon, contro Mats Wilander. Cinque set: 6-3 6-7 3-6 6-1 8-6.
 
-https://stopvolley.it/partite/mats-wilander-vs-pat-cash-australian-open-1988-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-02-28
+È il primo dei tre Slam che Wilander vince quell'anno. A settembre sarà numero 1.
 
-L'avete vista in diretta? Con chi, e dove?
+Scheda e video: https://stopvolley.it/partite/mats-wilander-vs-pat-cash-australian-open-1988-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-02-28
 
-Foto: Autore sconosciuto / Wikimedia Commons (Public domain).
+Kooyong o Flinders Park: l'erba vi manca?
+
+Foto: Mats Wilander · Autore sconosciuto / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #AustralianOpen #ClassicTennis #GrandSlam
 ```
@@ -821,17 +887,20 @@ Foto: Autore sconosciuto / Wikimedia Commons (Public domain).
 
 ### 2027-03-02 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=27&h=ace.+E+ha+perso.&s=Todd+Martin+%E2%80%94+Roland+Garros+1996%2C+terzo+turno` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=27&h=ace+sulla+terra.+E+ha+perso.&s=Todd+Martin+%E2%80%94+Roland+Garros+1996%2C+terzo+turno&foto=%2Fplayers%2Ftodd-martin.jpg&cred=Todd+Martin+%C2%B7+Craig+ONeal+%2F+Wikimedia+Commons+%28CC+BY-SA+2.0%29` (1x1)
 
 ```
-27 ace non sono bastati.
+Todd Martin, finalista agli Australian Open 1994, gioca un primo set quasi perfetto contro Sampras. E serve 27 ace sulla terra rossa.
 
-Todd Martin li serve al Roland Garros 1996, terzo turno. Vince Pete Sampras: 3-6 6-4 7-5 4-6 6-2.
-La statistica che nessuno ricorda: il servizio vince i punti, non le partite.
+Sampras salva due set point nel terzo e vince 3-6 6-4 7-5 4-6 6-2.
 
-La partita sul sito: link in bio → stopvolley.it/partite/pete-sampras-vs-todd-martin-roland-garros-1996-r32
+Quel Roland Garros lo porterà fino alla semifinale: il migliore della sua carriera a Parigi.
 
-Quale altro numero di quegli anni vi è rimasto in testa?
+Tutti i numeri: link in bio → stopvolley.it/partite/pete-sampras-vs-todd-martin-roland-garros-1996-r32
+
+Sampras sulla terra: sottovalutato o giusto così?
+
+Foto: Todd Martin · Craig ONeal / Wikimedia Commons (CC BY-SA 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #RolandGarros #TennisStats #GrandSlam
 ```
@@ -839,14 +908,17 @@ Quale altro numero di quegli anni vi è rimasto in testa?
 **Facebook** (link cliccabile):
 
 ```
-27 ace non sono bastati.
+Todd Martin, finalista agli Australian Open 1994, gioca un primo set quasi perfetto contro Sampras. E serve 27 ace sulla terra rossa.
 
-Todd Martin li serve al Roland Garros 1996, terzo turno. Vince Pete Sampras: 3-6 6-4 7-5 4-6 6-2.
-La statistica che nessuno ricorda: il servizio vince i punti, non le partite.
+Sampras salva due set point nel terzo e vince 3-6 6-4 7-5 4-6 6-2.
 
-La partita sul sito: https://stopvolley.it/partite/pete-sampras-vs-todd-martin-roland-garros-1996-r32?utm_source=facebook&utm_medium=social&utm_campaign=2027-03-02
+Quel Roland Garros lo porterà fino alla semifinale: il migliore della sua carriera a Parigi.
 
-Quale altro numero di quegli anni vi è rimasto in testa?
+Tutti i numeri: https://stopvolley.it/partite/pete-sampras-vs-todd-martin-roland-garros-1996-r32?utm_source=facebook&utm_medium=social&utm_campaign=2027-03-02
+
+Sampras sulla terra: sottovalutato o giusto così?
+
+Foto: Todd Martin · Craig ONeal / Wikimedia Commons (CC BY-SA 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #RolandGarros #TennisStats #GrandSlam
 ```
@@ -857,19 +929,20 @@ Quale altro numero di quegli anni vi è rimasto in testa?
 
 ### 2027-03-07 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra&winner=Ivan+Lendl&loser=John+McEnroe&score=3-6+2-6+6-4+7-5+7-5&tourn=Roland+Garros&year=1984&round=finale&foto=%2Ffoto-epoca%2Fivan-lendl-3.jpg&cred=Anefo+%2F+Croes%2C+R.C.+%2F+Wikimedia+Commons+%28CC+BY-SA+3.0+nl%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra&winner=Ivan+Lendl&loser=John+McEnroe&score=3-6+2-6+6-4+7-5+7-5&tourn=Roland+Garros&year=1984&round=finale&foto=%2Ffoto-epoca%2Fivan-lendl-3.jpg&cred=Ivan+Lendl+%C2%B7+Anefo+%2F+Croes%2C+R.C.+%2F+Wikimedia+Commons+%28CC+BY-SA+3.0+nl%29` (4x5)
 
 ```
-Roland Garros 1984, finale.
+John McEnroe nel 1984 perde tre partite in tutto l'anno. Questa è una.
 
-Ivan Lendl batte John McEnroe 3-6 2-6 6-4 7-5 7-5.
-Sul sito la scheda completa e il video della partita.
+Vince i primi due set 6-3 6-2. Lendl sembra fuori dalla partita, e da tutte le finali: ne ha perse quattro.
 
-Link in bio → stopvolley.it/partite/ivan-lendl-vs-john-mcenroe-roland-garros-1984-f
+Poi 6-4 7-5 7-5. Il primo Slam di Ivan Lendl. McEnroe a Parigi non vincerà mai.
 
-Per chi tifavate, quel giorno?
+Per rivederla: link in bio → stopvolley.it/partite/ivan-lendl-vs-john-mcenroe-roland-garros-1984-f
 
-Foto: Anefo / Croes, R.C. / Wikimedia Commons (CC BY-SA 3.0 nl).
+La finale persa che vi brucia ancora?
+
+Foto: Ivan Lendl · Anefo / Croes, R.C. / Wikimedia Commons (CC BY-SA 3.0 nl).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #RolandGarros #ClassicTennis #GrandSlam
 ```
@@ -877,16 +950,17 @@ Foto: Anefo / Croes, R.C. / Wikimedia Commons (CC BY-SA 3.0 nl).
 **Facebook** (link cliccabile):
 
 ```
-Roland Garros 1984, finale.
+John McEnroe nel 1984 perde tre partite in tutto l'anno. Questa è una.
 
-Ivan Lendl batte John McEnroe 3-6 2-6 6-4 7-5 7-5.
-Sul sito la scheda completa e il video della partita.
+Vince i primi due set 6-3 6-2. Lendl sembra fuori dalla partita, e da tutte le finali: ne ha perse quattro.
 
-https://stopvolley.it/partite/ivan-lendl-vs-john-mcenroe-roland-garros-1984-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-03-07
+Poi 6-4 7-5 7-5. Il primo Slam di Ivan Lendl. McEnroe a Parigi non vincerà mai.
 
-Per chi tifavate, quel giorno?
+Per rivederla: https://stopvolley.it/partite/ivan-lendl-vs-john-mcenroe-roland-garros-1984-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-03-07
 
-Foto: Anefo / Croes, R.C. / Wikimedia Commons (CC BY-SA 3.0 nl).
+La finale persa che vi brucia ancora?
+
+Foto: Ivan Lendl · Anefo / Croes, R.C. / Wikimedia Commons (CC BY-SA 3.0 nl).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #RolandGarros #ClassicTennis #GrandSlam
 ```
@@ -901,20 +975,20 @@ Foto: Anefo / Croes, R.C. / Wikimedia Commons (CC BY-SA 3.0 nl).
 
 ### 2027-03-09 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=5h31&h=in+campo%2C+una+partita+sola&s=Alex+Corretja+b.+Hernan+Gumy+%E2%80%94+Roland+Garros+1998` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=5h31&h=Il+match+pi%C3%B9+lungo+di+Parigi&s=Alex+Corretja+b.+Hernan+Gumy+%E2%80%94+Roland+Garros+1998&foto=%2Fplayers%2Falex-corretja.jpg&cred=Alex+Corretja+%C2%B7+Alvaro+Gandara+Astray+%2F+Wikimedia+Commons+%28CC+BY+2.0%29` (1x1)
 
 ```
-5 ore e 31 minuti.
+Terzo turno 1998, Àlex Corretja contro l'argentino Hernán Gumy.
 
-Alex Corretja batte Hernan Gumy 6-1 5-7 6-7(4) 7-5 9-7, Roland Garros 1998, terzo turno.
+Il primo set dura poco, 6-1. Poi tre set e due tie-break, e un quinto che finisce 9-7.
 
-È la partita più lunga del Roland Garros nell'archivio.
+5 ore e 31 minuti: allora la partita più lunga nella storia del Roland Garros. Corretja arriverà fino alla finale.
 
-Il set decisivo si è chiuso 9-7: al quinto non si giocava il tie-break, si andava avanti finché uno dei due non cedeva di due game.
+Il tabellino completo, link in bio → stopvolley.it/partite/alex-corretja-vs-hernan-gumy-roland-garros-1998-r32
 
-La partita sul sito: link in bio → stopvolley.it/partite/alex-corretja-vs-hernan-gumy-roland-garros-1998-r32
+Cinque ore e mezza davanti alla TV: vi è mai successo?
 
-Lo sapevate? Taggate chi se lo ricorda.
+Foto: Alex Corretja · Alvaro Gandara Astray / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #RolandGarros #TennisStats #GrandSlam
 ```
@@ -922,17 +996,17 @@ Lo sapevate? Taggate chi se lo ricorda.
 **Facebook** (link cliccabile):
 
 ```
-5 ore e 31 minuti.
+Terzo turno 1998, Àlex Corretja contro l'argentino Hernán Gumy.
 
-Alex Corretja batte Hernan Gumy 6-1 5-7 6-7(4) 7-5 9-7, Roland Garros 1998, terzo turno.
+Il primo set dura poco, 6-1. Poi tre set e due tie-break, e un quinto che finisce 9-7.
 
-È la partita più lunga del Roland Garros nell'archivio.
+5 ore e 31 minuti: allora la partita più lunga nella storia del Roland Garros. Corretja arriverà fino alla finale.
 
-Il set decisivo si è chiuso 9-7: al quinto non si giocava il tie-break, si andava avanti finché uno dei due non cedeva di due game.
+Il tabellino completo, https://stopvolley.it/partite/alex-corretja-vs-hernan-gumy-roland-garros-1998-r32?utm_source=facebook&utm_medium=social&utm_campaign=2027-03-09
 
-La partita sul sito: https://stopvolley.it/partite/alex-corretja-vs-hernan-gumy-roland-garros-1998-r32?utm_source=facebook&utm_medium=social&utm_campaign=2027-03-09
+Cinque ore e mezza davanti alla TV: vi è mai successo?
 
-Lo sapevate? Taggate chi se lo ricorda.
+Foto: Alex Corretja · Alvaro Gandara Astray / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #RolandGarros #TennisStats #GrandSlam
 ```
@@ -943,17 +1017,20 @@ Lo sapevate? Taggate chi se lo ricorda.
 
 ### 2027-03-14 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra+%C2%B7+3h25&winner=Jim+Courier&loser=Andre+Agassi&score=3-6+6-4+2-6+6-1+6-4&tourn=Roland+Garros&year=1991&round=finale` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra+%C2%B7+3h25&winner=Jim+Courier&loser=Andre+Agassi&score=3-6+6-4+2-6+6-1+6-4&tourn=Roland+Garros&year=1991&round=finale&foto=%2Fplayers%2Fjim-courier.jpg&cred=Jim+Courier+%C2%B7+Wknight94+%2F+Wikimedia+Commons+%28CC+BY-SA+3.0%29` (4x5)
 
 ```
-Roland Garros 1991, finale.
+Due americani in finale a Parigi, compagni di accademia da Bollettieri.
 
-Jim Courier batte Andre Agassi 3-6 6-4 2-6 6-1 6-4 in 3h25.
-Sul sito la scheda completa: le statistiche della partita e il video.
+Agassi è avanti due set a uno. Poi la partita cambia padrone: 3-6 6-4 2-6 6-1 6-4.
 
-Link in bio → stopvolley.it/partite/jim-courier-vs-andre-agassi-roland-garros-1991-f
+Il primo Slam di Courier. La seconda finale di fila persa a Parigi da Agassi.
 
-Qual è la prima immagine che vi torna in mente di questa partita?
+Il video è sul sito, link in bio → stopvolley.it/partite/jim-courier-vs-andre-agassi-roland-garros-1991-f
+
+Quanto conta una pausa per pioggia?
+
+Foto: Jim Courier · Wknight94 / Wikimedia Commons (CC BY-SA 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #RolandGarros #ClassicTennis #GrandSlam
 ```
@@ -961,14 +1038,17 @@ Qual è la prima immagine che vi torna in mente di questa partita?
 **Facebook** (link cliccabile):
 
 ```
-Roland Garros 1991, finale.
+Due americani in finale a Parigi, compagni di accademia da Bollettieri.
 
-Jim Courier batte Andre Agassi 3-6 6-4 2-6 6-1 6-4 in 3h25.
-Sul sito la scheda completa: le statistiche della partita e il video.
+Agassi è avanti due set a uno. Poi la partita cambia padrone: 3-6 6-4 2-6 6-1 6-4.
 
-https://stopvolley.it/partite/jim-courier-vs-andre-agassi-roland-garros-1991-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-03-14
+Il primo Slam di Courier. La seconda finale di fila persa a Parigi da Agassi.
 
-Qual è la prima immagine che vi torna in mente di questa partita?
+Il video è sul sito, https://stopvolley.it/partite/jim-courier-vs-andre-agassi-roland-garros-1991-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-03-14
+
+Quanto conta una pausa per pioggia?
+
+Foto: Jim Courier · Wknight94 / Wikimedia Commons (CC BY-SA 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #RolandGarros #ClassicTennis #GrandSlam
 ```
@@ -983,17 +1063,20 @@ Qual è la prima immagine che vi torna in mente di questa partita?
 
 ### 2027-03-16 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=n.213&h=batte+il+numero+2+del+mondo&s=Mariano+Zabaleta+%E2%80%94+Roland+Garros+1998%2C+primo+turno` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=n.213&h=dalle+qualificazioni.+Fuori+il+n.2.&s=Mariano+Zabaleta+%E2%80%94+Roland+Garros+1998%2C+primo+turno&foto=%2Fplayers%2Fmariano-zabaleta.jpg&cred=Mariano+Zabaleta+%C2%B7+me+%28user%3Apfctdayelise%29+%2F+Wikimedia+Commons+%28CC+BY-SA+2.5%29` (1x1)
 
 ```
-Numero 213 del mondo contro numero 2.
+Petr Korda, a gennaio, aveva vinto gli Australian Open. A Parigi è testa di serie numero 2.
 
-Roland Garros 1998, primo turno: Mariano Zabaleta batte Petr Korda 6-0 6-2 3-6 4-6 6-3.
-211 posizioni di classifica saltate in un pomeriggio.
+Primo turno: Mariano Zabaleta, argentino, 20 anni, dalle qualificazioni. 6-0 6-2 per lui. Korda vince il terzo e il quarto. Al quinto, 6-3 Zabaleta.
 
-La partita sul sito: link in bio → stopvolley.it/partite/mariano-zabaleta-vs-petr-korda-roland-garros-1998-r128
+Tre mesi dopo Korda perderà al primo turno anche a New York, con un altro giocatore uscito dalle qualificazioni.
 
-Ve lo ricordavate? Ditecelo nei commenti.
+La scheda della partita: link in bio → stopvolley.it/partite/mariano-zabaleta-vs-petr-korda-roland-garros-1998-r128
+
+Il primo turno più crudele che ricordate?
+
+Foto: Mariano Zabaleta · me (user:pfctdayelise) / Wikimedia Commons (CC BY-SA 2.5).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #RolandGarros #TennisStats #GrandSlam
 ```
@@ -1001,14 +1084,17 @@ Ve lo ricordavate? Ditecelo nei commenti.
 **Facebook** (link cliccabile):
 
 ```
-Numero 213 del mondo contro numero 2.
+Petr Korda, a gennaio, aveva vinto gli Australian Open. A Parigi è testa di serie numero 2.
 
-Roland Garros 1998, primo turno: Mariano Zabaleta batte Petr Korda 6-0 6-2 3-6 4-6 6-3.
-211 posizioni di classifica saltate in un pomeriggio.
+Primo turno: Mariano Zabaleta, argentino, 20 anni, dalle qualificazioni. 6-0 6-2 per lui. Korda vince il terzo e il quarto. Al quinto, 6-3 Zabaleta.
 
-La partita sul sito: https://stopvolley.it/partite/mariano-zabaleta-vs-petr-korda-roland-garros-1998-r128?utm_source=facebook&utm_medium=social&utm_campaign=2027-03-16
+Tre mesi dopo Korda perderà al primo turno anche a New York, con un altro giocatore uscito dalle qualificazioni.
 
-Ve lo ricordavate? Ditecelo nei commenti.
+La scheda della partita: https://stopvolley.it/partite/mariano-zabaleta-vs-petr-korda-roland-garros-1998-r128?utm_source=facebook&utm_medium=social&utm_campaign=2027-03-16
+
+Il primo turno più crudele che ricordate?
+
+Foto: Mariano Zabaleta · me (user:pfctdayelise) / Wikimedia Commons (CC BY-SA 2.5).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #RolandGarros #TennisStats #GrandSlam
 ```
@@ -1019,19 +1105,20 @@ Ve lo ricordavate? Ditecelo nei commenti.
 
 ### 2027-03-21 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra&winner=Yannick+Noah&loser=Mats+Wilander&score=6-2+7-5+7-6&tourn=Roland+Garros&year=1983&round=finale&foto=%2Ffoto-epoca%2Fyannick-noah.jpg&cred=Autore+sconosciuto+%2F+Wikimedia+Commons+%28Public+domain%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra&winner=Yannick+Noah&loser=Mats+Wilander&score=6-2+7-5+7-6&tourn=Roland+Garros&year=1983&round=finale&foto=%2Ffoto-epoca%2Fyannick-noah.jpg&cred=Yannick+Noah+%C2%B7+Autore+sconosciuto+%2F+Wikimedia+Commons+%28Public+domain%29` (4x5)
 
 ```
-Roland Garros 1983, finale.
+Ultimo punto, Yannick Noah cade in ginocchio. Suo padre Zacharie scende in campo e lo abbraccia.
 
-Yannick Noah batte Mats Wilander 6-2 7-5 7-6.
-Sul sito la scheda completa e il video della partita.
+Wilander era il campione uscente. Finisce 6-2 7-5 7-6.
 
-Link in bio → stopvolley.it/partite/yannick-noah-vs-mats-wilander-roland-garros-1983-f
+Un francese che vince il Roland Garros. Da allora nessun francese ha più vinto uno Slam in singolare.
 
-Dove eravate quel giorno? Raccontatecelo nei commenti.
+Scheda e video: link in bio → stopvolley.it/partite/yannick-noah-vs-mats-wilander-roland-garros-1983-f
 
-Foto: Autore sconosciuto / Wikimedia Commons (Public domain).
+Dove eravate il giorno di Noah?
+
+Foto: Yannick Noah · Autore sconosciuto / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #RolandGarros #ClassicTennis #GrandSlam
 ```
@@ -1039,16 +1126,17 @@ Foto: Autore sconosciuto / Wikimedia Commons (Public domain).
 **Facebook** (link cliccabile):
 
 ```
-Roland Garros 1983, finale.
+Ultimo punto, Yannick Noah cade in ginocchio. Suo padre Zacharie scende in campo e lo abbraccia.
 
-Yannick Noah batte Mats Wilander 6-2 7-5 7-6.
-Sul sito la scheda completa e il video della partita.
+Wilander era il campione uscente. Finisce 6-2 7-5 7-6.
 
-https://stopvolley.it/partite/yannick-noah-vs-mats-wilander-roland-garros-1983-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-03-21
+Un francese che vince il Roland Garros. Da allora nessun francese ha più vinto uno Slam in singolare.
 
-Dove eravate quel giorno? Raccontatecelo nei commenti.
+Scheda e video: https://stopvolley.it/partite/yannick-noah-vs-mats-wilander-roland-garros-1983-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-03-21
 
-Foto: Autore sconosciuto / Wikimedia Commons (Public domain).
+Dove eravate il giorno di Noah?
+
+Foto: Yannick Noah · Autore sconosciuto / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #RolandGarros #ClassicTennis #GrandSlam
 ```
@@ -1063,17 +1151,20 @@ Foto: Autore sconosciuto / Wikimedia Commons (Public domain).
 
 ### 2027-03-23 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=37&h=ace+in+una+sola+partita&s=Andy+Roddick+%E2%80%94+Roland+Garros+2001%2C+secondo+turno` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=37&h=ace.+Sulla+terra.+A+18+anni.&s=Andy+Roddick+%E2%80%94+Roland+Garros+2001%2C+secondo+turno&foto=%2Fplayers%2Fandy-roddick.jpg&cred=Andy+Roddick+%C2%B7+Carine06+%2F+Wikimedia+Commons+%28CC+BY-SA+2.0%29` (1x1)
 
 ```
-37 ace. In una partita sola.
+Andy Roddick ha 18 anni e i crampi alle gambe. Tra un punto e l'altro si piega dal dolore.
 
-Andy Roddick contro Michael Chang, Roland Garros 2001, secondo turno. Finita 5-7 6-3 6-4 6-7(5) 7-5.
-Nessuna partita del Roland Garros dell'archivio ne conta di più (statistiche di servizio registrate dal 1991 al 2002).
+Dall'altra parte c'è Michael Chang, che proprio a Parigi, nel 1989, aveva battuto Lendl coi crampi. Roddick aveva detto che quella partita era stata una delle sue ispirazioni.
 
-La partita sul sito: link in bio → stopvolley.it/partite/andy-roddick-vs-michael-chang-roland-garros-2001-r64
+Vince Roddick al quinto, 7-5, con 37 ace. Al turno dopo si ritira.
 
-Quale altro numero di quegli anni vi è rimasto in testa?
+Tutti i numeri: link in bio → stopvolley.it/partite/andy-roddick-vs-michael-chang-roland-garros-2001-r64
+
+Roddick: talento sprecato o carriera giusta?
+
+Foto: Andy Roddick · Carine06 / Wikimedia Commons (CC BY-SA 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis00s #RolandGarros #TennisStats #GrandSlam
 ```
@@ -1081,14 +1172,17 @@ Quale altro numero di quegli anni vi è rimasto in testa?
 **Facebook** (link cliccabile):
 
 ```
-37 ace. In una partita sola.
+Andy Roddick ha 18 anni e i crampi alle gambe. Tra un punto e l'altro si piega dal dolore.
 
-Andy Roddick contro Michael Chang, Roland Garros 2001, secondo turno. Finita 5-7 6-3 6-4 6-7(5) 7-5.
-Nessuna partita del Roland Garros dell'archivio ne conta di più (statistiche di servizio registrate dal 1991 al 2002).
+Dall'altra parte c'è Michael Chang, che proprio a Parigi, nel 1989, aveva battuto Lendl coi crampi. Roddick aveva detto che quella partita era stata una delle sue ispirazioni.
 
-La partita sul sito: https://stopvolley.it/partite/andy-roddick-vs-michael-chang-roland-garros-2001-r64?utm_source=facebook&utm_medium=social&utm_campaign=2027-03-23
+Vince Roddick al quinto, 7-5, con 37 ace. Al turno dopo si ritira.
 
-Quale altro numero di quegli anni vi è rimasto in testa?
+Tutti i numeri: https://stopvolley.it/partite/andy-roddick-vs-michael-chang-roland-garros-2001-r64?utm_source=facebook&utm_medium=social&utm_campaign=2027-03-23
+
+Roddick: talento sprecato o carriera giusta?
+
+Foto: Andy Roddick · Carine06 / Wikimedia Commons (CC BY-SA 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis00s #RolandGarros #TennisStats #GrandSlam
 ```
@@ -1099,19 +1193,20 @@ Quale altro numero di quegli anni vi è rimasto in testa?
 
 ### 2027-03-28 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra&winner=Bjorn+Borg&loser=Ivan+Lendl&score=6-1+4-6+6-2+3-6+6-1&tourn=Roland+Garros&year=1981&round=finale&foto=%2Ffoto-epoca%2Fbjorn-borg-2.jpg&cred=Rob+Croes+%2F+Anefo+%2F+Wikimedia+Commons+%28CC+BY-SA+3.0+nl%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra&winner=Bjorn+Borg&loser=Ivan+Lendl&score=6-1+4-6+6-2+3-6+6-1&tourn=Roland+Garros&year=1981&round=finale&foto=%2Ffoto-epoca%2Fbjorn-borg-2.jpg&cred=Bjorn+Borg+%C2%B7+Rob+Croes+%2F+Anefo+%2F+Wikimedia+Commons+%28CC+BY-SA+3.0+nl%29` (4x5)
 
 ```
-Roland Garros 1981, finale.
+Il sesto Roland Garros di Björn Borg. Davanti, un Lendl di 21 anni alla sua prima finale Slam.
 
-Bjorn Borg batte Ivan Lendl 6-1 4-6 6-2 3-6 6-1.
-Sul sito la scheda completa e il video della partita.
+Cinque set, 6-1 4-6 6-2 3-6 6-1.
 
-Link in bio → stopvolley.it/partite/bjorn-borg-vs-ivan-lendl-roland-garros-1981-f
+Nessuno lo sapeva, ma era l'ultimo Slam vinto da Borg. Un anno e mezzo dopo, a 26 anni, avrebbe smesso.
 
-L'avete vista in diretta? Con chi, e dove?
+Per rivederla: link in bio → stopvolley.it/partite/bjorn-borg-vs-ivan-lendl-roland-garros-1981-f
 
-Foto: Rob Croes / Anefo / Wikimedia Commons (CC BY-SA 3.0 nl).
+Perché Borg ha smesso così presto? Voi che idea vi siete fatti?
+
+Foto: Bjorn Borg · Rob Croes / Anefo / Wikimedia Commons (CC BY-SA 3.0 nl).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #RolandGarros #ClassicTennis #GrandSlam
 ```
@@ -1119,16 +1214,17 @@ Foto: Rob Croes / Anefo / Wikimedia Commons (CC BY-SA 3.0 nl).
 **Facebook** (link cliccabile):
 
 ```
-Roland Garros 1981, finale.
+Il sesto Roland Garros di Björn Borg. Davanti, un Lendl di 21 anni alla sua prima finale Slam.
 
-Bjorn Borg batte Ivan Lendl 6-1 4-6 6-2 3-6 6-1.
-Sul sito la scheda completa e il video della partita.
+Cinque set, 6-1 4-6 6-2 3-6 6-1.
 
-https://stopvolley.it/partite/bjorn-borg-vs-ivan-lendl-roland-garros-1981-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-03-28
+Nessuno lo sapeva, ma era l'ultimo Slam vinto da Borg. Un anno e mezzo dopo, a 26 anni, avrebbe smesso.
 
-L'avete vista in diretta? Con chi, e dove?
+Per rivederla: https://stopvolley.it/partite/bjorn-borg-vs-ivan-lendl-roland-garros-1981-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-03-28
 
-Foto: Rob Croes / Anefo / Wikimedia Commons (CC BY-SA 3.0 nl).
+Perché Borg ha smesso così presto? Voi che idea vi siete fatti?
+
+Foto: Bjorn Borg · Rob Croes / Anefo / Wikimedia Commons (CC BY-SA 3.0 nl).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #RolandGarros #ClassicTennis #GrandSlam
 ```
@@ -1143,17 +1239,20 @@ Foto: Rob Croes / Anefo / Wikimedia Commons (CC BY-SA 3.0 nl).
 
 ### 2027-03-30 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=22&h=palle+break+annullate+su+25&s=Slava+Dosedel+%E2%80%94+Roland+Garros+2000%2C+primo+turno` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=22&h=palle+break.+Ne+cede+3.&s=Slava+Dosedel+%E2%80%94+Roland+Garros+2000%2C+primo+turno&foto=%2Ffoto-epoca%2Fgreg-rusedski.jpg&cred=Greg+Rusedski+%C2%B7+Alexisrael+%2F+Wikimedia+Commons+%28Public+domain%29` (1x1)
 
 ```
-22 palle break annullate su 25 affrontate.
+Greg Rusedski, uno dei servizi più veloci del circuito, sulla terra non si trova a casa. Eppure a Slava Doseděl crea 25 palle break.
 
-Slava Dosedel contro Greg Rusedski, Roland Garros 2000, primo turno: 6-3 7-6(10) 7-6(4).
-Ha perso il servizio 3 volte su 25 occasioni concesse. La partita, però, l'ha vinta lui.
+Doseděl ne salva 22 e vince in tre set: 6-3 7-6 7-6, con un tie-break chiuso 12-10.
 
-La partita sul sito: link in bio → stopvolley.it/partite/slava-dosedel-vs-greg-rusedski-roland-garros-2000-r128
+Una partita intera passata sull'orlo, senza mai cadere.
 
-Lo sapevate? Taggate chi se lo ricorda.
+Il tabellino completo, link in bio → stopvolley.it/partite/slava-dosedel-vs-greg-rusedski-roland-garros-2000-r128
+
+Meglio vincere facile o vincere così?
+
+Foto: Greg Rusedski · Alexisrael / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis00s #RolandGarros #TennisStats #GrandSlam
 ```
@@ -1161,14 +1260,17 @@ Lo sapevate? Taggate chi se lo ricorda.
 **Facebook** (link cliccabile):
 
 ```
-22 palle break annullate su 25 affrontate.
+Greg Rusedski, uno dei servizi più veloci del circuito, sulla terra non si trova a casa. Eppure a Slava Doseděl crea 25 palle break.
 
-Slava Dosedel contro Greg Rusedski, Roland Garros 2000, primo turno: 6-3 7-6(10) 7-6(4).
-Ha perso il servizio 3 volte su 25 occasioni concesse. La partita, però, l'ha vinta lui.
+Doseděl ne salva 22 e vince in tre set: 6-3 7-6 7-6, con un tie-break chiuso 12-10.
 
-La partita sul sito: https://stopvolley.it/partite/slava-dosedel-vs-greg-rusedski-roland-garros-2000-r128?utm_source=facebook&utm_medium=social&utm_campaign=2027-03-30
+Una partita intera passata sull'orlo, senza mai cadere.
 
-Lo sapevate? Taggate chi se lo ricorda.
+Il tabellino completo, https://stopvolley.it/partite/slava-dosedel-vs-greg-rusedski-roland-garros-2000-r128?utm_source=facebook&utm_medium=social&utm_campaign=2027-03-30
+
+Meglio vincere facile o vincere così?
+
+Foto: Greg Rusedski · Alexisrael / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis00s #RolandGarros #TennisStats #GrandSlam
 ```
@@ -1179,17 +1281,20 @@ Lo sapevate? Taggate chi se lo ricorda.
 
 ### 2027-04-04 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra&winner=Andres+Gomez&loser=Andre+Agassi&score=6-3+2-6+6-4+6-4&tourn=Roland+Garros&year=1990&round=finale` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra&winner=Andres+Gomez&loser=Andre+Agassi&score=6-3+2-6+6-4+6-4&tourn=Roland+Garros&year=1990&round=finale&foto=%2Fplayers%2Fandres-gomez.jpg&cred=Andres+Gomez+%C2%B7+Pruneau+%2F+Wikimedia+Commons+%28CC+BY-SA+3.0%29` (4x5)
 
 ```
-Roland Garros 1990, finale.
+Andrés Gómez ha 30 anni ed è alla sua prima finale Slam. Dall'altra parte Agassi, 20 anni, completi colorati e capelli lunghi.
 
-Andres Gomez batte Andre Agassi 6-3 2-6 6-4 6-4.
-Sul sito la scheda completa e il video della partita.
+Anni dopo Agassi racconterà che quel giorno giocava con il terrore che gli cadesse il parrucchino.
 
-Link in bio → stopvolley.it/partite/andres-gomez-vs-andre-agassi-roland-garros-1990-f
+Vince Gómez, 6-3 2-6 6-4 6-4. Il primo Slam di un giocatore dell'Ecuador.
 
-Per chi tifavate, quel giorno?
+Il video è sul sito, link in bio → stopvolley.it/partite/andres-gomez-vs-andre-agassi-roland-garros-1990-f
+
+Avevate letto «Open» di Agassi? Che effetto vi ha fatto?
+
+Foto: Andres Gomez · Pruneau / Wikimedia Commons (CC BY-SA 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #RolandGarros #ClassicTennis #GrandSlam
 ```
@@ -1197,14 +1302,17 @@ Per chi tifavate, quel giorno?
 **Facebook** (link cliccabile):
 
 ```
-Roland Garros 1990, finale.
+Andrés Gómez ha 30 anni ed è alla sua prima finale Slam. Dall'altra parte Agassi, 20 anni, completi colorati e capelli lunghi.
 
-Andres Gomez batte Andre Agassi 6-3 2-6 6-4 6-4.
-Sul sito la scheda completa e il video della partita.
+Anni dopo Agassi racconterà che quel giorno giocava con il terrore che gli cadesse il parrucchino.
 
-https://stopvolley.it/partite/andres-gomez-vs-andre-agassi-roland-garros-1990-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-04-04
+Vince Gómez, 6-3 2-6 6-4 6-4. Il primo Slam di un giocatore dell'Ecuador.
 
-Per chi tifavate, quel giorno?
+Il video è sul sito, https://stopvolley.it/partite/andres-gomez-vs-andre-agassi-roland-garros-1990-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-04-04
+
+Avevate letto «Open» di Agassi? Che effetto vi ha fatto?
+
+Foto: Andres Gomez · Pruneau / Wikimedia Commons (CC BY-SA 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #RolandGarros #ClassicTennis #GrandSlam
 ```
@@ -1219,17 +1327,20 @@ Per chi tifavate, quel giorno?
 
 ### 2027-04-06 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=27&h=ace.+E+ha+perso.&s=Jim+Courier+%E2%80%94+Roland+Garros+1996%2C+quarti` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=27&h=ace.+E+Sampras+rimonta.&s=Jim+Courier+%E2%80%94+Roland+Garros+1996%2C+quarti&foto=%2Fplayers%2Fjim-courier.jpg&cred=Jim+Courier+%C2%B7+Wknight94+%2F+Wikimedia+Commons+%28CC+BY-SA+3.0%29` (1x1)
 
 ```
-27 ace non sono bastati.
+Quarti di finale, 1996. Courier vince i primi due set: Sampras sulla terra sembra finito, come tante altre volte.
 
-Jim Courier li serve al Roland Garros 1996, quarti. Vince Pete Sampras: 6-7(4) 4-6 6-4 6-4 6-4.
-La statistica che nessuno ricorda: il servizio vince i punti, non le partite.
+Invece rimonta: 6-7 4-6 6-4 6-4 6-4, in tre ore e mezza. Courier ci mette dentro 27 ace e non bastano.
 
-La partita sul sito: link in bio → stopvolley.it/partite/pete-sampras-vs-jim-courier-roland-garros-1996-qf
+È la sola semifinale di Sampras a Parigi in tutta la carriera.
 
-Ve lo ricordavate? Ditecelo nei commenti.
+La scheda della partita: link in bio → stopvolley.it/partite/pete-sampras-vs-jim-courier-roland-garros-1996-qf
+
+La rimonta più bella che avete visto da due set sotto?
+
+Foto: Jim Courier · Wknight94 / Wikimedia Commons (CC BY-SA 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #RolandGarros #TennisStats #GrandSlam
 ```
@@ -1237,14 +1348,17 @@ Ve lo ricordavate? Ditecelo nei commenti.
 **Facebook** (link cliccabile):
 
 ```
-27 ace non sono bastati.
+Quarti di finale, 1996. Courier vince i primi due set: Sampras sulla terra sembra finito, come tante altre volte.
 
-Jim Courier li serve al Roland Garros 1996, quarti. Vince Pete Sampras: 6-7(4) 4-6 6-4 6-4 6-4.
-La statistica che nessuno ricorda: il servizio vince i punti, non le partite.
+Invece rimonta: 6-7 4-6 6-4 6-4 6-4, in tre ore e mezza. Courier ci mette dentro 27 ace e non bastano.
 
-La partita sul sito: https://stopvolley.it/partite/pete-sampras-vs-jim-courier-roland-garros-1996-qf?utm_source=facebook&utm_medium=social&utm_campaign=2027-04-06
+È la sola semifinale di Sampras a Parigi in tutta la carriera.
 
-Ve lo ricordavate? Ditecelo nei commenti.
+La scheda della partita: https://stopvolley.it/partite/pete-sampras-vs-jim-courier-roland-garros-1996-qf?utm_source=facebook&utm_medium=social&utm_campaign=2027-04-06
+
+La rimonta più bella che avete visto da due set sotto?
+
+Foto: Jim Courier · Wknight94 / Wikimedia Commons (CC BY-SA 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #RolandGarros #TennisStats #GrandSlam
 ```
@@ -1255,19 +1369,20 @@ Ve lo ricordavate? Ditecelo nei commenti.
 
 ### 2027-04-11 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra&winner=Mats+Wilander&loser=Guillermo+Vilas&score=1-6+7-6+6-0+6-4&tourn=Roland+Garros&year=1982&round=finale&foto=%2Ffoto-epoca%2Fmats-wilander.jpg&cred=Autore+sconosciuto+%2F+Wikimedia+Commons+%28Public+domain%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra&winner=Mats+Wilander&loser=Guillermo+Vilas&score=1-6+7-6+6-0+6-4&tourn=Roland+Garros&year=1982&round=finale&foto=%2Ffoto-epoca%2Fmats-wilander.jpg&cred=Mats+Wilander+%C2%B7+Autore+sconosciuto+%2F+Wikimedia+Commons+%28Public+domain%29` (4x5)
 
 ```
-Roland Garros 1982, finale.
+Mats Wilander ha 17 anni e non è testa di serie. In semifinale, su un match point a suo favore, chiede all'arbitro di far ripetere il punto: la palla di Clerc, dice, era buona.
 
-Mats Wilander batte Guillermo Vilas 1-6 7-6 6-0 6-4.
-Sul sito la scheda completa e il video della partita.
+In finale c'è Guillermo Vilas. Perde il primo set 1-6, poi 7-6 6-0 6-4.
 
-Link in bio → stopvolley.it/partite/mats-wilander-vs-guillermo-vilas-roland-garros-1982-f
+Il più giovane vincitore del Roland Garros, fino ad allora.
 
-Qual è la prima immagine che vi torna in mente di questa partita?
+Scheda e video: link in bio → stopvolley.it/partite/mats-wilander-vs-guillermo-vilas-roland-garros-1982-f
 
-Foto: Autore sconosciuto / Wikimedia Commons (Public domain).
+Il gesto di fair play più bello che ricordate?
+
+Foto: Mats Wilander · Autore sconosciuto / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #RolandGarros #ClassicTennis #GrandSlam
 ```
@@ -1275,16 +1390,17 @@ Foto: Autore sconosciuto / Wikimedia Commons (Public domain).
 **Facebook** (link cliccabile):
 
 ```
-Roland Garros 1982, finale.
+Mats Wilander ha 17 anni e non è testa di serie. In semifinale, su un match point a suo favore, chiede all'arbitro di far ripetere il punto: la palla di Clerc, dice, era buona.
 
-Mats Wilander batte Guillermo Vilas 1-6 7-6 6-0 6-4.
-Sul sito la scheda completa e il video della partita.
+In finale c'è Guillermo Vilas. Perde il primo set 1-6, poi 7-6 6-0 6-4.
 
-https://stopvolley.it/partite/mats-wilander-vs-guillermo-vilas-roland-garros-1982-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-04-11
+Il più giovane vincitore del Roland Garros, fino ad allora.
 
-Qual è la prima immagine che vi torna in mente di questa partita?
+Scheda e video: https://stopvolley.it/partite/mats-wilander-vs-guillermo-vilas-roland-garros-1982-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-04-11
 
-Foto: Autore sconosciuto / Wikimedia Commons (Public domain).
+Il gesto di fair play più bello che ricordate?
+
+Foto: Mats Wilander · Autore sconosciuto / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #RolandGarros #ClassicTennis #GrandSlam
 ```
@@ -1299,18 +1415,20 @@ Foto: Autore sconosciuto / Wikimedia Commons (Public domain).
 
 ### 2027-04-13 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=4h51&h=in+campo%2C+una+partita+sola&s=Marcos+Ondruska+b.+Ivan+Ljubicic+%E2%80%94+Roland+Garros+2001` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=4h51&h=Sotto+due+set.+Poi+10-8.&s=Marcos+Ondruska+b.+Ivan+Ljubicic+%E2%80%94+Roland+Garros+2001&foto=%2Fplayers%2Fivan-ljubicic.jpg&cred=Ivan+Ljubicic+%C2%B7+Orlovic+%2F+Wikimedia+Commons+%28CC+BY-SA+3.0%29` (1x1)
 
 ```
-4 ore e 51 minuti.
+Primo turno al Roland Garros 2001. Ivan Ljubičić vince i primi due set 6-2 6-2 contro il sudafricano Marcos Ondruska.
 
-Marcos Ondruska batte Ivan Ljubicic 2-6 2-6 7-5 7-6(7) 10-8, Roland Garros 2001, primo turno.
+Ondruska vince il terzo, poi il quarto al tie-break. Il quinto finisce 10-8.
 
-Il set decisivo si è chiuso 10-8: al quinto non si giocava il tie-break, si andava avanti finché uno dei due non cedeva di due game.
+4 ore e 51 minuti per un primo turno. Sui campi laterali, lontano dalle telecamere.
 
-La partita sul sito: link in bio → stopvolley.it/partite/marcos-ondruska-vs-ivan-ljubicic-roland-garros-2001-r128
+Tutti i numeri: link in bio → stopvolley.it/partite/marcos-ondruska-vs-ivan-ljubicic-roland-garros-2001-r128
 
-Quale altro numero di quegli anni vi è rimasto in testa?
+Avete mai visto una partita dal campo laterale di uno Slam?
+
+Foto: Ivan Ljubicic · Orlovic / Wikimedia Commons (CC BY-SA 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis00s #RolandGarros #TennisStats #GrandSlam
 ```
@@ -1318,15 +1436,17 @@ Quale altro numero di quegli anni vi è rimasto in testa?
 **Facebook** (link cliccabile):
 
 ```
-4 ore e 51 minuti.
+Primo turno al Roland Garros 2001. Ivan Ljubičić vince i primi due set 6-2 6-2 contro il sudafricano Marcos Ondruska.
 
-Marcos Ondruska batte Ivan Ljubicic 2-6 2-6 7-5 7-6(7) 10-8, Roland Garros 2001, primo turno.
+Ondruska vince il terzo, poi il quarto al tie-break. Il quinto finisce 10-8.
 
-Il set decisivo si è chiuso 10-8: al quinto non si giocava il tie-break, si andava avanti finché uno dei due non cedeva di due game.
+4 ore e 51 minuti per un primo turno. Sui campi laterali, lontano dalle telecamere.
 
-La partita sul sito: https://stopvolley.it/partite/marcos-ondruska-vs-ivan-ljubicic-roland-garros-2001-r128?utm_source=facebook&utm_medium=social&utm_campaign=2027-04-13
+Tutti i numeri: https://stopvolley.it/partite/marcos-ondruska-vs-ivan-ljubicic-roland-garros-2001-r128?utm_source=facebook&utm_medium=social&utm_campaign=2027-04-13
 
-Quale altro numero di quegli anni vi è rimasto in testa?
+Avete mai visto una partita dal campo laterale di uno Slam?
+
+Foto: Ivan Ljubicic · Orlovic / Wikimedia Commons (CC BY-SA 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis00s #RolandGarros #TennisStats #GrandSlam
 ```
@@ -1337,19 +1457,20 @@ Quale altro numero di quegli anni vi è rimasto in testa?
 
 ### 2027-04-18 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra&winner=Ivan+Lendl&loser=Mikael+Pernfors&score=6-3+6-2+6-4&tourn=Roland+Garros&year=1986&round=finale&foto=%2Ffoto-epoca%2Fivan-lendl-3.jpg&cred=Anefo+%2F+Croes%2C+R.C.+%2F+Wikimedia+Commons+%28CC+BY-SA+3.0+nl%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra&winner=Ivan+Lendl&loser=Mikael+Pernfors&score=6-3+6-2+6-4&tourn=Roland+Garros&year=1986&round=finale&foto=%2Ffoto-epoca%2Fivan-lendl-3.jpg&cred=Ivan+Lendl+%C2%B7+Anefo+%2F+Croes%2C+R.C.+%2F+Wikimedia+Commons+%28CC+BY-SA+3.0+nl%29` (4x5)
 
 ```
-Roland Garros 1986, finale.
+Mikael Pernfors arrivava dai campionati universitari americani, dove aveva vinto due titoli con la University of Georgia. Al primo Roland Garros arriva fino in finale.
 
-Ivan Lendl batte Mikael Pernfors 6-3 6-2 6-4.
-Sul sito la scheda completa e il video della partita.
+Lì c'è Lendl, numero 1 del mondo. 6-3 6-2 6-4, senza storia.
 
-Link in bio → stopvolley.it/partite/ivan-lendl-vs-mikael-pernfors-roland-garros-1986-f
+Il secondo Roland Garros di Lendl. Ne vincerà un terzo l'anno dopo.
+
+Per rivederla: link in bio → stopvolley.it/partite/ivan-lendl-vs-mikael-pernfors-roland-garros-1986-f
 
 Dove eravate quel giorno? Raccontatecelo nei commenti.
 
-Foto: Anefo / Croes, R.C. / Wikimedia Commons (CC BY-SA 3.0 nl).
+Foto: Ivan Lendl · Anefo / Croes, R.C. / Wikimedia Commons (CC BY-SA 3.0 nl).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #RolandGarros #ClassicTennis #GrandSlam
 ```
@@ -1357,16 +1478,17 @@ Foto: Anefo / Croes, R.C. / Wikimedia Commons (CC BY-SA 3.0 nl).
 **Facebook** (link cliccabile):
 
 ```
-Roland Garros 1986, finale.
+Mikael Pernfors arrivava dai campionati universitari americani, dove aveva vinto due titoli con la University of Georgia. Al primo Roland Garros arriva fino in finale.
 
-Ivan Lendl batte Mikael Pernfors 6-3 6-2 6-4.
-Sul sito la scheda completa e il video della partita.
+Lì c'è Lendl, numero 1 del mondo. 6-3 6-2 6-4, senza storia.
 
-https://stopvolley.it/partite/ivan-lendl-vs-mikael-pernfors-roland-garros-1986-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-04-18
+Il secondo Roland Garros di Lendl. Ne vincerà un terzo l'anno dopo.
+
+Per rivederla: https://stopvolley.it/partite/ivan-lendl-vs-mikael-pernfors-roland-garros-1986-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-04-18
 
 Dove eravate quel giorno? Raccontatecelo nei commenti.
 
-Foto: Anefo / Croes, R.C. / Wikimedia Commons (CC BY-SA 3.0 nl).
+Foto: Ivan Lendl · Anefo / Croes, R.C. / Wikimedia Commons (CC BY-SA 3.0 nl).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #RolandGarros #ClassicTennis #GrandSlam
 ```
@@ -1381,17 +1503,20 @@ Foto: Anefo / Croes, R.C. / Wikimedia Commons (CC BY-SA 3.0 nl).
 
 ### 2027-04-20 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=n.200&h=batte+il+numero+5+del+mondo&s=Henri+Leconte+%E2%80%94+Roland+Garros+1992%2C+terzo+turno` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=n.200&h=con+una+wild+card.+E+la+schiena+rotta.&s=Henri+Leconte+%E2%80%94+Roland+Garros+1992%2C+terzo+turno&foto=%2Fplayers%2Fhenri-leconte.jpg&cred=Henri+Leconte+%C2%B7+Andrew+Campbell+%2F+Wikimedia+Commons+%28CC+BY+2.0%29` (1x1)
 
 ```
-Numero 200 del mondo contro numero 5.
+Henri Leconte, finalista nel 1988, arriva a Parigi nel 1992 con la schiena operata, una wild card e una classifica crollata al numero 200.
 
-Roland Garros 1992, terzo turno: Henri Leconte batte Michael Stich 7-6(3) 6-4 6-4.
-195 posizioni di classifica saltate in un pomeriggio.
+Al terzo turno trova Michael Stich, campione di Wimbledon in carica. 7-6 6-4 6-4.
 
-La partita sul sito: link in bio → stopvolley.it/partite/henri-leconte-vs-michael-stich-roland-garros-1992-r32
+Leconte arriverà fino alla semifinale, sostenuto da tutto lo stadio.
 
-Lo sapevate? Taggate chi se lo ricorda.
+Il tabellino completo, link in bio → stopvolley.it/partite/henri-leconte-vs-michael-stich-roland-garros-1992-r32
+
+Leconte: il giocatore più divertente di quegli anni?
+
+Foto: Henri Leconte · Andrew Campbell / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #RolandGarros #TennisStats #GrandSlam
 ```
@@ -1399,14 +1524,17 @@ Lo sapevate? Taggate chi se lo ricorda.
 **Facebook** (link cliccabile):
 
 ```
-Numero 200 del mondo contro numero 5.
+Henri Leconte, finalista nel 1988, arriva a Parigi nel 1992 con la schiena operata, una wild card e una classifica crollata al numero 200.
 
-Roland Garros 1992, terzo turno: Henri Leconte batte Michael Stich 7-6(3) 6-4 6-4.
-195 posizioni di classifica saltate in un pomeriggio.
+Al terzo turno trova Michael Stich, campione di Wimbledon in carica. 7-6 6-4 6-4.
 
-La partita sul sito: https://stopvolley.it/partite/henri-leconte-vs-michael-stich-roland-garros-1992-r32?utm_source=facebook&utm_medium=social&utm_campaign=2027-04-20
+Leconte arriverà fino alla semifinale, sostenuto da tutto lo stadio.
 
-Lo sapevate? Taggate chi se lo ricorda.
+Il tabellino completo, https://stopvolley.it/partite/henri-leconte-vs-michael-stich-roland-garros-1992-r32?utm_source=facebook&utm_medium=social&utm_campaign=2027-04-20
+
+Leconte: il giocatore più divertente di quegli anni?
+
+Foto: Henri Leconte · Andrew Campbell / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #RolandGarros #TennisStats #GrandSlam
 ```
@@ -1417,19 +1545,20 @@ Lo sapevate? Taggate chi se lo ricorda.
 
 ### 2027-04-25 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra&winner=Michael+Chang&loser=Stefan+Edberg&score=6-1+3-6+4-6+6-4+6-2&tourn=Roland+Garros&year=1989&round=finale&foto=%2Ffoto-epoca%2Fmichael-chang.jpg&cred=James+Phelps+from+USA+%2F+Wikimedia+Commons+%28CC+BY+2.0%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra&winner=Michael+Chang&loser=Stefan+Edberg&score=6-1+3-6+4-6+6-4+6-2&tourn=Roland+Garros&year=1989&round=finale&foto=%2Ffoto-epoca%2Fmichael-chang.jpg&cred=Michael+Chang+%C2%B7+James+Phelps+from+USA+%2F+Wikimedia+Commons+%28CC+BY+2.0%29` (4x5)
 
 ```
-Roland Garros 1989, finale.
+Agli ottavi, contro Lendl, coi crampi, aveva servito dal basso. In finale c'è Stefan Edberg.
 
-Michael Chang batte Stefan Edberg 6-1 3-6 4-6 6-4 6-2.
-Sul sito la scheda completa e il video della partita.
+Chang perde il secondo e il terzo set ed è sotto due set a uno. Ne esce 6-4 6-2.
 
-Link in bio → stopvolley.it/partite/michael-chang-vs-stefan-edberg-roland-garros-1989-f
+A 17 anni e 3 mesi diventa il più giovane vincitore di uno Slam maschile. Un record che regge ancora.
 
-L'avete vista in diretta? Con chi, e dove?
+Il video è sul sito, link in bio → stopvolley.it/partite/michael-chang-vs-stefan-edberg-roland-garros-1989-f
 
-Foto: James Phelps from USA / Wikimedia Commons (CC BY 2.0).
+Il servizio dal basso di Chang: furbizia o genio?
+
+Foto: Michael Chang · James Phelps from USA / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #RolandGarros #ClassicTennis #GrandSlam
 ```
@@ -1437,16 +1566,17 @@ Foto: James Phelps from USA / Wikimedia Commons (CC BY 2.0).
 **Facebook** (link cliccabile):
 
 ```
-Roland Garros 1989, finale.
+Agli ottavi, contro Lendl, coi crampi, aveva servito dal basso. In finale c'è Stefan Edberg.
 
-Michael Chang batte Stefan Edberg 6-1 3-6 4-6 6-4 6-2.
-Sul sito la scheda completa e il video della partita.
+Chang perde il secondo e il terzo set ed è sotto due set a uno. Ne esce 6-4 6-2.
 
-https://stopvolley.it/partite/michael-chang-vs-stefan-edberg-roland-garros-1989-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-04-25
+A 17 anni e 3 mesi diventa il più giovane vincitore di uno Slam maschile. Un record che regge ancora.
 
-L'avete vista in diretta? Con chi, e dove?
+Il video è sul sito, https://stopvolley.it/partite/michael-chang-vs-stefan-edberg-roland-garros-1989-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-04-25
 
-Foto: James Phelps from USA / Wikimedia Commons (CC BY 2.0).
+Il servizio dal basso di Chang: furbizia o genio?
+
+Foto: Michael Chang · James Phelps from USA / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #RolandGarros #ClassicTennis #GrandSlam
 ```
@@ -1461,17 +1591,20 @@ Foto: James Phelps from USA / Wikimedia Commons (CC BY 2.0).
 
 ### 2027-04-27 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=29&h=ace+in+una+sola+partita&s=Marc+Kevin+Goellner+%E2%80%94+Roland+Garros+1998%2C+primo+turno` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=29&h=ace+sulla+terra+rossa&s=Marc+Kevin+Goellner+%E2%80%94+Roland+Garros+1998%2C+primo+turno&foto=%2Fplayers%2Fmarc-kevin-goellner.jpg&cred=Marc+Kevin+Goellner+%C2%B7+original+picture+taken+by+TwoWingsSr+derivative+work%3A+Sir+James+%28talk%29+%2F+Wikimedia+Commons+%28CC+BY-SA+3.0%29` (1x1)
 
 ```
-29 ace. In una partita sola.
+Sulla terra di Parigi gli ace di solito si contano sulle dita.
 
-Marc Kevin Goellner contro Jordi Burillo, Roland Garros 1998, primo turno. Finita 6-7(6) 6-3 6-2 6-3.
-Tra le partite del Roland Garros dell'archivio (statistiche di servizio dal 1991 al 2002) solo una ne conta di più.
+Marc-Kevin Goellner, tedesco nato in Brasile, ne serve 29 al primo turno contro lo spagnolo Jordi Burillo. Vince 6-7 6-3 6-2 6-3.
 
-La partita sul sito: link in bio → stopvolley.it/partite/marc-kevin-goellner-vs-jordi-burillo-roland-garros-1998-r128
+Nell'archivio del Roland Garros solo una partita ne conta di più.
 
-Ve lo ricordavate? Ditecelo nei commenti.
+La scheda della partita: link in bio → stopvolley.it/partite/marc-kevin-goellner-vs-jordi-burillo-roland-garros-1998-r128
+
+Un giocatore minore che vi piaceva più dei campioni?
+
+Foto: Marc Kevin Goellner · original picture taken by TwoWingsSr derivative work: Sir James (talk) / Wikimedia Commons (CC BY-SA 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #RolandGarros #TennisStats #GrandSlam
 ```
@@ -1479,14 +1612,17 @@ Ve lo ricordavate? Ditecelo nei commenti.
 **Facebook** (link cliccabile):
 
 ```
-29 ace. In una partita sola.
+Sulla terra di Parigi gli ace di solito si contano sulle dita.
 
-Marc Kevin Goellner contro Jordi Burillo, Roland Garros 1998, primo turno. Finita 6-7(6) 6-3 6-2 6-3.
-Tra le partite del Roland Garros dell'archivio (statistiche di servizio dal 1991 al 2002) solo una ne conta di più.
+Marc-Kevin Goellner, tedesco nato in Brasile, ne serve 29 al primo turno contro lo spagnolo Jordi Burillo. Vince 6-7 6-3 6-2 6-3.
 
-La partita sul sito: https://stopvolley.it/partite/marc-kevin-goellner-vs-jordi-burillo-roland-garros-1998-r128?utm_source=facebook&utm_medium=social&utm_campaign=2027-04-27
+Nell'archivio del Roland Garros solo una partita ne conta di più.
 
-Ve lo ricordavate? Ditecelo nei commenti.
+La scheda della partita: https://stopvolley.it/partite/marc-kevin-goellner-vs-jordi-burillo-roland-garros-1998-r128?utm_source=facebook&utm_medium=social&utm_campaign=2027-04-27
+
+Un giocatore minore che vi piaceva più dei campioni?
+
+Foto: Marc Kevin Goellner · original picture taken by TwoWingsSr derivative work: Sir James (talk) / Wikimedia Commons (CC BY-SA 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #RolandGarros #TennisStats #GrandSlam
 ```
@@ -1497,17 +1633,20 @@ Ve lo ricordavate? Ditecelo nei commenti.
 
 ### 2027-05-02 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra+%C2%B7+2h52&winner=Andre+Agassi&loser=Andrei+Medvedev&score=1-6+2-6+6-4+6-3+6-4&tourn=Roland+Garros&year=1999&round=finale` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra+%C2%B7+2h52&winner=Andre+Agassi&loser=Andrei+Medvedev&score=1-6+2-6+6-4+6-3+6-4&tourn=Roland+Garros&year=1999&round=finale&foto=%2Ffoto-epoca%2Fandre-agassi-2.jpg&cred=Andre+Agassi+%C2%B7+Wikigo+%2F+Wikimedia+Commons+%28CC+BY+3.0%29` (4x5)
 
 ```
-Roland Garros 1999, finale.
+Due anni prima Andre Agassi era sceso al numero 141 del mondo e giocava i Challenger.
 
-Andre Agassi batte Andrei Medvedev 1-6 2-6 6-4 6-3 6-4 in 2h52.
-Sul sito la scheda completa: le statistiche della partita e il video.
+In finale perde i primi due set 1-6 2-6 contro Andrej Medvedev. Poi 6-4 6-3 6-4.
 
-Link in bio → stopvolley.it/partite/andre-agassi-vs-andrei-medvedev-roland-garros-1999-f
+Con questo titolo Agassi ha vinto tutti e quattro gli Slam. Prima di lui, in era Open, c'era riuscito solo Rod Laver.
 
-Per chi tifavate, quel giorno?
+Scheda e video: link in bio → stopvolley.it/partite/andre-agassi-vs-andrei-medvedev-roland-garros-1999-f
+
+La rimonta di Agassi: la ricordate in diretta?
+
+Foto: Andre Agassi · Wikigo / Wikimedia Commons (CC BY 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #RolandGarros #ClassicTennis #GrandSlam
 ```
@@ -1515,14 +1654,17 @@ Per chi tifavate, quel giorno?
 **Facebook** (link cliccabile):
 
 ```
-Roland Garros 1999, finale.
+Due anni prima Andre Agassi era sceso al numero 141 del mondo e giocava i Challenger.
 
-Andre Agassi batte Andrei Medvedev 1-6 2-6 6-4 6-3 6-4 in 2h52.
-Sul sito la scheda completa: le statistiche della partita e il video.
+In finale perde i primi due set 1-6 2-6 contro Andrej Medvedev. Poi 6-4 6-3 6-4.
 
-https://stopvolley.it/partite/andre-agassi-vs-andrei-medvedev-roland-garros-1999-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-05-02
+Con questo titolo Agassi ha vinto tutti e quattro gli Slam. Prima di lui, in era Open, c'era riuscito solo Rod Laver.
 
-Per chi tifavate, quel giorno?
+Scheda e video: https://stopvolley.it/partite/andre-agassi-vs-andrei-medvedev-roland-garros-1999-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-05-02
+
+La rimonta di Agassi: la ricordate in diretta?
+
+Foto: Andre Agassi · Wikigo / Wikimedia Commons (CC BY 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #RolandGarros #ClassicTennis #GrandSlam
 ```
@@ -1537,17 +1679,20 @@ Per chi tifavate, quel giorno?
 
 ### 2027-05-04 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=22&h=palle+break+annullate+su+28&s=Bohdan+Ulihrach+%E2%80%94+Roland+Garros+2000%2C+primo+turno` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=22&h=palle+break.+Ne+salva+22.&s=Bohdan+Ulihrach+%E2%80%94+Roland+Garros+2000%2C+primo+turno&foto=%2Fplayers%2Fbohdan-ulihrach.jpg&cred=Bohdan+Ulihrach+%C2%B7+David+Sedleck%C3%BD+%2F+Wikimedia+Commons+%28CC+BY-SA+3.0%29` (1x1)
 
 ```
-22 palle break annullate su 28 affrontate.
+Primo turno a Parigi, 2000. Il ceco Bohdan Ulihrach contro un tedesco di 20 anni, Björn Phau.
 
-Bohdan Ulihrach contro Bjorn Phau, Roland Garros 2000, primo turno: 6-4 6-1 5-7 6-4.
-Ha perso il servizio 6 volte su 28 occasioni concesse. La partita, però, l'ha vinta lui.
+Phau gli costruisce 28 palle break. Ulihrach ne salva 22 e vince in quattro set, 6-4 6-1 5-7 6-4.
 
-La partita sul sito: link in bio → stopvolley.it/partite/bohdan-ulihrach-vs-bjorn-phau-roland-garros-2000-r128
+Sono le partite di cui non si ricorda nessuno. Per questo le teniamo noi.
 
-Quale altro numero di quegli anni vi è rimasto in testa?
+Tutti i numeri: link in bio → stopvolley.it/partite/bohdan-ulihrach-vs-bjorn-phau-roland-garros-2000-r128
+
+C'è una partita minore che ricordate solo voi?
+
+Foto: Bohdan Ulihrach · David Sedlecký / Wikimedia Commons (CC BY-SA 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis00s #RolandGarros #TennisStats #GrandSlam
 ```
@@ -1555,14 +1700,17 @@ Quale altro numero di quegli anni vi è rimasto in testa?
 **Facebook** (link cliccabile):
 
 ```
-22 palle break annullate su 28 affrontate.
+Primo turno a Parigi, 2000. Il ceco Bohdan Ulihrach contro un tedesco di 20 anni, Björn Phau.
 
-Bohdan Ulihrach contro Bjorn Phau, Roland Garros 2000, primo turno: 6-4 6-1 5-7 6-4.
-Ha perso il servizio 6 volte su 28 occasioni concesse. La partita, però, l'ha vinta lui.
+Phau gli costruisce 28 palle break. Ulihrach ne salva 22 e vince in quattro set, 6-4 6-1 5-7 6-4.
 
-La partita sul sito: https://stopvolley.it/partite/bohdan-ulihrach-vs-bjorn-phau-roland-garros-2000-r128?utm_source=facebook&utm_medium=social&utm_campaign=2027-05-04
+Sono le partite di cui non si ricorda nessuno. Per questo le teniamo noi.
 
-Quale altro numero di quegli anni vi è rimasto in testa?
+Tutti i numeri: https://stopvolley.it/partite/bohdan-ulihrach-vs-bjorn-phau-roland-garros-2000-r128?utm_source=facebook&utm_medium=social&utm_campaign=2027-05-04
+
+C'è una partita minore che ricordate solo voi?
+
+Foto: Bohdan Ulihrach · David Sedlecký / Wikimedia Commons (CC BY-SA 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis00s #RolandGarros #TennisStats #GrandSlam
 ```
@@ -1573,19 +1721,20 @@ Quale altro numero di quegli anni vi è rimasto in testa?
 
 ### 2027-05-09 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra&winner=Mats+Wilander&loser=Ivan+Lendl&score=3-6+6-4+6-2+6-2&tourn=Roland+Garros&year=1985&round=finale&foto=%2Ffoto-epoca%2Fmats-wilander.jpg&cred=Autore+sconosciuto+%2F+Wikimedia+Commons+%28Public+domain%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra&winner=Mats+Wilander&loser=Ivan+Lendl&score=3-6+6-4+6-2+6-2&tourn=Roland+Garros&year=1985&round=finale&foto=%2Ffoto-epoca%2Fmats-wilander.jpg&cred=Mats+Wilander+%C2%B7+Autore+sconosciuto+%2F+Wikimedia+Commons+%28Public+domain%29` (4x5)
 
 ```
-Roland Garros 1985, finale.
+Lendl campione in carica, numero 2 del mondo. Wilander perde il primo set 3-6.
 
-Mats Wilander batte Ivan Lendl 3-6 6-4 6-2 6-2.
-Sul sito la scheda completa e il video della partita.
+Poi Lendl non vince più un set: 6-4 6-2 6-2. Il secondo Roland Garros di Wilander, tre anni dopo il primo.
 
-Link in bio → stopvolley.it/partite/mats-wilander-vs-ivan-lendl-roland-garros-1985-f
+Due anni dopo Lendl si prenderà la rivincita, nella stessa finale.
 
-Qual è la prima immagine che vi torna in mente di questa partita?
+Per rivederla: link in bio → stopvolley.it/partite/mats-wilander-vs-ivan-lendl-roland-garros-1985-f
 
-Foto: Autore sconosciuto / Wikimedia Commons (Public domain).
+Wilander o Lendl: per chi tifavate negli anni '80?
+
+Foto: Mats Wilander · Autore sconosciuto / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #RolandGarros #ClassicTennis #GrandSlam
 ```
@@ -1593,16 +1742,17 @@ Foto: Autore sconosciuto / Wikimedia Commons (Public domain).
 **Facebook** (link cliccabile):
 
 ```
-Roland Garros 1985, finale.
+Lendl campione in carica, numero 2 del mondo. Wilander perde il primo set 3-6.
 
-Mats Wilander batte Ivan Lendl 3-6 6-4 6-2 6-2.
-Sul sito la scheda completa e il video della partita.
+Poi Lendl non vince più un set: 6-4 6-2 6-2. Il secondo Roland Garros di Wilander, tre anni dopo il primo.
 
-https://stopvolley.it/partite/mats-wilander-vs-ivan-lendl-roland-garros-1985-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-05-09
+Due anni dopo Lendl si prenderà la rivincita, nella stessa finale.
 
-Qual è la prima immagine che vi torna in mente di questa partita?
+Per rivederla: https://stopvolley.it/partite/mats-wilander-vs-ivan-lendl-roland-garros-1985-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-05-09
 
-Foto: Autore sconosciuto / Wikimedia Commons (Public domain).
+Wilander o Lendl: per chi tifavate negli anni '80?
+
+Foto: Mats Wilander · Autore sconosciuto / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #RolandGarros #ClassicTennis #GrandSlam
 ```
@@ -1617,17 +1767,20 @@ Foto: Autore sconosciuto / Wikimedia Commons (Public domain).
 
 ### 2027-05-11 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=25&h=ace.+E+ha+perso.&s=Marc+Kevin+Goellner+%E2%80%94+Roland+Garros+1997%2C+primo+turno` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=25&h=ace+al+Re+della+terra&s=Marc+Kevin+Goellner+%E2%80%94+Roland+Garros+1997%2C+primo+turno&foto=%2Fplayers%2Fmarc-kevin-goellner.jpg&cred=Marc+Kevin+Goellner+%C2%B7+original+picture+taken+by+TwoWingsSr+derivative+work%3A+Sir+James+%28talk%29+%2F+Wikimedia+Commons+%28CC+BY-SA+3.0%29` (1x1)
 
 ```
-25 ace non sono bastati.
+Thomas Muster, campione del Roland Garros nel 1995, sulla terra per tre anni ha battuto quasi tutti.
 
-Marc Kevin Goellner li serve al Roland Garros 1997, primo turno. Vince Thomas Muster: 4-6 7-6(4) 6-2 6-7(2) 6-4.
-La statistica che nessuno ricorda: il servizio vince i punti, non le partite.
+Al primo turno del 1997 c'è Marc-Kevin Goellner, che gli serve 25 ace e lo porta al quinto set. Vince Muster: 4-6 7-6 6-2 6-7 6-4.
 
-La partita sul sito: link in bio → stopvolley.it/partite/thomas-muster-vs-marc-kevin-goellner-roland-garros-1997-r128
+Due turni dopo lo eliminerà un brasiliano che nessuno conosceva: Gustavo Kuerten.
 
-Lo sapevate? Taggate chi se lo ricorda.
+Il tabellino completo, link in bio → stopvolley.it/partite/thomas-muster-vs-marc-kevin-goellner-roland-garros-1997-r128
+
+Muster sulla terra: il più forte di quegli anni?
+
+Foto: Marc Kevin Goellner · original picture taken by TwoWingsSr derivative work: Sir James (talk) / Wikimedia Commons (CC BY-SA 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #RolandGarros #TennisStats #GrandSlam
 ```
@@ -1635,14 +1788,17 @@ Lo sapevate? Taggate chi se lo ricorda.
 **Facebook** (link cliccabile):
 
 ```
-25 ace non sono bastati.
+Thomas Muster, campione del Roland Garros nel 1995, sulla terra per tre anni ha battuto quasi tutti.
 
-Marc Kevin Goellner li serve al Roland Garros 1997, primo turno. Vince Thomas Muster: 4-6 7-6(4) 6-2 6-7(2) 6-4.
-La statistica che nessuno ricorda: il servizio vince i punti, non le partite.
+Al primo turno del 1997 c'è Marc-Kevin Goellner, che gli serve 25 ace e lo porta al quinto set. Vince Muster: 4-6 7-6 6-2 6-7 6-4.
 
-La partita sul sito: https://stopvolley.it/partite/thomas-muster-vs-marc-kevin-goellner-roland-garros-1997-r128?utm_source=facebook&utm_medium=social&utm_campaign=2027-05-11
+Due turni dopo lo eliminerà un brasiliano che nessuno conosceva: Gustavo Kuerten.
 
-Lo sapevate? Taggate chi se lo ricorda.
+Il tabellino completo, https://stopvolley.it/partite/thomas-muster-vs-marc-kevin-goellner-roland-garros-1997-r128?utm_source=facebook&utm_medium=social&utm_campaign=2027-05-11
+
+Muster sulla terra: il più forte di quegli anni?
+
+Foto: Marc Kevin Goellner · original picture taken by TwoWingsSr derivative work: Sir James (talk) / Wikimedia Commons (CC BY-SA 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #RolandGarros #TennisStats #GrandSlam
 ```
@@ -1653,17 +1809,20 @@ Lo sapevate? Taggate chi se lo ricorda.
 
 ### 2027-05-16 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra&winner=Sergi+Bruguera&loser=Jim+Courier&score=6-4+2-6+6-2+3-6+6-3&tourn=Roland+Garros&year=1993&round=finale` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra&winner=Sergi+Bruguera&loser=Jim+Courier&score=6-4+2-6+6-2+3-6+6-3&tourn=Roland+Garros&year=1993&round=finale&foto=%2Fplayers%2Fjim-courier.jpg&cred=Jim+Courier+%C2%B7+Wknight94+%2F+Wikimedia+Commons+%28CC+BY-SA+3.0%29` (4x5)
 
 ```
-Roland Garros 1993, finale.
+Jim Courier ha vinto le ultime due edizioni e cerca la terza di fila.
 
-Sergi Bruguera batte Jim Courier 6-4 2-6 6-2 3-6 6-3.
-Sul sito la scheda completa: le statistiche della partita e il video.
+Sergi Bruguera, spagnolo, 22 anni, gli lascia un set, poi un altro. E chiude 6-3 al quinto.
 
-Link in bio → stopvolley.it/partite/sergi-bruguera-vs-jim-courier-roland-garros-1993-f
+Il primo Slam di Bruguera. L'anno dopo vincerà ancora.
 
-Dove eravate quel giorno? Raccontatecelo nei commenti.
+Il video è sul sito, link in bio → stopvolley.it/partite/sergi-bruguera-vs-jim-courier-roland-garros-1993-f
+
+Bruguera o Muster: chi era il vero re della terra?
+
+Foto: Jim Courier · Wknight94 / Wikimedia Commons (CC BY-SA 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #RolandGarros #ClassicTennis #GrandSlam
 ```
@@ -1671,14 +1830,17 @@ Dove eravate quel giorno? Raccontatecelo nei commenti.
 **Facebook** (link cliccabile):
 
 ```
-Roland Garros 1993, finale.
+Jim Courier ha vinto le ultime due edizioni e cerca la terza di fila.
 
-Sergi Bruguera batte Jim Courier 6-4 2-6 6-2 3-6 6-3.
-Sul sito la scheda completa: le statistiche della partita e il video.
+Sergi Bruguera, spagnolo, 22 anni, gli lascia un set, poi un altro. E chiude 6-3 al quinto.
 
-https://stopvolley.it/partite/sergi-bruguera-vs-jim-courier-roland-garros-1993-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-05-16
+Il primo Slam di Bruguera. L'anno dopo vincerà ancora.
 
-Dove eravate quel giorno? Raccontatecelo nei commenti.
+Il video è sul sito, https://stopvolley.it/partite/sergi-bruguera-vs-jim-courier-roland-garros-1993-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-05-16
+
+Bruguera o Muster: chi era il vero re della terra?
+
+Foto: Jim Courier · Wknight94 / Wikimedia Commons (CC BY-SA 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #RolandGarros #ClassicTennis #GrandSlam
 ```
@@ -1693,18 +1855,20 @@ Dove eravate quel giorno? Raccontatecelo nei commenti.
 
 ### 2027-05-18 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=4h48&h=in+campo%2C+una+partita+sola&s=Andrei+Cherkasov+b.+Jordi+Arrese+%E2%80%94+Roland+Garros+1992&foto=%2Ffoto-epoca%2Fandrei-cherkasov.jpg&cred=Leo+Medvedev%2F%D0%9B%D0%B5%D0%B2+%D0%9B%D0%B5%D0%BE%D0%BD%D0%B8%D0%B4%D0%BE%D0%B2%D0%B8%D1%87+%D0%9C%D0%B5%D0%B4%D0%B2%D0%B5%D0%B4%D0%B5%D0%B2+%2F+Wikimedia+Commons+%28CC+BY-SA+4.0%29` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=4h48&h=per+un+primo+turno&s=Andrei+Cherkasov+b.+Jordi+Arrese+%E2%80%94+Roland+Garros+1992&foto=%2Ffoto-epoca%2Fandrei-cherkasov.jpg&cred=Andrei+Cherkasov+%C2%B7+Leo+Medvedev+%2F+Wikimedia+Commons+%28CC+BY-SA+4.0%29` (1x1)
 
 ```
-4 ore e 48 minuti.
+Andrej Čerkasov, russo, contro Jordi Arrese, che pochi mesi dopo vincerà l'argento alle Olimpiadi di Barcellona.
 
-Andrei Cherkasov batte Jordi Arrese 6-1 6-3 5-7 6-7(7) 6-3, Roland Garros 1992, primo turno.
+Primo turno a Parigi. Due set a Čerkasov, due ad Arrese, l'ultimo al tie-break. Poi il quinto, 6-3.
 
-La partita sul sito: link in bio → stopvolley.it/partite/andrei-cherkasov-vs-jordi-arrese-roland-garros-1992-r128
+4 ore e 48 minuti. Al primo turno.
 
-Ve lo ricordavate? Ditecelo nei commenti.
+La scheda della partita: link in bio → stopvolley.it/partite/andrei-cherkasov-vs-jordi-arrese-roland-garros-1992-r128
 
-Foto: Leo Medvedev/Лев Леонидович Медведев / Wikimedia Commons (CC BY-SA 4.0).
+Vi ricordate Čerkasov? Il rovescio, almeno?
+
+Foto: Andrei Cherkasov · Leo Medvedev / Wikimedia Commons (CC BY-SA 4.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #RolandGarros #TennisStats #GrandSlam
 ```
@@ -1712,15 +1876,17 @@ Foto: Leo Medvedev/Лев Леонидович Медведев / Wikimedia Comm
 **Facebook** (link cliccabile):
 
 ```
-4 ore e 48 minuti.
+Andrej Čerkasov, russo, contro Jordi Arrese, che pochi mesi dopo vincerà l'argento alle Olimpiadi di Barcellona.
 
-Andrei Cherkasov batte Jordi Arrese 6-1 6-3 5-7 6-7(7) 6-3, Roland Garros 1992, primo turno.
+Primo turno a Parigi. Due set a Čerkasov, due ad Arrese, l'ultimo al tie-break. Poi il quinto, 6-3.
 
-La partita sul sito: https://stopvolley.it/partite/andrei-cherkasov-vs-jordi-arrese-roland-garros-1992-r128?utm_source=facebook&utm_medium=social&utm_campaign=2027-05-18
+4 ore e 48 minuti. Al primo turno.
 
-Ve lo ricordavate? Ditecelo nei commenti.
+La scheda della partita: https://stopvolley.it/partite/andrei-cherkasov-vs-jordi-arrese-roland-garros-1992-r128?utm_source=facebook&utm_medium=social&utm_campaign=2027-05-18
 
-Foto: Leo Medvedev/Лев Леонидович Медведев / Wikimedia Commons (CC BY-SA 4.0).
+Vi ricordate Čerkasov? Il rovescio, almeno?
+
+Foto: Andrei Cherkasov · Leo Medvedev / Wikimedia Commons (CC BY-SA 4.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #RolandGarros #TennisStats #GrandSlam
 ```
@@ -1731,19 +1897,20 @@ Foto: Leo Medvedev/Лев Леонидович Медведев / Wikimedia Comm
 
 ### 2027-05-23 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra&winner=Bjorn+Borg&loser=Vitas+Gerulaitis&score=6-4+6-1+6-2&tourn=Roland+Garros&year=1980&round=finale&foto=%2Ffoto-epoca%2Fbjorn-borg.jpg&cred=Cornel+Mocanu+%2F+agerpres.ro+%2F+Wikimedia+Commons+%28Public+domain%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra&winner=Bjorn+Borg&loser=Vitas+Gerulaitis&score=6-4+6-1+6-2&tourn=Roland+Garros&year=1980&round=finale&foto=%2Ffoto-epoca%2Fbjorn-borg.jpg&cred=Bjorn+Borg+%C2%B7+Cornel+Mocanu+%2F+agerpres.ro+%2F+Wikimedia+Commons+%28Public+domain%29` (4x5)
 
 ```
-Roland Garros 1980, finale.
+Il quinto Roland Garros di Björn Borg, il terzo di fila.
 
-Bjorn Borg batte Vitas Gerulaitis 6-4 6-1 6-2.
-Sul sito la scheda completa e il video della partita.
+Dall'altra parte Vitas Gerulaitis, l'amico newyorkese delle notti allo Studio 54. 6-4 6-1 6-2.
 
-Link in bio → stopvolley.it/partite/bjorn-borg-vs-vitas-gerulaitis-roland-garros-1980-f
+Un mese dopo Borg vincerà il quinto Wimbledon di fila, al tie-break più famoso della storia.
 
-L'avete vista in diretta? Con chi, e dove?
+Scheda e video: link in bio → stopvolley.it/partite/bjorn-borg-vs-vitas-gerulaitis-roland-garros-1980-f
 
-Foto: Cornel Mocanu / agerpres.ro / Wikimedia Commons (Public domain).
+Borg aveva un punto debole? Diteci quale.
+
+Foto: Bjorn Borg · Cornel Mocanu / agerpres.ro / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #RolandGarros #ClassicTennis #GrandSlam
 ```
@@ -1751,16 +1918,17 @@ Foto: Cornel Mocanu / agerpres.ro / Wikimedia Commons (Public domain).
 **Facebook** (link cliccabile):
 
 ```
-Roland Garros 1980, finale.
+Il quinto Roland Garros di Björn Borg, il terzo di fila.
 
-Bjorn Borg batte Vitas Gerulaitis 6-4 6-1 6-2.
-Sul sito la scheda completa e il video della partita.
+Dall'altra parte Vitas Gerulaitis, l'amico newyorkese delle notti allo Studio 54. 6-4 6-1 6-2.
 
-https://stopvolley.it/partite/bjorn-borg-vs-vitas-gerulaitis-roland-garros-1980-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-05-23
+Un mese dopo Borg vincerà il quinto Wimbledon di fila, al tie-break più famoso della storia.
 
-L'avete vista in diretta? Con chi, e dove?
+Scheda e video: https://stopvolley.it/partite/bjorn-borg-vs-vitas-gerulaitis-roland-garros-1980-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-05-23
 
-Foto: Cornel Mocanu / agerpres.ro / Wikimedia Commons (Public domain).
+Borg aveva un punto debole? Diteci quale.
+
+Foto: Bjorn Borg · Cornel Mocanu / agerpres.ro / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #RolandGarros #ClassicTennis #GrandSlam
 ```
@@ -1775,17 +1943,20 @@ Foto: Cornel Mocanu / agerpres.ro / Wikimedia Commons (Public domain).
 
 ### 2027-05-25 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=n.152&h=batte+il+numero+3+del+mondo&s=Eric+Winogradsky+%E2%80%94+Roland+Garros+1987%2C+secondo+turno` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=n.152&h=il+numero+3.+In+tre+set.&s=Eric+Winogradsky+%E2%80%94+Roland+Garros+1987%2C+secondo+turno&foto=%2Fplayers%2Feric-winogradsky.jpg&cred=Eric+Winogradsky+%C2%B7+Mamiejeanjean+%2F+Wikimedia+Commons+%28CC+BY-SA+3.0%29` (1x1)
 
 ```
-Numero 152 del mondo contro numero 3.
+Stefan Edberg, numero 3 del mondo, ha appena vinto due Australian Open.
 
-Roland Garros 1987, secondo turno: Eric Winogradsky batte Stefan Edberg 7-6 7-6 7-5.
-149 posizioni di classifica saltate in un pomeriggio.
+A Parigi incontra un francese numero 152 del mondo, Éric Winogradsky. Tre set: 7-6 7-6 7-5.
 
-La partita sul sito: link in bio → stopvolley.it/partite/eric-winogradsky-vs-stefan-edberg-roland-garros-1987-r64
+Winogradsky perderà il turno dopo. Ma quel giorno era lui il protagonista.
 
-Quale altro numero di quegli anni vi è rimasto in testa?
+Tutti i numeri: link in bio → stopvolley.it/partite/eric-winogradsky-vs-stefan-edberg-roland-garros-1987-r64
+
+Edberg sulla terra: avrebbe mai potuto vincere Parigi?
+
+Foto: Eric Winogradsky · Mamiejeanjean / Wikimedia Commons (CC BY-SA 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #RolandGarros #TennisStats #GrandSlam
 ```
@@ -1793,14 +1964,17 @@ Quale altro numero di quegli anni vi è rimasto in testa?
 **Facebook** (link cliccabile):
 
 ```
-Numero 152 del mondo contro numero 3.
+Stefan Edberg, numero 3 del mondo, ha appena vinto due Australian Open.
 
-Roland Garros 1987, secondo turno: Eric Winogradsky batte Stefan Edberg 7-6 7-6 7-5.
-149 posizioni di classifica saltate in un pomeriggio.
+A Parigi incontra un francese numero 152 del mondo, Éric Winogradsky. Tre set: 7-6 7-6 7-5.
 
-La partita sul sito: https://stopvolley.it/partite/eric-winogradsky-vs-stefan-edberg-roland-garros-1987-r64?utm_source=facebook&utm_medium=social&utm_campaign=2027-05-25
+Winogradsky perderà il turno dopo. Ma quel giorno era lui il protagonista.
 
-Quale altro numero di quegli anni vi è rimasto in testa?
+Tutti i numeri: https://stopvolley.it/partite/eric-winogradsky-vs-stefan-edberg-roland-garros-1987-r64?utm_source=facebook&utm_medium=social&utm_campaign=2027-05-25
+
+Edberg sulla terra: avrebbe mai potuto vincere Parigi?
+
+Foto: Eric Winogradsky · Mamiejeanjean / Wikimedia Commons (CC BY-SA 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #RolandGarros #TennisStats #GrandSlam
 ```
@@ -1811,19 +1985,20 @@ Quale altro numero di quegli anni vi è rimasto in testa?
 
 ### 2027-05-30 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra&winner=Mats+Wilander&loser=Henri+Leconte&score=7-5+6-2+6-1&tourn=Roland+Garros&year=1988&round=finale&foto=%2Ffoto-epoca%2Fmats-wilander.jpg&cred=Autore+sconosciuto+%2F+Wikimedia+Commons+%28Public+domain%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra&winner=Mats+Wilander&loser=Henri+Leconte&score=7-5+6-2+6-1&tourn=Roland+Garros&year=1988&round=finale&foto=%2Ffoto-epoca%2Fmats-wilander.jpg&cred=Mats+Wilander+%C2%B7+Autore+sconosciuto+%2F+Wikimedia+Commons+%28Public+domain%29` (4x5)
 
 ```
-Roland Garros 1988, finale.
+Henri Leconte, mancino, imprevedibile, idolo di casa. Tutto lo stadio è con lui.
 
-Mats Wilander batte Henri Leconte 7-5 6-2 6-1.
-Sul sito la scheda completa e il video della partita.
+Wilander non gli lascia spazio: 7-5 6-2 6-1.
 
-Link in bio → stopvolley.it/partite/mats-wilander-vs-henri-leconte-roland-garros-1988-f
+Il terzo Roland Garros di Wilander e il secondo dei tre Slam di quel 1988.
 
-Per chi tifavate, quel giorno?
+Per rivederla: link in bio → stopvolley.it/partite/mats-wilander-vs-henri-leconte-roland-garros-1988-f
 
-Foto: Autore sconosciuto / Wikimedia Commons (Public domain).
+Leconte: genio o incompiuto?
+
+Foto: Mats Wilander · Autore sconosciuto / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #RolandGarros #ClassicTennis #GrandSlam
 ```
@@ -1831,16 +2006,17 @@ Foto: Autore sconosciuto / Wikimedia Commons (Public domain).
 **Facebook** (link cliccabile):
 
 ```
-Roland Garros 1988, finale.
+Henri Leconte, mancino, imprevedibile, idolo di casa. Tutto lo stadio è con lui.
 
-Mats Wilander batte Henri Leconte 7-5 6-2 6-1.
-Sul sito la scheda completa e il video della partita.
+Wilander non gli lascia spazio: 7-5 6-2 6-1.
 
-https://stopvolley.it/partite/mats-wilander-vs-henri-leconte-roland-garros-1988-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-05-30
+Il terzo Roland Garros di Wilander e il secondo dei tre Slam di quel 1988.
 
-Per chi tifavate, quel giorno?
+Per rivederla: https://stopvolley.it/partite/mats-wilander-vs-henri-leconte-roland-garros-1988-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-05-30
 
-Foto: Autore sconosciuto / Wikimedia Commons (Public domain).
+Leconte: genio o incompiuto?
+
+Foto: Mats Wilander · Autore sconosciuto / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #RolandGarros #ClassicTennis #GrandSlam
 ```
@@ -1855,17 +2031,20 @@ Foto: Autore sconosciuto / Wikimedia Commons (Public domain).
 
 ### 2027-06-01 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=29&h=ace+in+una+sola+partita&s=Marc+Kevin+Goellner+%E2%80%94+Roland+Garros+1993%2C+terzo+turno` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=29&h=ace.+Di+nuovo+lui.&s=Marc+Kevin+Goellner+%E2%80%94+Roland+Garros+1993%2C+terzo+turno&foto=%2Fplayers%2Fmarc-kevin-goellner.jpg&cred=Marc+Kevin+Goellner+%C2%B7+original+picture+taken+by+TwoWingsSr+derivative+work%3A+Sir+James+%28talk%29+%2F+Wikimedia+Commons+%28CC+BY-SA+3.0%29` (1x1)
 
 ```
-29 ace. In una partita sola.
+Ancora Marc-Kevin Goellner, ancora ace sulla terra di Parigi. Questa volta sono 29 contro l'australiano Mark Woodforde, metà della coppia dei Woodies.
 
-Marc Kevin Goellner contro Mark Woodforde, Roland Garros 1993, terzo turno. Finita 3-6 7-6(1) 6-3 6-7(8) 7-5.
-Tra le partite del Roland Garros dell'archivio (statistiche di servizio dal 1991 al 2002) solo una ne conta di più.
+Cinque set, 3-6 7-6 6-3 6-7 7-5.
 
-La partita sul sito: link in bio → stopvolley.it/partite/marc-kevin-goellner-vs-mark-woodforde-roland-garros-1993-r32
+In doppio, con Todd Woodbridge, Woodforde vincerà undici Slam.
 
-Lo sapevate? Taggate chi se lo ricorda.
+Il tabellino completo, link in bio → stopvolley.it/partite/marc-kevin-goellner-vs-mark-woodforde-roland-garros-1993-r32
+
+I Woodies: la coppia di doppio più forte di sempre?
+
+Foto: Marc Kevin Goellner · original picture taken by TwoWingsSr derivative work: Sir James (talk) / Wikimedia Commons (CC BY-SA 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #RolandGarros #TennisStats #GrandSlam
 ```
@@ -1873,14 +2052,17 @@ Lo sapevate? Taggate chi se lo ricorda.
 **Facebook** (link cliccabile):
 
 ```
-29 ace. In una partita sola.
+Ancora Marc-Kevin Goellner, ancora ace sulla terra di Parigi. Questa volta sono 29 contro l'australiano Mark Woodforde, metà della coppia dei Woodies.
 
-Marc Kevin Goellner contro Mark Woodforde, Roland Garros 1993, terzo turno. Finita 3-6 7-6(1) 6-3 6-7(8) 7-5.
-Tra le partite del Roland Garros dell'archivio (statistiche di servizio dal 1991 al 2002) solo una ne conta di più.
+Cinque set, 3-6 7-6 6-3 6-7 7-5.
 
-La partita sul sito: https://stopvolley.it/partite/marc-kevin-goellner-vs-mark-woodforde-roland-garros-1993-r32?utm_source=facebook&utm_medium=social&utm_campaign=2027-06-01
+In doppio, con Todd Woodbridge, Woodforde vincerà undici Slam.
 
-Lo sapevate? Taggate chi se lo ricorda.
+Il tabellino completo, https://stopvolley.it/partite/marc-kevin-goellner-vs-mark-woodforde-roland-garros-1993-r32?utm_source=facebook&utm_medium=social&utm_campaign=2027-06-01
+
+I Woodies: la coppia di doppio più forte di sempre?
+
+Foto: Marc Kevin Goellner · original picture taken by TwoWingsSr derivative work: Sir James (talk) / Wikimedia Commons (CC BY-SA 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #RolandGarros #TennisStats #GrandSlam
 ```
@@ -1891,17 +2073,20 @@ Lo sapevate? Taggate chi se lo ricorda.
 
 ### 2027-06-06 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra+%C2%B7+1h59&winner=Jim+Courier&loser=Petr+Korda&score=7-5+6-2+6-1&tourn=Roland+Garros&year=1992&round=finale` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra+%C2%B7+1h59&winner=Jim+Courier&loser=Petr+Korda&score=7-5+6-2+6-1&tourn=Roland+Garros&year=1992&round=finale&foto=%2Fplayers%2Fjim-courier.jpg&cred=Jim+Courier+%C2%B7+Wknight94+%2F+Wikimedia+Commons+%28CC+BY-SA+3.0%29` (4x5)
 
 ```
-Roland Garros 1992, finale.
+Courier difende il titolo. In finale trova il mancino ceco Petr Korda.
 
-Jim Courier batte Petr Korda 7-5 6-2 6-1 in 1h59.
-Sul sito la scheda completa: le statistiche della partita e il video.
+Finisce in un'ora e 59 minuti: 7-5 6-2 6-1.
 
-Link in bio → stopvolley.it/partite/jim-courier-vs-petr-korda-roland-garros-1992-f
+Il secondo Roland Garros di fila per Jim Courier. Quell'anno era il numero 1 del mondo.
+
+Il video è sul sito, link in bio → stopvolley.it/partite/jim-courier-vs-petr-korda-roland-garros-1992-f
 
 Qual è la prima immagine che vi torna in mente di questa partita?
+
+Foto: Jim Courier · Wknight94 / Wikimedia Commons (CC BY-SA 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #RolandGarros #ClassicTennis #GrandSlam
 ```
@@ -1909,14 +2094,17 @@ Qual è la prima immagine che vi torna in mente di questa partita?
 **Facebook** (link cliccabile):
 
 ```
-Roland Garros 1992, finale.
+Courier difende il titolo. In finale trova il mancino ceco Petr Korda.
 
-Jim Courier batte Petr Korda 7-5 6-2 6-1 in 1h59.
-Sul sito la scheda completa: le statistiche della partita e il video.
+Finisce in un'ora e 59 minuti: 7-5 6-2 6-1.
 
-https://stopvolley.it/partite/jim-courier-vs-petr-korda-roland-garros-1992-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-06-06
+Il secondo Roland Garros di fila per Jim Courier. Quell'anno era il numero 1 del mondo.
+
+Il video è sul sito, https://stopvolley.it/partite/jim-courier-vs-petr-korda-roland-garros-1992-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-06-06
 
 Qual è la prima immagine che vi torna in mente di questa partita?
+
+Foto: Jim Courier · Wknight94 / Wikimedia Commons (CC BY-SA 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #RolandGarros #ClassicTennis #GrandSlam
 ```
@@ -1931,17 +2119,20 @@ Qual è la prima immagine che vi torna in mente di questa partita?
 
 ### 2027-06-08 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=46&h=ace.+E+ha+perso.&s=Goran+Ivanisevic+%E2%80%94+Wimbledon+1997%2C+secondo+turno` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=46&h=ace.+Fuori+al+secondo+turno.&s=Goran+Ivanisevic+%E2%80%94+Wimbledon+1997%2C+secondo+turno&foto=%2Ffoto-epoca%2Fgoran-ivanisevic.jpg&cred=Goran+Ivanisevic+%C2%B7+daramot%2C+Danyele+%2F+Wikimedia+Commons+%28CC+BY+2.0%29` (1x1)
 
 ```
-46 ace non sono bastati.
+Goran Ivanišević è la testa di serie numero 2 di Wimbledon 1997.
 
-Goran Ivanisevic li serve a Wimbledon 1997, secondo turno. Vince Magnus Norman: 6-3 2-6 7-6(4) 4-6 14-12.
-La statistica che nessuno ricorda: il servizio vince i punti, non le partite.
+Al secondo turno trova lo svedese Magnus Norman. Goran serve 46 ace e porta la partita al quinto set. Che finisce 14-12. Per Norman.
 
-La partita sul sito: link in bio → stopvolley.it/partite/magnus-norman-vs-goran-ivanisevic-wimbledon-1997-r64
+Tre anni dopo Norman sarà finalista al Roland Garros e numero 2 del mondo.
 
-Ve lo ricordavate? Ditecelo nei commenti.
+La scheda della partita: link in bio → stopvolley.it/partite/magnus-norman-vs-goran-ivanisevic-wimbledon-1997-r64
+
+Quanti ace servono per vincere una partita?
+
+Foto: Goran Ivanisevic · daramot, Danyele / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #Wimbledon #TennisStats #GrandSlam
 ```
@@ -1949,14 +2140,17 @@ Ve lo ricordavate? Ditecelo nei commenti.
 **Facebook** (link cliccabile):
 
 ```
-46 ace non sono bastati.
+Goran Ivanišević è la testa di serie numero 2 di Wimbledon 1997.
 
-Goran Ivanisevic li serve a Wimbledon 1997, secondo turno. Vince Magnus Norman: 6-3 2-6 7-6(4) 4-6 14-12.
-La statistica che nessuno ricorda: il servizio vince i punti, non le partite.
+Al secondo turno trova lo svedese Magnus Norman. Goran serve 46 ace e porta la partita al quinto set. Che finisce 14-12. Per Norman.
 
-La partita sul sito: https://stopvolley.it/partite/magnus-norman-vs-goran-ivanisevic-wimbledon-1997-r64?utm_source=facebook&utm_medium=social&utm_campaign=2027-06-08
+Tre anni dopo Norman sarà finalista al Roland Garros e numero 2 del mondo.
 
-Ve lo ricordavate? Ditecelo nei commenti.
+La scheda della partita: https://stopvolley.it/partite/magnus-norman-vs-goran-ivanisevic-wimbledon-1997-r64?utm_source=facebook&utm_medium=social&utm_campaign=2027-06-08
+
+Quanti ace servono per vincere una partita?
+
+Foto: Goran Ivanisevic · daramot, Danyele / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #Wimbledon #TennisStats #GrandSlam
 ```
@@ -1967,19 +2161,18 @@ Ve lo ricordavate? Ditecelo nei commenti.
 
 ### 2027-06-13 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=erba+%C2%B7+1h55&winner=Pete+Sampras&loser=Andre+Agassi&score=6-3+6-4+7-5&tourn=Wimbledon&year=1999&round=finale&foto=%2Ffoto-epoca%2Fpete-sampras.jpg&cred=James+Phelps+from+USA+%2F+Wikimedia+Commons+%28CC+BY+2.0%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=erba+%C2%B7+1h55&winner=Pete+Sampras&loser=Andre+Agassi&score=6-3+6-4+7-5&tourn=Wimbledon&year=1999&round=finale&foto=%2Ffoto-epoca%2Fpete-sampras.jpg&cred=Pete+Sampras+%C2%B7+James+Phelps+from+USA+%2F+Wikimedia+Commons+%28CC+BY+2.0%29` (4x5)
 
 ```
-Wimbledon 1999, finale.
+Agassi arriva in finale da campione del Roland Garros. Sampras non gli lascia niente: 6-3 6-4 7-5, in un'ora e 55 minuti.
 
-Pete Sampras batte Andre Agassi 6-3 6-4 7-5 in 1h55.
-Sul sito la scheda completa: le statistiche della partita e il video.
+Sesto Wimbledon per Sampras, dodicesimo Slam. Raggiunge Roy Emerson, il record di allora.
 
-Link in bio → stopvolley.it/partite/pete-sampras-vs-andre-agassi-wimbledon-1999-f
+Scheda e video: link in bio → stopvolley.it/partite/pete-sampras-vs-andre-agassi-wimbledon-1999-f
 
 Dove eravate quel giorno? Raccontatecelo nei commenti.
 
-Foto: James Phelps from USA / Wikimedia Commons (CC BY 2.0).
+Foto: Pete Sampras · James Phelps from USA / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #Wimbledon #ClassicTennis #GrandSlam
 ```
@@ -1987,16 +2180,15 @@ Foto: James Phelps from USA / Wikimedia Commons (CC BY 2.0).
 **Facebook** (link cliccabile):
 
 ```
-Wimbledon 1999, finale.
+Agassi arriva in finale da campione del Roland Garros. Sampras non gli lascia niente: 6-3 6-4 7-5, in un'ora e 55 minuti.
 
-Pete Sampras batte Andre Agassi 6-3 6-4 7-5 in 1h55.
-Sul sito la scheda completa: le statistiche della partita e il video.
+Sesto Wimbledon per Sampras, dodicesimo Slam. Raggiunge Roy Emerson, il record di allora.
 
-https://stopvolley.it/partite/pete-sampras-vs-andre-agassi-wimbledon-1999-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-06-13
+Scheda e video: https://stopvolley.it/partite/pete-sampras-vs-andre-agassi-wimbledon-1999-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-06-13
 
 Dove eravate quel giorno? Raccontatecelo nei commenti.
 
-Foto: James Phelps from USA / Wikimedia Commons (CC BY 2.0).
+Foto: Pete Sampras · James Phelps from USA / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #Wimbledon #ClassicTennis #GrandSlam
 ```
@@ -2011,20 +2203,20 @@ Foto: James Phelps from USA / Wikimedia Commons (CC BY 2.0).
 
 ### 2027-06-15 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=4h59&h=in+campo%2C+una+partita+sola&s=Mark+Philippoussis+b.+Sjeng+Schalken+%E2%80%94+Wimbledon+2000` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=4h59&h=20-18+al+quinto&s=Mark+Philippoussis+b.+Sjeng+Schalken+%E2%80%94+Wimbledon+2000&foto=%2Fplayers%2Fmark-philippoussis.jpg&cred=Mark+Philippoussis+%C2%B7+Hameltion+%2F+Wikimedia+Commons+%28CC+BY-SA+4.0%29` (1x1)
 
 ```
-4 ore e 59 minuti.
+Mark Philippoussis contro l'olandese Sjeng Schalken, Wimbledon 2000.
 
-Mark Philippoussis batte Sjeng Schalken 4-6 6-3 6-7(7) 7-6(4) 20-18, Wimbledon 2000, terzo turno.
+Il quinto set dura più di due ore e finisce 20-18: 38 game, all'epoca il set decisivo più lungo nella storia del torneo.
 
-È la partita più lunga di Wimbledon nell'archivio.
+Dieci anni dopo Isner e Mahut lo avrebbero cancellato, chiudendo il loro quinto set 70-68.
 
-Il set decisivo si è chiuso 20-18: al quinto non si giocava il tie-break, si andava avanti finché uno dei due non cedeva di due game.
+Tutti i numeri: link in bio → stopvolley.it/partite/mark-philippoussis-vs-sjeng-schalken-wimbledon-2000-r32
 
-La partita sul sito: link in bio → stopvolley.it/partite/mark-philippoussis-vs-sjeng-schalken-wimbledon-2000-r32
+Il tie-break al quinto: giusto o no?
 
-Quale altro numero di quegli anni vi è rimasto in testa?
+Foto: Mark Philippoussis · Hameltion / Wikimedia Commons (CC BY-SA 4.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis00s #Wimbledon #TennisStats #GrandSlam
 ```
@@ -2032,17 +2224,17 @@ Quale altro numero di quegli anni vi è rimasto in testa?
 **Facebook** (link cliccabile):
 
 ```
-4 ore e 59 minuti.
+Mark Philippoussis contro l'olandese Sjeng Schalken, Wimbledon 2000.
 
-Mark Philippoussis batte Sjeng Schalken 4-6 6-3 6-7(7) 7-6(4) 20-18, Wimbledon 2000, terzo turno.
+Il quinto set dura più di due ore e finisce 20-18: 38 game, all'epoca il set decisivo più lungo nella storia del torneo.
 
-È la partita più lunga di Wimbledon nell'archivio.
+Dieci anni dopo Isner e Mahut lo avrebbero cancellato, chiudendo il loro quinto set 70-68.
 
-Il set decisivo si è chiuso 20-18: al quinto non si giocava il tie-break, si andava avanti finché uno dei due non cedeva di due game.
+Tutti i numeri: https://stopvolley.it/partite/mark-philippoussis-vs-sjeng-schalken-wimbledon-2000-r32?utm_source=facebook&utm_medium=social&utm_campaign=2027-06-15
 
-La partita sul sito: https://stopvolley.it/partite/mark-philippoussis-vs-sjeng-schalken-wimbledon-2000-r32?utm_source=facebook&utm_medium=social&utm_campaign=2027-06-15
+Il tie-break al quinto: giusto o no?
 
-Quale altro numero di quegli anni vi è rimasto in testa?
+Foto: Mark Philippoussis · Hameltion / Wikimedia Commons (CC BY-SA 4.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis00s #Wimbledon #TennisStats #GrandSlam
 ```
@@ -2053,19 +2245,20 @@ Quale altro numero di quegli anni vi è rimasto in testa?
 
 ### 2027-06-20 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=erba&winner=Boris+Becker&loser=Ivan+Lendl&score=6-4+6-3+7-5&tourn=Wimbledon&year=1986&round=finale&foto=%2Ffoto-epoca%2Fboris-becker-2.jpg&cred=Mauritz+Antin+%2F+Wikimedia+Commons+%28CC+BY+4.0%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=erba&winner=Boris+Becker&loser=Ivan+Lendl&score=6-4+6-3+7-5&tourn=Wimbledon&year=1986&round=finale&foto=%2Ffoto-epoca%2Fboris-becker.jpg&cred=Boris+Becker+%C2%B7+Mauritz+Antin+%2F+Wikimedia+Commons+%28CC+BY+4.0%29` (4x5)
 
 ```
-Wimbledon 1986, finale.
+Un anno prima, a 17 anni, Becker aveva vinto Wimbledon da non testa di serie. Ora lo difende.
 
-Boris Becker batte Ivan Lendl 6-4 6-3 7-5.
-Sul sito la scheda completa e il video della partita.
+In finale c'è Lendl, numero 1 del mondo, che sull'erba non ha mai vinto niente. 6-4 6-3 7-5.
 
-Link in bio → stopvolley.it/partite/boris-becker-vs-ivan-lendl-wimbledon-1986-f
+Lendl a Wimbledon arriverà in finale ancora una volta, nel 1987. Mai il titolo.
 
-L'avete vista in diretta? Con chi, e dove?
+Per rivederla: link in bio → stopvolley.it/partite/boris-becker-vs-ivan-lendl-wimbledon-1986-f
 
-Foto: Mauritz Antin / Wikimedia Commons (CC BY 4.0).
+Lendl senza Wimbledon: il più grande «quasi» della storia?
+
+Foto: Boris Becker · Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #Wimbledon #ClassicTennis #GrandSlam
 ```
@@ -2073,16 +2266,17 @@ Foto: Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 **Facebook** (link cliccabile):
 
 ```
-Wimbledon 1986, finale.
+Un anno prima, a 17 anni, Becker aveva vinto Wimbledon da non testa di serie. Ora lo difende.
 
-Boris Becker batte Ivan Lendl 6-4 6-3 7-5.
-Sul sito la scheda completa e il video della partita.
+In finale c'è Lendl, numero 1 del mondo, che sull'erba non ha mai vinto niente. 6-4 6-3 7-5.
 
-https://stopvolley.it/partite/boris-becker-vs-ivan-lendl-wimbledon-1986-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-06-20
+Lendl a Wimbledon arriverà in finale ancora una volta, nel 1987. Mai il titolo.
 
-L'avete vista in diretta? Con chi, e dove?
+Per rivederla: https://stopvolley.it/partite/boris-becker-vs-ivan-lendl-wimbledon-1986-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-06-20
 
-Foto: Mauritz Antin / Wikimedia Commons (CC BY 4.0).
+Lendl senza Wimbledon: il più grande «quasi» della storia?
+
+Foto: Boris Becker · Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #Wimbledon #ClassicTennis #GrandSlam
 ```
@@ -2097,17 +2291,20 @@ Foto: Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 
 ### 2027-06-22 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=n.413&h=batte+il+numero+2+del+mondo&s=Pat+Cash+%E2%80%94+Wimbledon+1986%2C+ottavi` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=n.413&h=Tre+settimane+dopo+l%27appendicite&s=Pat+Cash+%E2%80%94+Wimbledon+1986%2C+ottavi&foto=%2Ffoto-epoca%2Fpat-cash.jpg&cred=Pat+Cash+%C2%B7+Jos%C3%A9+Miguel+Zambrano+%2F+Wikimedia+Commons+%28Public+domain%29` (1x1)
 
 ```
-Numero 413 del mondo contro numero 2.
+Il 2 giugno 1986 Pat Cash viene operato d'urgenza di appendicite, a Londra. È numero 413 del mondo, entra a Wimbledon con una wild card.
 
-Wimbledon 1986, ottavi: Pat Cash batte Mats Wilander 4-6 7-5 6-4 6-3.
-411 posizioni di classifica saltate in un pomeriggio.
+Agli ottavi trova Mats Wilander, numero 2: 4-6 7-5 6-4 6-3.
 
-La partita sul sito: link in bio → stopvolley.it/partite/pat-cash-vs-mats-wilander-wimbledon-1986-r16
+La sua classifica salta di oltre 300 posizioni in un torneo. L'anno dopo Wimbledon lo vincerà.
 
-Lo sapevate? Taggate chi se lo ricorda.
+Il tabellino completo, link in bio → stopvolley.it/partite/pat-cash-vs-mats-wilander-wimbledon-1986-r16
+
+Il ritorno più incredibile che avete visto?
+
+Foto: Pat Cash · José Miguel Zambrano / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #Wimbledon #TennisStats #GrandSlam
 ```
@@ -2115,14 +2312,17 @@ Lo sapevate? Taggate chi se lo ricorda.
 **Facebook** (link cliccabile):
 
 ```
-Numero 413 del mondo contro numero 2.
+Il 2 giugno 1986 Pat Cash viene operato d'urgenza di appendicite, a Londra. È numero 413 del mondo, entra a Wimbledon con una wild card.
 
-Wimbledon 1986, ottavi: Pat Cash batte Mats Wilander 4-6 7-5 6-4 6-3.
-411 posizioni di classifica saltate in un pomeriggio.
+Agli ottavi trova Mats Wilander, numero 2: 4-6 7-5 6-4 6-3.
 
-La partita sul sito: https://stopvolley.it/partite/pat-cash-vs-mats-wilander-wimbledon-1986-r16?utm_source=facebook&utm_medium=social&utm_campaign=2027-06-22
+La sua classifica salta di oltre 300 posizioni in un torneo. L'anno dopo Wimbledon lo vincerà.
 
-Lo sapevate? Taggate chi se lo ricorda.
+Il tabellino completo, https://stopvolley.it/partite/pat-cash-vs-mats-wilander-wimbledon-1986-r16?utm_source=facebook&utm_medium=social&utm_campaign=2027-06-22
+
+Il ritorno più incredibile che avete visto?
+
+Foto: Pat Cash · José Miguel Zambrano / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #Wimbledon #TennisStats #GrandSlam
 ```
@@ -2133,19 +2333,20 @@ Lo sapevate? Taggate chi se lo ricorda.
 
 ### 2027-06-27 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=erba&winner=Bjorn+Borg&loser=John+McEnroe&score=1-6+7-5+6-3+6-7+8-6&tourn=Wimbledon&year=1980&round=finale&foto=%2Ffoto-epoca%2Fbjorn-borg.jpg&cred=Cornel+Mocanu+%2F+agerpres.ro+%2F+Wikimedia+Commons+%28Public+domain%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=erba&winner=Bjorn+Borg&loser=John+McEnroe&score=1-6+7-5+6-3+6-7+8-6&tourn=Wimbledon&year=1980&round=finale&foto=%2Ffoto-epoca%2Fbjorn-borg.jpg&cred=Bjorn+Borg+%C2%B7+Cornel+Mocanu+%2F+agerpres.ro+%2F+Wikimedia+Commons+%28Public+domain%29` (4x5)
 
 ```
-Wimbledon 1980, finale.
+Quarto set, tie-break: 18-16 per McEnroe, che annulla cinque match point a Borg.
 
-Bjorn Borg batte John McEnroe 1-6 7-5 6-3 6-7 8-6.
-Sul sito la scheda completa e il video della partita.
+Chiunque altro sarebbe crollato. Borg vince il quinto 8-6.
 
-Link in bio → stopvolley.it/partite/bjorn-borg-vs-john-mcenroe-wimbledon-1980-f
+Il quinto Wimbledon di fila. Per molti la partita più bella di sempre.
 
-Per chi tifavate, quel giorno?
+Il video è sul sito, link in bio → stopvolley.it/partite/bjorn-borg-vs-john-mcenroe-wimbledon-1980-f
 
-Foto: Cornel Mocanu / agerpres.ro / Wikimedia Commons (Public domain).
+Borg o McEnroe? Una parola sola.
+
+Foto: Bjorn Borg · Cornel Mocanu / agerpres.ro / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #Wimbledon #ClassicTennis #GrandSlam
 ```
@@ -2153,16 +2354,17 @@ Foto: Cornel Mocanu / agerpres.ro / Wikimedia Commons (Public domain).
 **Facebook** (link cliccabile):
 
 ```
-Wimbledon 1980, finale.
+Quarto set, tie-break: 18-16 per McEnroe, che annulla cinque match point a Borg.
 
-Bjorn Borg batte John McEnroe 1-6 7-5 6-3 6-7 8-6.
-Sul sito la scheda completa e il video della partita.
+Chiunque altro sarebbe crollato. Borg vince il quinto 8-6.
 
-https://stopvolley.it/partite/bjorn-borg-vs-john-mcenroe-wimbledon-1980-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-06-27
+Il quinto Wimbledon di fila. Per molti la partita più bella di sempre.
 
-Per chi tifavate, quel giorno?
+Il video è sul sito, https://stopvolley.it/partite/bjorn-borg-vs-john-mcenroe-wimbledon-1980-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-06-27
 
-Foto: Cornel Mocanu / agerpres.ro / Wikimedia Commons (Public domain).
+Borg o McEnroe? Una parola sola.
+
+Foto: Bjorn Borg · Cornel Mocanu / agerpres.ro / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #Wimbledon #ClassicTennis #GrandSlam
 ```
@@ -2177,17 +2379,20 @@ Foto: Cornel Mocanu / agerpres.ro / Wikimedia Commons (Public domain).
 
 ### 2027-06-29 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=42&h=ace+in+una+sola+partita&s=Goran+Ivanisevic+%E2%80%94+Wimbledon+2001%2C+terzo+turno` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=42&h=ace.+Era+entrato+con+una+wild+card.&s=Goran+Ivanisevic+%E2%80%94+Wimbledon+2001%2C+terzo+turno&foto=%2Ffoto-epoca%2Fgoran-ivanisevic.jpg&cred=Goran+Ivanisevic+%C2%B7+daramot%2C+Danyele+%2F+Wikimedia+Commons+%28CC+BY+2.0%29` (1x1)
 
 ```
-42 ace. In una partita sola.
+Wimbledon 2001. Goran Ivanišević è numero 125 del mondo e il torneo gli dà una wild card per le sue tre finali perse.
 
-Goran Ivanisevic contro Andy Roddick, Wimbledon 2001, terzo turno. Finita 7-6(5) 7-5 3-6 6-3.
-Nessuna partita di Wimbledon dell'archivio ne conta di più (statistiche di servizio registrate dal 1991 al 2002).
+Al terzo turno c'è Andy Roddick, 18 anni. Goran vince in quattro set, con 42 ace.
 
-La partita sul sito: link in bio → stopvolley.it/partite/goran-ivanisevic-vs-andy-roddick-wimbledon-2001-r32
+Dieci giorni dopo diventa il primo giocatore con una wild card a vincere Wimbledon.
 
-Ve lo ricordavate? Ditecelo nei commenti.
+La scheda della partita: link in bio → stopvolley.it/partite/goran-ivanisevic-vs-andy-roddick-wimbledon-2001-r32
+
+Dove eravate il lunedì della finale Ivanišević–Rafter?
+
+Foto: Goran Ivanisevic · daramot, Danyele / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis00s #Wimbledon #TennisStats #GrandSlam
 ```
@@ -2195,14 +2400,17 @@ Ve lo ricordavate? Ditecelo nei commenti.
 **Facebook** (link cliccabile):
 
 ```
-42 ace. In una partita sola.
+Wimbledon 2001. Goran Ivanišević è numero 125 del mondo e il torneo gli dà una wild card per le sue tre finali perse.
 
-Goran Ivanisevic contro Andy Roddick, Wimbledon 2001, terzo turno. Finita 7-6(5) 7-5 3-6 6-3.
-Nessuna partita di Wimbledon dell'archivio ne conta di più (statistiche di servizio registrate dal 1991 al 2002).
+Al terzo turno c'è Andy Roddick, 18 anni. Goran vince in quattro set, con 42 ace.
 
-La partita sul sito: https://stopvolley.it/partite/goran-ivanisevic-vs-andy-roddick-wimbledon-2001-r32?utm_source=facebook&utm_medium=social&utm_campaign=2027-06-29
+Dieci giorni dopo diventa il primo giocatore con una wild card a vincere Wimbledon.
 
-Ve lo ricordavate? Ditecelo nei commenti.
+La scheda della partita: https://stopvolley.it/partite/goran-ivanisevic-vs-andy-roddick-wimbledon-2001-r32?utm_source=facebook&utm_medium=social&utm_campaign=2027-06-29
+
+Dove eravate il lunedì della finale Ivanišević–Rafter?
+
+Foto: Goran Ivanisevic · daramot, Danyele / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis00s #Wimbledon #TennisStats #GrandSlam
 ```
@@ -2213,19 +2421,20 @@ Ve lo ricordavate? Ditecelo nei commenti.
 
 ### 2027-07-04 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=erba&winner=Pete+Sampras&loser=Jim+Courier&score=7-6%283%29+7-6%286%29+3-6+6-3&tourn=Wimbledon&year=1993&round=finale&foto=%2Ffoto-epoca%2Fpete-sampras-2.jpg&cred=James+Marvin+Phelps+%2F+Wikimedia+Commons+%28CC+BY+2.0%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=erba&winner=Pete+Sampras&loser=Jim+Courier&score=7-6%283%29+7-6%286%29+3-6+6-3&tourn=Wimbledon&year=1993&round=finale&foto=%2Ffoto-epoca%2Fpete-sampras-2.jpg&cred=Pete+Sampras+%C2%B7+James+Marvin+Phelps+%2F+Wikimedia+Commons+%28CC+BY+2.0%29` (4x5)
 
 ```
-Wimbledon 1993, finale.
+Sampras ha 21 anni e ha vinto un solo Slam, gli US Open 1990.
 
-Pete Sampras batte Jim Courier 7-6(3) 7-6(6) 3-6 6-3.
-Sul sito la scheda completa: le statistiche della partita e il video.
+Due tie-break vinti, un set perso, poi 6-3. È il suo primo Wimbledon.
 
-Link in bio → stopvolley.it/partite/pete-sampras-vs-jim-courier-wimbledon-1993-f
+Ne vincerà sette. Courier, invece, non arriverà mai più in una finale Slam.
+
+Scheda e video: link in bio → stopvolley.it/partite/pete-sampras-vs-jim-courier-wimbledon-1993-f
 
 Qual è la prima immagine che vi torna in mente di questa partita?
 
-Foto: James Marvin Phelps / Wikimedia Commons (CC BY 2.0).
+Foto: Pete Sampras · James Marvin Phelps / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #Wimbledon #ClassicTennis #GrandSlam
 ```
@@ -2233,16 +2442,17 @@ Foto: James Marvin Phelps / Wikimedia Commons (CC BY 2.0).
 **Facebook** (link cliccabile):
 
 ```
-Wimbledon 1993, finale.
+Sampras ha 21 anni e ha vinto un solo Slam, gli US Open 1990.
 
-Pete Sampras batte Jim Courier 7-6(3) 7-6(6) 3-6 6-3.
-Sul sito la scheda completa: le statistiche della partita e il video.
+Due tie-break vinti, un set perso, poi 6-3. È il suo primo Wimbledon.
 
-https://stopvolley.it/partite/pete-sampras-vs-jim-courier-wimbledon-1993-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-07-04
+Ne vincerà sette. Courier, invece, non arriverà mai più in una finale Slam.
+
+Scheda e video: https://stopvolley.it/partite/pete-sampras-vs-jim-courier-wimbledon-1993-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-07-04
 
 Qual è la prima immagine che vi torna in mente di questa partita?
 
-Foto: James Marvin Phelps / Wikimedia Commons (CC BY 2.0).
+Foto: Pete Sampras · James Marvin Phelps / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #Wimbledon #ClassicTennis #GrandSlam
 ```
@@ -2257,19 +2467,20 @@ Foto: James Marvin Phelps / Wikimedia Commons (CC BY 2.0).
 
 ### 2027-07-06 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=22&h=palle+break+annullate+su+26&s=Roger+Federer+%E2%80%94+Wimbledon+2001%2C+secondo+turno&foto=%2Ffoto-epoca%2Froger-federer.jpg&cred=Original%3A+Alexisrael+%2F+Modified+version%3A+Bella+B.+%2F+Wikimedia+Commons+%28Public+domain%29` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=22&h=palle+break.+Aveva+19+anni.&s=Roger+Federer+%E2%80%94+Wimbledon+2001%2C+secondo+turno&foto=%2Ffoto-epoca%2Froger-federer.jpg&cred=Roger+Federer+%C2%B7+Alexisrael%2C+Bella+B.+%2F+Wikimedia+Commons+%28Public+domain%29` (1x1)
 
 ```
-22 palle break annullate su 26 affrontate.
+Prima del 2001 Roger Federer non aveva mai vinto una partita a Wimbledon.
 
-Roger Federer contro Xavier Malisse, Wimbledon 2001, secondo turno: 6-3 7-5 3-6 4-6 6-3.
-Ha perso il servizio 4 volte su 26 occasioni concesse. La partita, però, l'ha vinta lui.
+Al secondo turno trova il belga Xavier Malisse: due set avanti, poi due persi. Concede 26 palle break e ne salva 22. Vince il quinto 6-3.
 
-La partita sul sito: link in bio → stopvolley.it/partite/roger-federer-vs-xavier-malisse-wimbledon-2001-r64
+Due turni dopo, contro Sampras, sarebbe cominciata un'altra storia.
 
-Quale altro numero di quegli anni vi è rimasto in testa?
+Tutti i numeri: link in bio → stopvolley.it/partite/roger-federer-vs-xavier-malisse-wimbledon-2001-r64
 
-Foto: Original: Alexisrael / Modified version: Bella B. / Wikimedia Commons (Public domain).
+Il primo Federer, coi capelli lunghi: chi l'aveva visto arrivare?
+
+Foto: Roger Federer · Alexisrael, Bella B. / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis00s #Wimbledon #TennisStats #GrandSlam
 ```
@@ -2277,16 +2488,17 @@ Foto: Original: Alexisrael / Modified version: Bella B. / Wikimedia Commons (Pub
 **Facebook** (link cliccabile):
 
 ```
-22 palle break annullate su 26 affrontate.
+Prima del 2001 Roger Federer non aveva mai vinto una partita a Wimbledon.
 
-Roger Federer contro Xavier Malisse, Wimbledon 2001, secondo turno: 6-3 7-5 3-6 4-6 6-3.
-Ha perso il servizio 4 volte su 26 occasioni concesse. La partita, però, l'ha vinta lui.
+Al secondo turno trova il belga Xavier Malisse: due set avanti, poi due persi. Concede 26 palle break e ne salva 22. Vince il quinto 6-3.
 
-La partita sul sito: https://stopvolley.it/partite/roger-federer-vs-xavier-malisse-wimbledon-2001-r64?utm_source=facebook&utm_medium=social&utm_campaign=2027-07-06
+Due turni dopo, contro Sampras, sarebbe cominciata un'altra storia.
 
-Quale altro numero di quegli anni vi è rimasto in testa?
+Tutti i numeri: https://stopvolley.it/partite/roger-federer-vs-xavier-malisse-wimbledon-2001-r64?utm_source=facebook&utm_medium=social&utm_campaign=2027-07-06
 
-Foto: Original: Alexisrael / Modified version: Bella B. / Wikimedia Commons (Public domain).
+Il primo Federer, coi capelli lunghi: chi l'aveva visto arrivare?
+
+Foto: Roger Federer · Alexisrael, Bella B. / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis00s #Wimbledon #TennisStats #GrandSlam
 ```
@@ -2297,17 +2509,20 @@ Foto: Original: Alexisrael / Modified version: Bella B. / Wikimedia Commons (Pub
 
 ### 2027-07-11 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=erba&winner=Stefan+Edberg&loser=Boris+Becker&score=4-6+7-6+6-4+6-2&tourn=Wimbledon&year=1988&round=finale` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=erba&winner=Stefan+Edberg&loser=Boris+Becker&score=4-6+7-6+6-4+6-2&tourn=Wimbledon&year=1988&round=finale&foto=%2Fplayers%2Fstefan-edberg.jpg&cred=Stefan+Edberg+%C2%B7+Robin+Fritzson+%2F+Wikimedia+Commons+%28CC+BY+3.0%29` (4x5)
 
 ```
-Wimbledon 1988, finale.
+La prima delle tre finali di fila tra Edberg e Becker a Wimbledon. Piove, la partita si chiude il lunedì.
 
-Stefan Edberg batte Boris Becker 4-6 7-6 6-4 6-2.
-Sul sito la scheda completa e il video della partita.
+Becker vince il primo set. Edberg poi 7-6 6-4 6-2, tutto servizio e volée.
 
-Link in bio → stopvolley.it/partite/stefan-edberg-vs-boris-becker-wimbledon-1988-f
+Il primo Wimbledon di Stefan Edberg.
 
-Dove eravate quel giorno? Raccontatecelo nei commenti.
+Per rivederla: link in bio → stopvolley.it/partite/stefan-edberg-vs-boris-becker-wimbledon-1988-f
+
+Edberg o Becker: chi giocava meglio a rete?
+
+Foto: Stefan Edberg · Robin Fritzson / Wikimedia Commons (CC BY 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #Wimbledon #ClassicTennis #GrandSlam
 ```
@@ -2315,14 +2530,17 @@ Dove eravate quel giorno? Raccontatecelo nei commenti.
 **Facebook** (link cliccabile):
 
 ```
-Wimbledon 1988, finale.
+La prima delle tre finali di fila tra Edberg e Becker a Wimbledon. Piove, la partita si chiude il lunedì.
 
-Stefan Edberg batte Boris Becker 4-6 7-6 6-4 6-2.
-Sul sito la scheda completa e il video della partita.
+Becker vince il primo set. Edberg poi 7-6 6-4 6-2, tutto servizio e volée.
 
-https://stopvolley.it/partite/stefan-edberg-vs-boris-becker-wimbledon-1988-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-07-11
+Il primo Wimbledon di Stefan Edberg.
 
-Dove eravate quel giorno? Raccontatecelo nei commenti.
+Per rivederla: https://stopvolley.it/partite/stefan-edberg-vs-boris-becker-wimbledon-1988-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-07-11
+
+Edberg o Becker: chi giocava meglio a rete?
+
+Foto: Stefan Edberg · Robin Fritzson / Wikimedia Commons (CC BY 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #Wimbledon #ClassicTennis #GrandSlam
 ```
@@ -2337,17 +2555,20 @@ Dove eravate quel giorno? Raccontatecelo nei commenti.
 
 ### 2027-07-13 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=42&h=ace.+E+ha+perso.&s=Richard+Krajicek+%E2%80%94+Wimbledon+1998%2C+semifinale` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=42&h=ace.+Il+quinto+set+finisce+15-13.&s=Richard+Krajicek+%E2%80%94+Wimbledon+1998%2C+semifinale&foto=%2Fplayers%2Frichard-krajicek.jpg&cred=Richard+Krajicek+%C2%B7+Andrew+Campbell+%2F+Wikimedia+Commons+%28CC+BY+2.0%29` (1x1)
 
 ```
-42 ace non sono bastati.
+Semifinale 1998, due servizi tra i più temuti del circuito. Krajicek era il campione del 1996.
 
-Richard Krajicek li serve a Wimbledon 1998, semifinale. Vince Goran Ivanisevic: 6-3 6-4 5-7 6-7(5) 15-13.
-La statistica che nessuno ricorda: il servizio vince i punti, non le partite.
+Ivanišević vince i primi due set, Krajicek i due successivi. Il quinto dura un'ora e 19 minuti: 15-13 per Goran.
 
-La partita sul sito: link in bio → stopvolley.it/partite/goran-ivanisevic-vs-richard-krajicek-wimbledon-1998-sf
+Krajicek ci mette dentro 42 ace. In finale Ivanišević perderà con Sampras: la sua terza finale persa a Wimbledon.
 
-Lo sapevate? Taggate chi se lo ricorda.
+Il tabellino completo, link in bio → stopvolley.it/partite/goran-ivanisevic-vs-richard-krajicek-wimbledon-1998-sf
+
+Era più bello il tennis di servizio o quello di oggi?
+
+Foto: Richard Krajicek · Andrew Campbell / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #Wimbledon #TennisStats #GrandSlam
 ```
@@ -2355,14 +2576,17 @@ Lo sapevate? Taggate chi se lo ricorda.
 **Facebook** (link cliccabile):
 
 ```
-42 ace non sono bastati.
+Semifinale 1998, due servizi tra i più temuti del circuito. Krajicek era il campione del 1996.
 
-Richard Krajicek li serve a Wimbledon 1998, semifinale. Vince Goran Ivanisevic: 6-3 6-4 5-7 6-7(5) 15-13.
-La statistica che nessuno ricorda: il servizio vince i punti, non le partite.
+Ivanišević vince i primi due set, Krajicek i due successivi. Il quinto dura un'ora e 19 minuti: 15-13 per Goran.
 
-La partita sul sito: https://stopvolley.it/partite/goran-ivanisevic-vs-richard-krajicek-wimbledon-1998-sf?utm_source=facebook&utm_medium=social&utm_campaign=2027-07-13
+Krajicek ci mette dentro 42 ace. In finale Ivanišević perderà con Sampras: la sua terza finale persa a Wimbledon.
 
-Lo sapevate? Taggate chi se lo ricorda.
+Il tabellino completo, https://stopvolley.it/partite/goran-ivanisevic-vs-richard-krajicek-wimbledon-1998-sf?utm_source=facebook&utm_medium=social&utm_campaign=2027-07-13
+
+Era più bello il tennis di servizio o quello di oggi?
+
+Foto: Richard Krajicek · Andrew Campbell / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #Wimbledon #TennisStats #GrandSlam
 ```
@@ -2373,19 +2597,20 @@ Lo sapevate? Taggate chi se lo ricorda.
 
 ### 2027-07-18 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=erba&winner=Jimmy+Connors&loser=John+McEnroe&score=3-6+6-3+6-7+7-6+6-4&tourn=Wimbledon&year=1982&round=finale&foto=%2Ffoto-epoca%2Fjimmy-connors-2.jpg&cred=Koen+Suyk+%2F+Anefo+%2F+Wikimedia+Commons+%28CC0%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=erba&winner=Jimmy+Connors&loser=John+McEnroe&score=3-6+6-3+6-7+7-6+6-4&tourn=Wimbledon&year=1982&round=finale&foto=%2Ffoto-epoca%2Fjimmy-connors.jpg&cred=Jimmy+Connors+%C2%B7+Koen+Suyk+%2F+Anefo+%2F+Wikimedia+Commons+%28CC+BY+4.0%29` (4x5)
 
 ```
-Wimbledon 1982, finale.
+Otto anni dopo il primo titolo, Jimmy Connors torna a vincere Wimbledon. Ha 29 anni, McEnroe è il campione in carica.
 
-Jimmy Connors batte John McEnroe 3-6 6-3 6-7 7-6 6-4.
-Sul sito la scheda completa e il video della partita.
+Cinque set, 3-6 6-3 6-7 7-6 6-4. Connors salva la partita nel tie-break del quarto.
 
-Link in bio → stopvolley.it/partite/jimmy-connors-vs-john-mcenroe-wimbledon-1982-f
+Due americani, due caratteri impossibili. Il pubblico inglese non sapeva per chi tifare.
 
-L'avete vista in diretta? Con chi, e dove?
+Il video è sul sito, link in bio → stopvolley.it/partite/jimmy-connors-vs-john-mcenroe-wimbledon-1982-f
 
-Foto: Koen Suyk / Anefo / Wikimedia Commons (CC0).
+Connors o McEnroe: chi era più insopportabile, e chi più amato?
+
+Foto: Jimmy Connors · Koen Suyk / Anefo / Wikimedia Commons (CC BY 4.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #Wimbledon #ClassicTennis #GrandSlam
 ```
@@ -2393,16 +2618,17 @@ Foto: Koen Suyk / Anefo / Wikimedia Commons (CC0).
 **Facebook** (link cliccabile):
 
 ```
-Wimbledon 1982, finale.
+Otto anni dopo il primo titolo, Jimmy Connors torna a vincere Wimbledon. Ha 29 anni, McEnroe è il campione in carica.
 
-Jimmy Connors batte John McEnroe 3-6 6-3 6-7 7-6 6-4.
-Sul sito la scheda completa e il video della partita.
+Cinque set, 3-6 6-3 6-7 7-6 6-4. Connors salva la partita nel tie-break del quarto.
 
-https://stopvolley.it/partite/jimmy-connors-vs-john-mcenroe-wimbledon-1982-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-07-18
+Due americani, due caratteri impossibili. Il pubblico inglese non sapeva per chi tifare.
 
-L'avete vista in diretta? Con chi, e dove?
+Il video è sul sito, https://stopvolley.it/partite/jimmy-connors-vs-john-mcenroe-wimbledon-1982-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-07-18
 
-Foto: Koen Suyk / Anefo / Wikimedia Commons (CC0).
+Connors o McEnroe: chi era più insopportabile, e chi più amato?
+
+Foto: Jimmy Connors · Koen Suyk / Anefo / Wikimedia Commons (CC BY 4.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #Wimbledon #ClassicTennis #GrandSlam
 ```
@@ -2417,18 +2643,20 @@ Foto: Koen Suyk / Anefo / Wikimedia Commons (CC0).
 
 ### 2027-07-20 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=4h30&h=in+campo%2C+una+partita+sola&s=Tim+Henman+b.+Jim+Courier+%E2%80%94+Wimbledon+1999` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=4h30&h=in+tre+giorni%2C+per+la+pioggia&s=Tim+Henman+b.+Jim+Courier+%E2%80%94+Wimbledon+1999&foto=%2Fplayers%2Ftim-henman.jpg&cred=Tim+Henman+%C2%B7+me+%28w%3AUser%3Apfctdayelise%29+%2F+Wikimedia+Commons+%28CC+BY-SA+2.5%29` (1x1)
 
 ```
-4 ore e 30 minuti.
+Tim Henman contro Jim Courier, ottavi di Wimbledon 1999. Mezza Inghilterra davanti alla TV.
 
-Tim Henman batte Jim Courier 4-6 7-5 7-5 6-7(5) 9-7, Wimbledon 1999, ottavi.
+La pioggia la spezza in tre giorni. Henman salva tre match point e chiude il quinto 9-7.
 
-Il set decisivo si è chiuso 9-7: al quinto non si giocava il tie-break, si andava avanti finché uno dei due non cedeva di due game.
+4 ore e 30 minuti. In semifinale lo aspettava Sampras.
 
-La partita sul sito: link in bio → stopvolley.it/partite/tim-henman-vs-jim-courier-wimbledon-1999-r16
+La scheda della partita: link in bio → stopvolley.it/partite/tim-henman-vs-jim-courier-wimbledon-1999-r16
 
-Ve lo ricordavate? Ditecelo nei commenti.
+«Come on Tim!»: avete mai tifato Henman?
+
+Foto: Tim Henman · me (w:User:pfctdayelise) / Wikimedia Commons (CC BY-SA 2.5).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #Wimbledon #TennisStats #GrandSlam
 ```
@@ -2436,15 +2664,17 @@ Ve lo ricordavate? Ditecelo nei commenti.
 **Facebook** (link cliccabile):
 
 ```
-4 ore e 30 minuti.
+Tim Henman contro Jim Courier, ottavi di Wimbledon 1999. Mezza Inghilterra davanti alla TV.
 
-Tim Henman batte Jim Courier 4-6 7-5 7-5 6-7(5) 9-7, Wimbledon 1999, ottavi.
+La pioggia la spezza in tre giorni. Henman salva tre match point e chiude il quinto 9-7.
 
-Il set decisivo si è chiuso 9-7: al quinto non si giocava il tie-break, si andava avanti finché uno dei due non cedeva di due game.
+4 ore e 30 minuti. In semifinale lo aspettava Sampras.
 
-La partita sul sito: https://stopvolley.it/partite/tim-henman-vs-jim-courier-wimbledon-1999-r16?utm_source=facebook&utm_medium=social&utm_campaign=2027-07-20
+La scheda della partita: https://stopvolley.it/partite/tim-henman-vs-jim-courier-wimbledon-1999-r16?utm_source=facebook&utm_medium=social&utm_campaign=2027-07-20
 
-Ve lo ricordavate? Ditecelo nei commenti.
+«Come on Tim!»: avete mai tifato Henman?
+
+Foto: Tim Henman · me (w:User:pfctdayelise) / Wikimedia Commons (CC BY-SA 2.5).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #Wimbledon #TennisStats #GrandSlam
 ```
@@ -2455,19 +2685,20 @@ Ve lo ricordavate? Ditecelo nei commenti.
 
 ### 2027-07-25 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=erba+%C2%B7+2h58&winner=Pete+Sampras&loser=Patrick+Rafter&score=6-7%2810%29+7-6%285%29+6-4+6-2&tourn=Wimbledon&year=2000&round=finale&foto=%2Ffoto-epoca%2Fpete-sampras.jpg&cred=James+Phelps+from+USA+%2F+Wikimedia+Commons+%28CC+BY+2.0%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=erba+%C2%B7+2h58&winner=Pete+Sampras&loser=Patrick+Rafter&score=6-7%2810%29+7-6%285%29+6-4+6-2&tourn=Wimbledon&year=2000&round=finale&foto=%2Ffoto-epoca%2Fpete-sampras.jpg&cred=Pete+Sampras+%C2%B7+James+Phelps+from+USA+%2F+Wikimedia+Commons+%28CC+BY+2.0%29` (4x5)
 
 ```
-Wimbledon 2000, finale.
+Sampras gioca con una tendinite alla gamba, Rafter vince il primo set al tie-break 12-10.
 
-Pete Sampras batte Patrick Rafter 6-7(10) 7-6(5) 6-4 6-2 in 2h58.
-Sul sito la scheda completa: le statistiche della partita e il video.
+Poi Sampras ne vince tre. Gli ultimi punti si giocano quasi al buio, verso le nove di sera.
 
-Link in bio → stopvolley.it/partite/pete-sampras-vs-patrick-rafter-wimbledon-2000-f
+Settimo Wimbledon, tredicesimo Slam. Il record di Roy Emerson è superato.
 
-Per chi tifavate, quel giorno?
+Scheda e video: link in bio → stopvolley.it/partite/pete-sampras-vs-patrick-rafter-wimbledon-2000-f
 
-Foto: James Phelps from USA / Wikimedia Commons (CC BY 2.0).
+Il record di Sampras: pensavate che qualcuno lo avrebbe mai battuto?
+
+Foto: Pete Sampras · James Phelps from USA / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis00s #Wimbledon #ClassicTennis #GrandSlam
 ```
@@ -2475,16 +2706,17 @@ Foto: James Phelps from USA / Wikimedia Commons (CC BY 2.0).
 **Facebook** (link cliccabile):
 
 ```
-Wimbledon 2000, finale.
+Sampras gioca con una tendinite alla gamba, Rafter vince il primo set al tie-break 12-10.
 
-Pete Sampras batte Patrick Rafter 6-7(10) 7-6(5) 6-4 6-2 in 2h58.
-Sul sito la scheda completa: le statistiche della partita e il video.
+Poi Sampras ne vince tre. Gli ultimi punti si giocano quasi al buio, verso le nove di sera.
 
-https://stopvolley.it/partite/pete-sampras-vs-patrick-rafter-wimbledon-2000-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-07-25
+Settimo Wimbledon, tredicesimo Slam. Il record di Roy Emerson è superato.
 
-Per chi tifavate, quel giorno?
+Scheda e video: https://stopvolley.it/partite/pete-sampras-vs-patrick-rafter-wimbledon-2000-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-07-25
 
-Foto: James Phelps from USA / Wikimedia Commons (CC BY 2.0).
+Il record di Sampras: pensavate che qualcuno lo avrebbe mai battuto?
+
+Foto: Pete Sampras · James Phelps from USA / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis00s #Wimbledon #ClassicTennis #GrandSlam
 ```
@@ -2499,17 +2731,20 @@ Foto: James Phelps from USA / Wikimedia Commons (CC BY 2.0).
 
 ### 2027-07-27 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=n.281&h=batte+il+numero+3+del+mondo&s=Doug+Flach+%E2%80%94+Wimbledon+1996%2C+primo+turno` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=n.281&h=dalle+qualificazioni.+Fuori+Agassi.&s=Doug+Flach+%E2%80%94+Wimbledon+1996%2C+primo+turno&foto=%2Ffoto-epoca%2Fandre-agassi-2.jpg&cred=Andre+Agassi+%C2%B7+Wikigo+%2F+Wikimedia+Commons+%28CC+BY+3.0%29` (1x1)
 
 ```
-Numero 281 del mondo contro numero 3.
+Primo turno di Wimbledon 1996. Doug Flach, americano, numero 281 del mondo, uscito dalle qualificazioni.
 
-Wimbledon 1996, primo turno: Doug Flach batte Andre Agassi 2-6 7-6(1) 6-4 7-6(6).
-278 posizioni di classifica saltate in un pomeriggio.
+Dall'altra parte Andre Agassi, testa di serie numero 3. Flach perde il primo set 2-6 e vince i successivi tre: 7-6 6-4 7-6.
 
-La partita sul sito: link in bio → stopvolley.it/partite/doug-flach-vs-andre-agassi-wimbledon-1996-r128
+Nello stesso turno uscirono anche Courier e Chang.
 
-Quale altro numero di quegli anni vi è rimasto in testa?
+Tutti i numeri: link in bio → stopvolley.it/partite/doug-flach-vs-andre-agassi-wimbledon-1996-r128
+
+Il primo turno degli Slam: lo seguivate o aspettavate la seconda settimana?
+
+Foto: Andre Agassi · Wikigo / Wikimedia Commons (CC BY 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #Wimbledon #TennisStats #GrandSlam
 ```
@@ -2517,14 +2752,17 @@ Quale altro numero di quegli anni vi è rimasto in testa?
 **Facebook** (link cliccabile):
 
 ```
-Numero 281 del mondo contro numero 3.
+Primo turno di Wimbledon 1996. Doug Flach, americano, numero 281 del mondo, uscito dalle qualificazioni.
 
-Wimbledon 1996, primo turno: Doug Flach batte Andre Agassi 2-6 7-6(1) 6-4 7-6(6).
-278 posizioni di classifica saltate in un pomeriggio.
+Dall'altra parte Andre Agassi, testa di serie numero 3. Flach perde il primo set 2-6 e vince i successivi tre: 7-6 6-4 7-6.
 
-La partita sul sito: https://stopvolley.it/partite/doug-flach-vs-andre-agassi-wimbledon-1996-r128?utm_source=facebook&utm_medium=social&utm_campaign=2027-07-27
+Nello stesso turno uscirono anche Courier e Chang.
 
-Quale altro numero di quegli anni vi è rimasto in testa?
+Tutti i numeri: https://stopvolley.it/partite/doug-flach-vs-andre-agassi-wimbledon-1996-r128?utm_source=facebook&utm_medium=social&utm_campaign=2027-07-27
+
+Il primo turno degli Slam: lo seguivate o aspettavate la seconda settimana?
+
+Foto: Andre Agassi · Wikigo / Wikimedia Commons (CC BY 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #Wimbledon #TennisStats #GrandSlam
 ```
@@ -2535,17 +2773,20 @@ Quale altro numero di quegli anni vi è rimasto in testa?
 
 ### 2027-08-01 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=erba&winner=Pat+Cash&loser=Ivan+Lendl&score=7-6+6-2+7-5&tourn=Wimbledon&year=1987&round=finale` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=erba&winner=Pat+Cash&loser=Ivan+Lendl&score=7-6+6-2+7-5&tourn=Wimbledon&year=1987&round=finale&foto=%2Ffoto-epoca%2Fpat-cash.jpg&cred=Pat+Cash+%C2%B7+Jos%C3%A9+Miguel+Zambrano+%2F+Wikimedia+Commons+%28Public+domain%29` (4x5)
 
 ```
-Wimbledon 1987, finale.
+Ultimo punto, e Pat Cash fa una cosa che non aveva mai fatto nessuno: si arrampica sugli spalti fino al box della sua famiglia.
 
-Pat Cash batte Ivan Lendl 7-6 6-2 7-5.
-Sul sito la scheda completa e il video della partita.
+7-6 6-2 7-5 a Lendl, numero 1 del mondo. Un anno prima Cash era fuori dalle prime 400.
 
-Link in bio → stopvolley.it/partite/pat-cash-vs-ivan-lendl-wimbledon-1987-f
+Da allora lo hanno imitato in tanti.
 
-Qual è la prima immagine che vi torna in mente di questa partita?
+Per rivederla: link in bio → stopvolley.it/partite/pat-cash-vs-ivan-lendl-wimbledon-1987-f
+
+La bandana a scacchi di Cash: qualcuno l'aveva comprata?
+
+Foto: Pat Cash · José Miguel Zambrano / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #Wimbledon #ClassicTennis #GrandSlam
 ```
@@ -2553,14 +2794,17 @@ Qual è la prima immagine che vi torna in mente di questa partita?
 **Facebook** (link cliccabile):
 
 ```
-Wimbledon 1987, finale.
+Ultimo punto, e Pat Cash fa una cosa che non aveva mai fatto nessuno: si arrampica sugli spalti fino al box della sua famiglia.
 
-Pat Cash batte Ivan Lendl 7-6 6-2 7-5.
-Sul sito la scheda completa e il video della partita.
+7-6 6-2 7-5 a Lendl, numero 1 del mondo. Un anno prima Cash era fuori dalle prime 400.
 
-https://stopvolley.it/partite/pat-cash-vs-ivan-lendl-wimbledon-1987-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-08-01
+Da allora lo hanno imitato in tanti.
 
-Qual è la prima immagine che vi torna in mente di questa partita?
+Per rivederla: https://stopvolley.it/partite/pat-cash-vs-ivan-lendl-wimbledon-1987-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-08-01
+
+La bandana a scacchi di Cash: qualcuno l'aveva comprata?
+
+Foto: Pat Cash · José Miguel Zambrano / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #Wimbledon #ClassicTennis #GrandSlam
 ```
@@ -2575,17 +2819,20 @@ Qual è la prima immagine che vi torna in mente di questa partita?
 
 ### 2027-08-03 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=42&h=ace+in+una+sola+partita&s=Goran+Ivanisevic+%E2%80%94+Wimbledon+1998%2C+terzo+turno` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=42&h=ace+in+quattro+set&s=Goran+Ivanisevic+%E2%80%94+Wimbledon+1998%2C+terzo+turno&foto=%2Ffoto-epoca%2Fgoran-ivanisevic.jpg&cred=Goran+Ivanisevic+%C2%B7+daramot%2C+Danyele+%2F+Wikimedia+Commons+%28CC+BY+2.0%29` (1x1)
 
 ```
-42 ace. In una partita sola.
+Terzo turno di Wimbledon 1998, il ceco Daniel Vacek.
 
-Goran Ivanisevic contro Daniel Vacek, Wimbledon 1998, terzo turno. Finita 6-7(6) 7-6(4) 6-3 6-4.
-Nessuna partita di Wimbledon dell'archivio ne conta di più (statistiche di servizio registrate dal 1991 al 2002).
+Quattro set, 6-7 7-6 6-3 6-4, e 42 ace di Goran Ivanišević. Più di dieci a set.
 
-La partita sul sito: link in bio → stopvolley.it/partite/goran-ivanisevic-vs-daniel-vacek-wimbledon-1998-r32
+Quell'anno arriverà in finale. La perderà con Sampras in cinque set.
 
-Lo sapevate? Taggate chi se lo ricorda.
+Il tabellino completo, link in bio → stopvolley.it/partite/goran-ivanisevic-vs-daniel-vacek-wimbledon-1998-r32
+
+Goran: il servizio mancino più forte di sempre?
+
+Foto: Goran Ivanisevic · daramot, Danyele / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #Wimbledon #TennisStats #GrandSlam
 ```
@@ -2593,14 +2840,17 @@ Lo sapevate? Taggate chi se lo ricorda.
 **Facebook** (link cliccabile):
 
 ```
-42 ace. In una partita sola.
+Terzo turno di Wimbledon 1998, il ceco Daniel Vacek.
 
-Goran Ivanisevic contro Daniel Vacek, Wimbledon 1998, terzo turno. Finita 6-7(6) 7-6(4) 6-3 6-4.
-Nessuna partita di Wimbledon dell'archivio ne conta di più (statistiche di servizio registrate dal 1991 al 2002).
+Quattro set, 6-7 7-6 6-3 6-4, e 42 ace di Goran Ivanišević. Più di dieci a set.
 
-La partita sul sito: https://stopvolley.it/partite/goran-ivanisevic-vs-daniel-vacek-wimbledon-1998-r32?utm_source=facebook&utm_medium=social&utm_campaign=2027-08-03
+Quell'anno arriverà in finale. La perderà con Sampras in cinque set.
 
-Lo sapevate? Taggate chi se lo ricorda.
+Il tabellino completo, https://stopvolley.it/partite/goran-ivanisevic-vs-daniel-vacek-wimbledon-1998-r32?utm_source=facebook&utm_medium=social&utm_campaign=2027-08-03
+
+Goran: il servizio mancino più forte di sempre?
+
+Foto: Goran Ivanisevic · daramot, Danyele / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #Wimbledon #TennisStats #GrandSlam
 ```
@@ -2611,19 +2861,20 @@ Lo sapevate? Taggate chi se lo ricorda.
 
 ### 2027-08-08 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=erba&winner=John+McEnroe&loser=Bjorn+Borg&score=4-6+7-6+7-6+6-4&tourn=Wimbledon&year=1981&round=finale&foto=%2Ffoto-epoca%2Fjohn-mcenroe.jpg&cred=Rob+Croes+for+Anefo+%2F+Wikimedia+Commons+%28CC0%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=erba&winner=John+McEnroe&loser=Bjorn+Borg&score=4-6+7-6+7-6+6-4&tourn=Wimbledon&year=1981&round=finale&foto=%2Ffoto-epoca%2Fjohn-mcenroe.jpg&cred=John+McEnroe+%C2%B7+Rob+Croes+for+Anefo+%2F+Wikimedia+Commons+%28CC0%29` (4x5)
 
 ```
-Wimbledon 1981, finale.
+Borg ha vinto Wimbledon cinque volte di fila. A Wimbledon non perde una partita da cinque anni.
 
-John McEnroe batte Bjorn Borg 4-6 7-6 7-6 6-4.
-Sul sito la scheda completa e il video della partita.
+McEnroe vince 4-6 7-6 7-6 6-4. La serie si ferma a 41 vittorie.
 
-Link in bio → stopvolley.it/partite/john-mcenroe-vs-bjorn-borg-wimbledon-1981-f
+Due mesi dopo lo batterà anche agli US Open. Borg non giocherà più una finale Slam.
 
-Dove eravate quel giorno? Raccontatecelo nei commenti.
+Il video è sul sito, link in bio → stopvolley.it/partite/john-mcenroe-vs-bjorn-borg-wimbledon-1981-f
 
-Foto: Rob Croes for Anefo / Wikimedia Commons (CC0).
+Il giorno in cui finì l'era Borg: dove eravate?
+
+Foto: John McEnroe · Rob Croes for Anefo / Wikimedia Commons (CC0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #Wimbledon #ClassicTennis #GrandSlam
 ```
@@ -2631,16 +2882,17 @@ Foto: Rob Croes for Anefo / Wikimedia Commons (CC0).
 **Facebook** (link cliccabile):
 
 ```
-Wimbledon 1981, finale.
+Borg ha vinto Wimbledon cinque volte di fila. A Wimbledon non perde una partita da cinque anni.
 
-John McEnroe batte Bjorn Borg 4-6 7-6 7-6 6-4.
-Sul sito la scheda completa e il video della partita.
+McEnroe vince 4-6 7-6 7-6 6-4. La serie si ferma a 41 vittorie.
 
-https://stopvolley.it/partite/john-mcenroe-vs-bjorn-borg-wimbledon-1981-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-08-08
+Due mesi dopo lo batterà anche agli US Open. Borg non giocherà più una finale Slam.
 
-Dove eravate quel giorno? Raccontatecelo nei commenti.
+Il video è sul sito, https://stopvolley.it/partite/john-mcenroe-vs-bjorn-borg-wimbledon-1981-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-08-08
 
-Foto: Rob Croes for Anefo / Wikimedia Commons (CC0).
+Il giorno in cui finì l'era Borg: dove eravate?
+
+Foto: John McEnroe · Rob Croes for Anefo / Wikimedia Commons (CC0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #Wimbledon #ClassicTennis #GrandSlam
 ```
@@ -2655,17 +2907,20 @@ Foto: Rob Croes for Anefo / Wikimedia Commons (CC0).
 
 ### 2027-08-10 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=21&h=palle+break+annullate+su+27&s=Jeff+Tarango+%E2%80%94+Wimbledon+1995%2C+primo+turno` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=n.238&h=Una+caviglia+e+un+allenatore+perso&s=Mark+Draper+%E2%80%94+Wimbledon+1998%2C+primo+turno&foto=%2Ffoto-epoca%2Fgreg-rusedski.jpg&cred=Greg+Rusedski+%C2%B7+Alexisrael+%2F+Wikimedia+Commons+%28Public+domain%29` (1x1)
 
 ```
-21 palle break annullate su 27 affrontate.
+Due settimane prima, al Queen's, Greg Rusedski cade e si fa male alla caviglia. A Wimbledon è la testa di serie numero 4 e decide di giocare lo stesso.
 
-Jeff Tarango contro Sandor Noszaly, Wimbledon 1995, primo turno: 6-4 3-6 4-6 6-4 6-2.
-Ha perso il servizio 6 volte su 27 occasioni concesse. La partita, però, l'ha vinta lui.
+Primo turno contro Mark Draper, australiano, numero 238, dalle qualificazioni. Rusedski vince il primo set, poi comincia a zoppicare. Sul 4-6 6-2 5-4 per Draper si ritira.
 
-La partita sul sito: link in bio → stopvolley.it/partite/jeff-tarango-vs-sandor-noszaly-wimbledon-1995-r128
+Il suo allenatore, Tony Pickard, contrario a quella scelta, lascia l'incarico.
 
-Ve lo ricordavate? Ditecelo nei commenti.
+La scheda della partita: link in bio → stopvolley.it/partite/mark-draper-vs-greg-rusedski-wimbledon-1998-r128
+
+Giocare infortunati: coraggio o errore?
+
+Foto: Greg Rusedski · Alexisrael / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #Wimbledon #TennisStats #GrandSlam
 ```
@@ -2673,37 +2928,41 @@ Ve lo ricordavate? Ditecelo nei commenti.
 **Facebook** (link cliccabile):
 
 ```
-21 palle break annullate su 27 affrontate.
+Due settimane prima, al Queen's, Greg Rusedski cade e si fa male alla caviglia. A Wimbledon è la testa di serie numero 4 e decide di giocare lo stesso.
 
-Jeff Tarango contro Sandor Noszaly, Wimbledon 1995, primo turno: 6-4 3-6 4-6 6-4 6-2.
-Ha perso il servizio 6 volte su 27 occasioni concesse. La partita, però, l'ha vinta lui.
+Primo turno contro Mark Draper, australiano, numero 238, dalle qualificazioni. Rusedski vince il primo set, poi comincia a zoppicare. Sul 4-6 6-2 5-4 per Draper si ritira.
 
-La partita sul sito: https://stopvolley.it/partite/jeff-tarango-vs-sandor-noszaly-wimbledon-1995-r128?utm_source=facebook&utm_medium=social&utm_campaign=2027-08-10
+Il suo allenatore, Tony Pickard, contrario a quella scelta, lascia l'incarico.
 
-Ve lo ricordavate? Ditecelo nei commenti.
+La scheda della partita: https://stopvolley.it/partite/mark-draper-vs-greg-rusedski-wimbledon-1998-r128?utm_source=facebook&utm_medium=social&utm_campaign=2027-08-10
+
+Giocare infortunati: coraggio o errore?
+
+Foto: Greg Rusedski · Alexisrael / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #Wimbledon #TennisStats #GrandSlam
 ```
 
-**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/jeff-tarango-vs-sandor-noszaly-wimbledon-1995-r128?utm_source=instagram&utm_medium=bio&utm_campaign=2027-08-10
+**Link in bio** (Instagram, da mettere in cima quel giorno): https://stopvolley.it/partite/mark-draper-vs-greg-rusedski-wimbledon-1998-r128?utm_source=instagram&utm_medium=bio&utm_campaign=2027-08-10
 
-**Storia**: Quiz «Indovinate il numero» (risposta: 21). Poi la card con adesivo link → https://stopvolley.it/partite/jeff-tarango-vs-sandor-noszaly-wimbledon-1995-r128?utm_source=instagram&utm_medium=story&utm_campaign=2027-08-10
+**Storia**: Quiz «Indovinate il numero» (risposta: n.238). Poi la card con adesivo link → https://stopvolley.it/partite/mark-draper-vs-greg-rusedski-wimbledon-1998-r128?utm_source=instagram&utm_medium=story&utm_campaign=2027-08-10
 
 ### 2027-08-15 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=erba+%C2%B7+2h29&winner=Pete+Sampras&loser=Boris+Becker&score=6-7%285%29+6-2+6-4+6-2&tourn=Wimbledon&year=1995&round=finale&foto=%2Ffoto-epoca%2Fpete-sampras.jpg&cred=James+Phelps+from+USA+%2F+Wikimedia+Commons+%28CC+BY+2.0%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=erba+%C2%B7+2h29&winner=Pete+Sampras&loser=Boris+Becker&score=6-7%285%29+6-2+6-4+6-2&tourn=Wimbledon&year=1995&round=finale&foto=%2Ffoto-epoca%2Fpete-sampras.jpg&cred=Pete+Sampras+%C2%B7+James+Phelps+from+USA+%2F+Wikimedia+Commons+%28CC+BY+2.0%29` (4x5)
 
 ```
-Wimbledon 1995, finale.
+Becker vince il primo set al tie-break. Poi Sampras non gli dà più niente: 6-2 6-4 6-2.
 
-Pete Sampras batte Boris Becker 6-7(5) 6-2 6-4 6-2 in 2h29.
-Sul sito la scheda completa: le statistiche della partita e il video.
+Il terzo Wimbledon di fila per Pete Sampras.
 
-Link in bio → stopvolley.it/partite/pete-sampras-vs-boris-becker-wimbledon-1995-f
+Per Becker era la settima finale a Wimbledon. Non ne giocherà altre.
+
+Scheda e video: link in bio → stopvolley.it/partite/pete-sampras-vs-boris-becker-wimbledon-1995-f
 
 L'avete vista in diretta? Con chi, e dove?
 
-Foto: James Phelps from USA / Wikimedia Commons (CC BY 2.0).
+Foto: Pete Sampras · James Phelps from USA / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #Wimbledon #ClassicTennis #GrandSlam
 ```
@@ -2711,16 +2970,17 @@ Foto: James Phelps from USA / Wikimedia Commons (CC BY 2.0).
 **Facebook** (link cliccabile):
 
 ```
-Wimbledon 1995, finale.
+Becker vince il primo set al tie-break. Poi Sampras non gli dà più niente: 6-2 6-4 6-2.
 
-Pete Sampras batte Boris Becker 6-7(5) 6-2 6-4 6-2 in 2h29.
-Sul sito la scheda completa: le statistiche della partita e il video.
+Il terzo Wimbledon di fila per Pete Sampras.
 
-https://stopvolley.it/partite/pete-sampras-vs-boris-becker-wimbledon-1995-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-08-15
+Per Becker era la settima finale a Wimbledon. Non ne giocherà altre.
+
+Scheda e video: https://stopvolley.it/partite/pete-sampras-vs-boris-becker-wimbledon-1995-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-08-15
 
 L'avete vista in diretta? Con chi, e dove?
 
-Foto: James Phelps from USA / Wikimedia Commons (CC BY 2.0).
+Foto: Pete Sampras · James Phelps from USA / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #Wimbledon #ClassicTennis #GrandSlam
 ```
@@ -2735,17 +2995,20 @@ Foto: James Phelps from USA / Wikimedia Commons (CC BY 2.0).
 
 ### 2027-08-17 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=49&h=ace.+E+ha+perso.&s=Richard+Krajicek+%E2%80%94+US+Open+1999%2C+quarti` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=49&h=ace.+Record.+E+ha+perso.&s=Richard+Krajicek+%E2%80%94+US+Open+1999%2C+quarti&foto=%2Fplayers%2Frichard-krajicek.jpg&cred=Richard+Krajicek+%C2%B7+Andrew+Campbell+%2F+Wikimedia+Commons+%28CC+BY+2.0%29` (1x1)
 
 ```
-49 ace non sono bastati.
+Quarti di finale degli US Open 1999. Richard Krajicek serve 49 ace a Kafelnikov.
 
-Richard Krajicek li serve agli US Open 1999, quarti. Vince Yevgeny Kafelnikov: 7-6(0) 7-6(4) 3-6 1-6 7-6(5).
-La statistica che nessuno ricorda: il servizio vince i punti, non le partite.
+È il record del torneo. Resisterà diciassette anni, fino ai 61 di Karlović nel 2016.
 
-La partita sul sito: link in bio → stopvolley.it/partite/yevgeny-kafelnikov-vs-richard-krajicek-us-open-1999-qf
+La partita, però, la vince Kafelnikov: 7-6 7-6 3-6 1-6 7-6.
 
-Quale altro numero di quegli anni vi è rimasto in testa?
+Tutti i numeri: link in bio → stopvolley.it/partite/yevgeny-kafelnikov-vs-richard-krajicek-us-open-1999-qf
+
+Gli ace o le risposte: cosa vi faceva alzare dal divano?
+
+Foto: Richard Krajicek · Andrew Campbell / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #USOpen #TennisStats #GrandSlam
 ```
@@ -2753,14 +3016,17 @@ Quale altro numero di quegli anni vi è rimasto in testa?
 **Facebook** (link cliccabile):
 
 ```
-49 ace non sono bastati.
+Quarti di finale degli US Open 1999. Richard Krajicek serve 49 ace a Kafelnikov.
 
-Richard Krajicek li serve agli US Open 1999, quarti. Vince Yevgeny Kafelnikov: 7-6(0) 7-6(4) 3-6 1-6 7-6(5).
-La statistica che nessuno ricorda: il servizio vince i punti, non le partite.
+È il record del torneo. Resisterà diciassette anni, fino ai 61 di Karlović nel 2016.
 
-La partita sul sito: https://stopvolley.it/partite/yevgeny-kafelnikov-vs-richard-krajicek-us-open-1999-qf?utm_source=facebook&utm_medium=social&utm_campaign=2027-08-17
+La partita, però, la vince Kafelnikov: 7-6 7-6 3-6 1-6 7-6.
 
-Quale altro numero di quegli anni vi è rimasto in testa?
+Tutti i numeri: https://stopvolley.it/partite/yevgeny-kafelnikov-vs-richard-krajicek-us-open-1999-qf?utm_source=facebook&utm_medium=social&utm_campaign=2027-08-17
+
+Gli ace o le risposte: cosa vi faceva alzare dal divano?
+
+Foto: Richard Krajicek · Andrew Campbell / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #USOpen #TennisStats #GrandSlam
 ```
@@ -2771,19 +3037,20 @@ Quale altro numero di quegli anni vi è rimasto in testa?
 
 ### 2027-08-22 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento&winner=Ivan+Lendl&loser=Mats+Wilander&score=6-7+6-0+7-6+6-4&tourn=US+Open&year=1987&round=finale&foto=%2Ffoto-epoca%2Fivan-lendl.jpg&cred=Mauritz+Antin+%2F+Wikimedia+Commons+%28CC+BY+4.0%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento&winner=Ivan+Lendl&loser=Mats+Wilander&score=6-7+6-0+7-6+6-4&tourn=US+Open&year=1987&round=finale&foto=%2Ffoto-epoca%2Fivan-lendl.jpg&cred=Ivan+Lendl+%C2%B7+Mauritz+Antin+%2F+Wikimedia+Commons+%28CC+BY+4.0%29` (4x5)
 
 ```
-US Open 1987, finale.
+La finale più lunga degli US Open fino ad allora: 4 ore e 47 minuti.
 
-Ivan Lendl batte Mats Wilander 6-7 6-0 7-6 6-4.
-Sul sito la scheda completa e il video della partita.
+Lendl perde il primo set al tie-break, poi 6-0 7-6 6-4. Il terzo US Open di fila.
 
-Link in bio → stopvolley.it/partite/ivan-lendl-vs-mats-wilander-us-open-1987-f
+Un anno dopo, nella stessa finale, toccherà a Wilander.
 
-Per chi tifavate, quel giorno?
+Per rivederla: link in bio → stopvolley.it/partite/ivan-lendl-vs-mats-wilander-us-open-1987-f
 
-Foto: Mauritz Antin / Wikimedia Commons (CC BY 4.0).
+Lendl: freddo o semplicemente perfetto?
+
+Foto: Ivan Lendl · Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #USOpen #ClassicTennis #GrandSlam
 ```
@@ -2791,16 +3058,17 @@ Foto: Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 **Facebook** (link cliccabile):
 
 ```
-US Open 1987, finale.
+La finale più lunga degli US Open fino ad allora: 4 ore e 47 minuti.
 
-Ivan Lendl batte Mats Wilander 6-7 6-0 7-6 6-4.
-Sul sito la scheda completa e il video della partita.
+Lendl perde il primo set al tie-break, poi 6-0 7-6 6-4. Il terzo US Open di fila.
 
-https://stopvolley.it/partite/ivan-lendl-vs-mats-wilander-us-open-1987-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-08-22
+Un anno dopo, nella stessa finale, toccherà a Wilander.
 
-Per chi tifavate, quel giorno?
+Per rivederla: https://stopvolley.it/partite/ivan-lendl-vs-mats-wilander-us-open-1987-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-08-22
 
-Foto: Mauritz Antin / Wikimedia Commons (CC BY 4.0).
+Lendl: freddo o semplicemente perfetto?
+
+Foto: Ivan Lendl · Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #USOpen #ClassicTennis #GrandSlam
 ```
@@ -2815,18 +3083,20 @@ Foto: Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 
 ### 2027-08-24 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=5h26&h=in+campo%2C+una+partita+sola&s=Stefan+Edberg+b.+Michael+Chang+%E2%80%94+US+Open+1992` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=5h26&h=La+partita+pi%C3%B9+lunga+di+New+York&s=Stefan+Edberg+b.+Michael+Chang+%E2%80%94+US+Open+1992&foto=%2Fplayers%2Fstefan-edberg.jpg&cred=Stefan+Edberg+%C2%B7+Robin+Fritzson+%2F+Wikimedia+Commons+%28CC+BY+3.0%29` (1x1)
 
 ```
-5 ore e 26 minuti.
+Semifinale degli US Open 1992. Stefan Edberg contro Michael Chang, servizio e volée contro chi riprende tutto.
 
-Stefan Edberg batte Michael Chang 6-7(3) 7-5 7-6(3) 5-7 6-4, US Open 1992, semifinale.
+5 ore e 26 minuti, 60 game, due giorni per la pioggia. Per 32 anni è la partita più lunga nella storia del torneo.
 
-È la partita più lunga degli US Open nell'archivio.
+Il giorno dopo Edberg giocava la finale. E la vinceva.
 
-La partita sul sito: link in bio → stopvolley.it/partite/stefan-edberg-vs-michael-chang-us-open-1992-sf
+Il tabellino completo, link in bio → stopvolley.it/partite/stefan-edberg-vs-michael-chang-us-open-1992-sf
 
-Lo sapevate? Taggate chi se lo ricorda.
+Edberg e Chang: due stili opposti. Voi da che parte stavate?
+
+Foto: Stefan Edberg · Robin Fritzson / Wikimedia Commons (CC BY 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #USOpen #TennisStats #GrandSlam
 ```
@@ -2834,15 +3104,17 @@ Lo sapevate? Taggate chi se lo ricorda.
 **Facebook** (link cliccabile):
 
 ```
-5 ore e 26 minuti.
+Semifinale degli US Open 1992. Stefan Edberg contro Michael Chang, servizio e volée contro chi riprende tutto.
 
-Stefan Edberg batte Michael Chang 6-7(3) 7-5 7-6(3) 5-7 6-4, US Open 1992, semifinale.
+5 ore e 26 minuti, 60 game, due giorni per la pioggia. Per 32 anni è la partita più lunga nella storia del torneo.
 
-È la partita più lunga degli US Open nell'archivio.
+Il giorno dopo Edberg giocava la finale. E la vinceva.
 
-La partita sul sito: https://stopvolley.it/partite/stefan-edberg-vs-michael-chang-us-open-1992-sf?utm_source=facebook&utm_medium=social&utm_campaign=2027-08-24
+Il tabellino completo, https://stopvolley.it/partite/stefan-edberg-vs-michael-chang-us-open-1992-sf?utm_source=facebook&utm_medium=social&utm_campaign=2027-08-24
 
-Lo sapevate? Taggate chi se lo ricorda.
+Edberg e Chang: due stili opposti. Voi da che parte stavate?
+
+Foto: Stefan Edberg · Robin Fritzson / Wikimedia Commons (CC BY 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #USOpen #TennisStats #GrandSlam
 ```
@@ -2853,17 +3125,20 @@ Lo sapevate? Taggate chi se lo ricorda.
 
 ### 2027-08-29 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento&winner=Andre+Agassi&loser=Michael+Stich&score=6-1+7-6%285%29+7-5&tourn=US+Open&year=1994&round=finale` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento&winner=Andre+Agassi&loser=Michael+Stich&score=6-1+7-6%285%29+7-5&tourn=US+Open&year=1994&round=finale&foto=%2Ffoto-epoca%2Fandre-agassi.jpg&cred=Andre+Agassi+%C2%B7+H%C3%A9ctor+Maffuche+%2F+Wikimedia+Commons+%28Public+domain%29` (4x5)
 
 ```
-US Open 1994, finale.
+Andre Agassi agli US Open 1994 non è testa di serie. È numero 20 del mondo, reduce da un'operazione al polso.
 
-Andre Agassi batte Michael Stich 6-1 7-6(5) 7-5.
-Sul sito la scheda completa: le statistiche della partita e il video.
+In finale batte Michael Stich: 6-1 7-6 7-5.
 
-Link in bio → stopvolley.it/partite/andre-agassi-vs-michael-stich-us-open-1994-f
+Il primo giocatore senza testa di serie a vincere gli US Open in era Open.
 
-Qual è la prima immagine che vi torna in mente di questa partita?
+Il video è sul sito, link in bio → stopvolley.it/partite/andre-agassi-vs-michael-stich-us-open-1994-f
+
+Agassi 1994: il suo anno più bello?
+
+Foto: Andre Agassi · Héctor Maffuche / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #USOpen #ClassicTennis #GrandSlam
 ```
@@ -2871,14 +3146,17 @@ Qual è la prima immagine che vi torna in mente di questa partita?
 **Facebook** (link cliccabile):
 
 ```
-US Open 1994, finale.
+Andre Agassi agli US Open 1994 non è testa di serie. È numero 20 del mondo, reduce da un'operazione al polso.
 
-Andre Agassi batte Michael Stich 6-1 7-6(5) 7-5.
-Sul sito la scheda completa: le statistiche della partita e il video.
+In finale batte Michael Stich: 6-1 7-6 7-5.
 
-https://stopvolley.it/partite/andre-agassi-vs-michael-stich-us-open-1994-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-08-29
+Il primo giocatore senza testa di serie a vincere gli US Open in era Open.
 
-Qual è la prima immagine che vi torna in mente di questa partita?
+Il video è sul sito, https://stopvolley.it/partite/andre-agassi-vs-michael-stich-us-open-1994-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-08-29
+
+Agassi 1994: il suo anno più bello?
+
+Foto: Andre Agassi · Héctor Maffuche / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #USOpen #ClassicTennis #GrandSlam
 ```
@@ -2893,17 +3171,20 @@ Qual è la prima immagine che vi torna in mente di questa partita?
 
 ### 2027-08-31 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=n.155&h=batte+il+numero+4+del+mondo&s=Bernd+Karbacher+%E2%80%94+US+Open+1998%2C+primo+turno` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=n.155&h=Korda%2C+ancora+al+primo+turno&s=Bernd+Karbacher+%E2%80%94+US+Open+1998%2C+primo+turno&foto=%2Fplayers%2Fpetr-korda.jpg&cred=Petr+Korda+%C2%B7+Hameltion+%2F+Wikimedia+Commons+%28CC+BY-SA+4.0%29` (1x1)
 
 ```
-Numero 155 del mondo contro numero 4.
+Ricordate Zabaleta che a Parigi aveva eliminato Korda al primo turno? A New York succede di nuovo.
 
-US Open 1998, primo turno: Bernd Karbacher batte Petr Korda 2-6 6-3 6-2 6-1.
-151 posizioni di classifica saltate in un pomeriggio.
+Bernd Karbacher, tedesco, numero 155 del mondo, uscito dalle qualificazioni. Perde il primo set 2-6, poi 6-3 6-2 6-1.
 
-La partita sul sito: link in bio → stopvolley.it/partite/bernd-karbacher-vs-petr-korda-us-open-1998-r128
+Korda era il campione degli Australian Open. Due Slam di fila fuori al primo turno con un qualificato.
 
-Ve lo ricordavate? Ditecelo nei commenti.
+La scheda della partita: link in bio → stopvolley.it/partite/bernd-karbacher-vs-petr-korda-us-open-1998-r128
+
+Il campione più sfortunato di quegli anni?
+
+Foto: Petr Korda · Hameltion / Wikimedia Commons (CC BY-SA 4.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #USOpen #TennisStats #GrandSlam
 ```
@@ -2911,14 +3192,17 @@ Ve lo ricordavate? Ditecelo nei commenti.
 **Facebook** (link cliccabile):
 
 ```
-Numero 155 del mondo contro numero 4.
+Ricordate Zabaleta che a Parigi aveva eliminato Korda al primo turno? A New York succede di nuovo.
 
-US Open 1998, primo turno: Bernd Karbacher batte Petr Korda 2-6 6-3 6-2 6-1.
-151 posizioni di classifica saltate in un pomeriggio.
+Bernd Karbacher, tedesco, numero 155 del mondo, uscito dalle qualificazioni. Perde il primo set 2-6, poi 6-3 6-2 6-1.
 
-La partita sul sito: https://stopvolley.it/partite/bernd-karbacher-vs-petr-korda-us-open-1998-r128?utm_source=facebook&utm_medium=social&utm_campaign=2027-08-31
+Korda era il campione degli Australian Open. Due Slam di fila fuori al primo turno con un qualificato.
 
-Ve lo ricordavate? Ditecelo nei commenti.
+La scheda della partita: https://stopvolley.it/partite/bernd-karbacher-vs-petr-korda-us-open-1998-r128?utm_source=facebook&utm_medium=social&utm_campaign=2027-08-31
+
+Il campione più sfortunato di quegli anni?
+
+Foto: Petr Korda · Hameltion / Wikimedia Commons (CC BY-SA 4.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #USOpen #TennisStats #GrandSlam
 ```
@@ -2929,17 +3213,20 @@ Ve lo ricordavate? Ditecelo nei commenti.
 
 ### 2027-09-05 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento+%C2%B7+1h54&winner=Lleyton+Hewitt&loser=Pete+Sampras&score=7-6%284%29+6-1+6-1&tourn=US+Open&year=2001&round=finale` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento+%C2%B7+1h54&winner=Lleyton+Hewitt&loser=Pete+Sampras&score=7-6%284%29+6-1+6-1&tourn=US+Open&year=2001&round=finale&foto=%2Fplayers%2Flleyton-hewitt.jpg&cred=Lleyton+Hewitt+%C2%B7+si.robi+%2F+Wikimedia+Commons+%28CC+BY-SA+2.0%29` (4x5)
 
 ```
-US Open 2001, finale.
+Per arrivare in finale Sampras ha battuto Rafter, Agassi in una notte di quattro tie-break, e Safin.
 
-Lleyton Hewitt batte Pete Sampras 7-6(4) 6-1 6-1 in 1h54.
-Sul sito la scheda completa: le statistiche della partita e il video.
+In finale c'è Lleyton Hewitt, 20 anni. 7-6 6-1 6-1, un'ora e 54 minuti.
 
-Link in bio → stopvolley.it/partite/lleyton-hewitt-vs-pete-sampras-us-open-2001-f
+Il primo Slam di Hewitt. Sampras si prenderà la rivincita un anno dopo, sullo stesso campo, con l'ultimo titolo della carriera.
+
+Scheda e video: link in bio → stopvolley.it/partite/lleyton-hewitt-vs-pete-sampras-us-open-2001-f
 
 Dove eravate quel giorno? Raccontatecelo nei commenti.
+
+Foto: Lleyton Hewitt · si.robi / Wikimedia Commons (CC BY-SA 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis00s #USOpen #ClassicTennis #GrandSlam
 ```
@@ -2947,14 +3234,17 @@ Dove eravate quel giorno? Raccontatecelo nei commenti.
 **Facebook** (link cliccabile):
 
 ```
-US Open 2001, finale.
+Per arrivare in finale Sampras ha battuto Rafter, Agassi in una notte di quattro tie-break, e Safin.
 
-Lleyton Hewitt batte Pete Sampras 7-6(4) 6-1 6-1 in 1h54.
-Sul sito la scheda completa: le statistiche della partita e il video.
+In finale c'è Lleyton Hewitt, 20 anni. 7-6 6-1 6-1, un'ora e 54 minuti.
 
-https://stopvolley.it/partite/lleyton-hewitt-vs-pete-sampras-us-open-2001-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-09-05
+Il primo Slam di Hewitt. Sampras si prenderà la rivincita un anno dopo, sullo stesso campo, con l'ultimo titolo della carriera.
+
+Scheda e video: https://stopvolley.it/partite/lleyton-hewitt-vs-pete-sampras-us-open-2001-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-09-05
 
 Dove eravate quel giorno? Raccontatecelo nei commenti.
+
+Foto: Lleyton Hewitt · si.robi / Wikimedia Commons (CC BY-SA 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis00s #USOpen #ClassicTennis #GrandSlam
 ```
@@ -2969,17 +3259,20 @@ Dove eravate quel giorno? Raccontatecelo nei commenti.
 
 ### 2027-09-07 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=38&h=ace+in+una+sola+partita&s=Wayne+Arthurs+%E2%80%94+US+Open+1999%2C+primo+turno` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=38&h=ace.+Tie-break+al+quinto.&s=Wayne+Arthurs+%E2%80%94+US+Open+1999%2C+primo+turno&foto=%2Fplayers%2Fwayne-arthurs.jpg&cred=Wayne+Arthurs+%C2%B7+thomasrdotorg+%2F+Wikimedia+Commons+%28CC+BY+2.0%29` (1x1)
 
 ```
-38 ace. In una partita sola.
+Wayne Arthurs, mancino australiano, è uno dei servizi più difficili da leggere del circuito.
 
-Wayne Arthurs contro Alex Corretja, US Open 1999, primo turno. Finita 6-3 6-4 1-6 4-6 7-6(6).
-Nessuna partita degli US Open dell'archivio ne conta di più (statistiche di servizio registrate dal 1991 al 2002).
+Primo turno contro Àlex Corretja, testa di serie numero 13. Due set avanti, due set pari, poi il tie-break del quinto: 8-6 per Arthurs.
 
-La partita sul sito: link in bio → stopvolley.it/partite/wayne-arthurs-vs-alex-corretja-us-open-1999-r128
+Nel nostro archivio nessuna partita degli US Open conta più ace dei suoi 38.
 
-Quale altro numero di quegli anni vi è rimasto in testa?
+Tutti i numeri: link in bio → stopvolley.it/partite/wayne-arthurs-vs-alex-corretja-us-open-1999-r128
+
+Il tie-break al quinto set: emozione o lotteria?
+
+Foto: Wayne Arthurs · thomasrdotorg / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #USOpen #TennisStats #GrandSlam
 ```
@@ -2987,14 +3280,17 @@ Quale altro numero di quegli anni vi è rimasto in testa?
 **Facebook** (link cliccabile):
 
 ```
-38 ace. In una partita sola.
+Wayne Arthurs, mancino australiano, è uno dei servizi più difficili da leggere del circuito.
 
-Wayne Arthurs contro Alex Corretja, US Open 1999, primo turno. Finita 6-3 6-4 1-6 4-6 7-6(6).
-Nessuna partita degli US Open dell'archivio ne conta di più (statistiche di servizio registrate dal 1991 al 2002).
+Primo turno contro Àlex Corretja, testa di serie numero 13. Due set avanti, due set pari, poi il tie-break del quinto: 8-6 per Arthurs.
 
-La partita sul sito: https://stopvolley.it/partite/wayne-arthurs-vs-alex-corretja-us-open-1999-r128?utm_source=facebook&utm_medium=social&utm_campaign=2027-09-07
+Nel nostro archivio nessuna partita degli US Open conta più ace dei suoi 38.
 
-Quale altro numero di quegli anni vi è rimasto in testa?
+Tutti i numeri: https://stopvolley.it/partite/wayne-arthurs-vs-alex-corretja-us-open-1999-r128?utm_source=facebook&utm_medium=social&utm_campaign=2027-09-07
+
+Il tie-break al quinto set: emozione o lotteria?
+
+Foto: Wayne Arthurs · thomasrdotorg / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #USOpen #TennisStats #GrandSlam
 ```
@@ -3005,19 +3301,20 @@ Quale altro numero di quegli anni vi è rimasto in testa?
 
 ### 2027-09-12 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento&winner=John+McEnroe&loser=Ivan+Lendl&score=6-3+6-4+6-1&tourn=US+Open&year=1984&round=finale&foto=%2Ffoto-epoca%2Fjohn-mcenroe.jpg&cred=Rob+Croes+for+Anefo+%2F+Wikimedia+Commons+%28CC0%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento&winner=John+McEnroe&loser=Ivan+Lendl&score=6-3+6-4+6-1&tourn=US+Open&year=1984&round=finale&foto=%2Ffoto-epoca%2Fjohn-mcenroe.jpg&cred=John+McEnroe+%C2%B7+Rob+Croes+for+Anefo+%2F+Wikimedia+Commons+%28CC0%29` (4x5)
 
 ```
-US Open 1984, finale.
+Il giorno prima era stato il «Super Saturday»: semifinali maschili e finale femminile, tutte lunghissime. McEnroe aveva battuto Connors al quinto set.
 
-John McEnroe batte Ivan Lendl 6-3 6-4 6-1.
-Sul sito la scheda completa e il video della partita.
+In finale non lascia spazio a Lendl: 6-3 6-4 6-1.
 
-Link in bio → stopvolley.it/partite/john-mcenroe-vs-ivan-lendl-us-open-1984-f
+Il quarto US Open di John McEnroe. L'ultimo Slam della sua carriera.
 
-L'avete vista in diretta? Con chi, e dove?
+Per rivederla: link in bio → stopvolley.it/partite/john-mcenroe-vs-ivan-lendl-us-open-1984-f
 
-Foto: Rob Croes for Anefo / Wikimedia Commons (CC0).
+McEnroe 1984: il tennis più bello mai visto?
+
+Foto: John McEnroe · Rob Croes for Anefo / Wikimedia Commons (CC0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #USOpen #ClassicTennis #GrandSlam
 ```
@@ -3025,16 +3322,17 @@ Foto: Rob Croes for Anefo / Wikimedia Commons (CC0).
 **Facebook** (link cliccabile):
 
 ```
-US Open 1984, finale.
+Il giorno prima era stato il «Super Saturday»: semifinali maschili e finale femminile, tutte lunghissime. McEnroe aveva battuto Connors al quinto set.
 
-John McEnroe batte Ivan Lendl 6-3 6-4 6-1.
-Sul sito la scheda completa e il video della partita.
+In finale non lascia spazio a Lendl: 6-3 6-4 6-1.
 
-https://stopvolley.it/partite/john-mcenroe-vs-ivan-lendl-us-open-1984-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-09-12
+Il quarto US Open di John McEnroe. L'ultimo Slam della sua carriera.
 
-L'avete vista in diretta? Con chi, e dove?
+Per rivederla: https://stopvolley.it/partite/john-mcenroe-vs-ivan-lendl-us-open-1984-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-09-12
 
-Foto: Rob Croes for Anefo / Wikimedia Commons (CC0).
+McEnroe 1984: il tennis più bello mai visto?
+
+Foto: John McEnroe · Rob Croes for Anefo / Wikimedia Commons (CC0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #USOpen #ClassicTennis #GrandSlam
 ```
@@ -3049,17 +3347,20 @@ Foto: Rob Croes for Anefo / Wikimedia Commons (CC0).
 
 ### 2027-09-14 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=36&h=ace.+E+ha+perso.&s=Richard+Krajicek+%E2%80%94+US+Open+1995%2C+terzo+turno` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=36&h=ace+e+tre+tie-break&s=Richard+Krajicek+%E2%80%94+US+Open+1995%2C+terzo+turno&foto=%2Fplayers%2Frichard-krajicek.jpg&cred=Richard+Krajicek+%C2%B7+Andrew+Campbell+%2F+Wikimedia+Commons+%28CC+BY+2.0%29` (1x1)
 
 ```
-36 ace non sono bastati.
+Terzo turno degli US Open 1995. Richard Krajicek contro l'australiano Michael Tebbutt.
 
-Richard Krajicek li serve agli US Open 1995, terzo turno. Vince Michael Tebbutt: 6-3 3-6 6-7(5) 7-6(4) 7-6(4).
-La statistica che nessuno ricorda: il servizio vince i punti, non le partite.
+Krajicek serve 36 ace. Ci sono tre tie-break, e due li vince Tebbutt, compreso quello del quinto set.
 
-La partita sul sito: link in bio → stopvolley.it/partite/michael-tebbutt-vs-richard-krajicek-us-open-1995-r32
+Un anno dopo Krajicek vincerà Wimbledon. Tebbutt resterà questa partita.
 
-Lo sapevate? Taggate chi se lo ricorda.
+Il tabellino completo, link in bio → stopvolley.it/partite/michael-tebbutt-vs-richard-krajicek-us-open-1995-r32
+
+Vi ricordate un giocatore che ha avuto la sua partita della vita?
+
+Foto: Richard Krajicek · Andrew Campbell / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #USOpen #TennisStats #GrandSlam
 ```
@@ -3067,14 +3368,17 @@ Lo sapevate? Taggate chi se lo ricorda.
 **Facebook** (link cliccabile):
 
 ```
-36 ace non sono bastati.
+Terzo turno degli US Open 1995. Richard Krajicek contro l'australiano Michael Tebbutt.
 
-Richard Krajicek li serve agli US Open 1995, terzo turno. Vince Michael Tebbutt: 6-3 3-6 6-7(5) 7-6(4) 7-6(4).
-La statistica che nessuno ricorda: il servizio vince i punti, non le partite.
+Krajicek serve 36 ace. Ci sono tre tie-break, e due li vince Tebbutt, compreso quello del quinto set.
 
-La partita sul sito: https://stopvolley.it/partite/michael-tebbutt-vs-richard-krajicek-us-open-1995-r32?utm_source=facebook&utm_medium=social&utm_campaign=2027-09-14
+Un anno dopo Krajicek vincerà Wimbledon. Tebbutt resterà questa partita.
 
-Lo sapevate? Taggate chi se lo ricorda.
+Il tabellino completo, https://stopvolley.it/partite/michael-tebbutt-vs-richard-krajicek-us-open-1995-r32?utm_source=facebook&utm_medium=social&utm_campaign=2027-09-14
+
+Vi ricordate un giocatore che ha avuto la sua partita della vita?
+
+Foto: Richard Krajicek · Andrew Campbell / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #USOpen #TennisStats #GrandSlam
 ```
@@ -3085,17 +3389,20 @@ Lo sapevate? Taggate chi se lo ricorda.
 
 ### 2027-09-19 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento+%C2%B7+2h04&winner=Stefan+Edberg&loser=Jim+Courier&score=6-2+6-4+6-0&tourn=US+Open&year=1991&round=finale` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento+%C2%B7+2h04&winner=Stefan+Edberg&loser=Jim+Courier&score=6-2+6-4+6-0&tourn=US+Open&year=1991&round=finale&foto=%2Fplayers%2Fstefan-edberg.jpg&cred=Stefan+Edberg+%C2%B7+Robin+Fritzson+%2F+Wikimedia+Commons+%28CC+BY+3.0%29` (4x5)
 
 ```
-US Open 1991, finale.
+Courier aveva appena vinto il Roland Garros. Edberg lo travolge: 6-2 6-4 6-0, in poco più di due ore.
 
-Stefan Edberg batte Jim Courier 6-2 6-4 6-0 in 2h04.
-Sul sito la scheda completa: le statistiche della partita e il video.
+Uno dei pochi momenti in cui serve e volée sembra non avere difese.
 
-Link in bio → stopvolley.it/partite/stefan-edberg-vs-jim-courier-us-open-1991-f
+Il primo US Open di Stefan Edberg. L'anno dopo lo vincerà ancora.
+
+Il video è sul sito, link in bio → stopvolley.it/partite/stefan-edberg-vs-jim-courier-us-open-1991-f
 
 Per chi tifavate, quel giorno?
+
+Foto: Stefan Edberg · Robin Fritzson / Wikimedia Commons (CC BY 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #USOpen #ClassicTennis #GrandSlam
 ```
@@ -3103,14 +3410,17 @@ Per chi tifavate, quel giorno?
 **Facebook** (link cliccabile):
 
 ```
-US Open 1991, finale.
+Courier aveva appena vinto il Roland Garros. Edberg lo travolge: 6-2 6-4 6-0, in poco più di due ore.
 
-Stefan Edberg batte Jim Courier 6-2 6-4 6-0 in 2h04.
-Sul sito la scheda completa: le statistiche della partita e il video.
+Uno dei pochi momenti in cui serve e volée sembra non avere difese.
 
-https://stopvolley.it/partite/stefan-edberg-vs-jim-courier-us-open-1991-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-09-19
+Il primo US Open di Stefan Edberg. L'anno dopo lo vincerà ancora.
+
+Il video è sul sito, https://stopvolley.it/partite/stefan-edberg-vs-jim-courier-us-open-1991-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-09-19
 
 Per chi tifavate, quel giorno?
+
+Foto: Stefan Edberg · Robin Fritzson / Wikimedia Commons (CC BY 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #USOpen #ClassicTennis #GrandSlam
 ```
@@ -3125,18 +3435,20 @@ Per chi tifavate, quel giorno?
 
 ### 2027-09-21 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=5h01&h=in+campo%2C+una+partita+sola&s=Ivan+Lendl+b.+Boris+Becker+%E2%80%94+US+Open+1992&foto=%2Ffoto-epoca%2Fivan-lendl.jpg&cred=Mauritz+Antin+%2F+Wikimedia+Commons+%28CC+BY+4.0%29` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=5h01&h=Lendl%E2%80%93Becker%2C+l%27ultima+volta&s=Ivan+Lendl+b.+Boris+Becker+%E2%80%94+US+Open+1992&foto=%2Ffoto-epoca%2Fivan-lendl.jpg&cred=Ivan+Lendl+%C2%B7+Mauritz+Antin+%2F+Wikimedia+Commons+%28CC+BY+4.0%29` (1x1)
 
 ```
-5 ore e 1 minuti.
+L'ultima sfida Slam tra Ivan Lendl e Boris Becker: ottavi degli US Open 1992.
 
-Ivan Lendl batte Boris Becker 6-7(4) 6-2 6-7(4) 6-3 6-4, US Open 1992, ottavi.
+Due tie-break per Becker, due set per Lendl, poi il quinto: 6-4 Lendl.
 
-La partita sul sito: link in bio → stopvolley.it/partite/ivan-lendl-vs-boris-becker-us-open-1992-r16
+5 ore e un minuto, record del torneo. È durato pochi giorni: in semifinale Edberg e Chang sono andati oltre.
 
-Ve lo ricordavate? Ditecelo nei commenti.
+La scheda della partita: link in bio → stopvolley.it/partite/ivan-lendl-vs-boris-becker-us-open-1992-r16
 
-Foto: Mauritz Antin / Wikimedia Commons (CC BY 4.0).
+Lendl–Becker: la rivalità più dura degli anni '80?
+
+Foto: Ivan Lendl · Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #USOpen #TennisStats #GrandSlam
 ```
@@ -3144,15 +3456,17 @@ Foto: Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 **Facebook** (link cliccabile):
 
 ```
-5 ore e 1 minuti.
+L'ultima sfida Slam tra Ivan Lendl e Boris Becker: ottavi degli US Open 1992.
 
-Ivan Lendl batte Boris Becker 6-7(4) 6-2 6-7(4) 6-3 6-4, US Open 1992, ottavi.
+Due tie-break per Becker, due set per Lendl, poi il quinto: 6-4 Lendl.
 
-La partita sul sito: https://stopvolley.it/partite/ivan-lendl-vs-boris-becker-us-open-1992-r16?utm_source=facebook&utm_medium=social&utm_campaign=2027-09-21
+5 ore e un minuto, record del torneo. È durato pochi giorni: in semifinale Edberg e Chang sono andati oltre.
 
-Ve lo ricordavate? Ditecelo nei commenti.
+La scheda della partita: https://stopvolley.it/partite/ivan-lendl-vs-boris-becker-us-open-1992-r16?utm_source=facebook&utm_medium=social&utm_campaign=2027-09-21
 
-Foto: Mauritz Antin / Wikimedia Commons (CC BY 4.0).
+Lendl–Becker: la rivalità più dura degli anni '80?
+
+Foto: Ivan Lendl · Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #USOpen #TennisStats #GrandSlam
 ```
@@ -3163,19 +3477,20 @@ Foto: Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 
 ### 2027-09-26 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento&winner=Pete+Sampras&loser=Andre+Agassi&score=6-4+6-3+6-2&tourn=US+Open&year=1990&round=finale&foto=%2Ffoto-epoca%2Fpete-sampras.jpg&cred=James+Phelps+from+USA+%2F+Wikimedia+Commons+%28CC+BY+2.0%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento&winner=Pete+Sampras&loser=Andre+Agassi&score=6-4+6-3+6-2&tourn=US+Open&year=1990&round=finale&foto=%2Ffoto-epoca%2Fpete-sampras.jpg&cred=Pete+Sampras+%C2%B7+James+Phelps+from+USA+%2F+Wikimedia+Commons+%28CC+BY+2.0%29` (4x5)
 
 ```
-US Open 1990, finale.
+Pete Sampras ha 19 anni e 28 giorni. In finale batte Andre Agassi 6-4 6-3 6-2.
 
-Pete Sampras batte Andre Agassi 6-4 6-3 6-2.
-Sul sito la scheda completa e il video della partita.
+Il più giovane vincitore nella storia degli US Open.
 
-Link in bio → stopvolley.it/partite/pete-sampras-vs-andre-agassi-us-open-1990-f
+È la prima finale Slam tra i due. Nei dieci anni dopo ne giocheranno altre quattro.
 
-Qual è la prima immagine che vi torna in mente di questa partita?
+Scheda e video: link in bio → stopvolley.it/partite/pete-sampras-vs-andre-agassi-us-open-1990-f
 
-Foto: James Phelps from USA / Wikimedia Commons (CC BY 2.0).
+Chi l'aveva capito, nel 1990, che Sampras sarebbe diventato Sampras?
+
+Foto: Pete Sampras · James Phelps from USA / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #USOpen #ClassicTennis #GrandSlam
 ```
@@ -3183,16 +3498,17 @@ Foto: James Phelps from USA / Wikimedia Commons (CC BY 2.0).
 **Facebook** (link cliccabile):
 
 ```
-US Open 1990, finale.
+Pete Sampras ha 19 anni e 28 giorni. In finale batte Andre Agassi 6-4 6-3 6-2.
 
-Pete Sampras batte Andre Agassi 6-4 6-3 6-2.
-Sul sito la scheda completa e il video della partita.
+Il più giovane vincitore nella storia degli US Open.
 
-https://stopvolley.it/partite/pete-sampras-vs-andre-agassi-us-open-1990-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-09-26
+È la prima finale Slam tra i due. Nei dieci anni dopo ne giocheranno altre quattro.
 
-Qual è la prima immagine che vi torna in mente di questa partita?
+Scheda e video: https://stopvolley.it/partite/pete-sampras-vs-andre-agassi-us-open-1990-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-09-26
 
-Foto: James Phelps from USA / Wikimedia Commons (CC BY 2.0).
+Chi l'aveva capito, nel 1990, che Sampras sarebbe diventato Sampras?
+
+Foto: Pete Sampras · James Phelps from USA / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #USOpen #ClassicTennis #GrandSlam
 ```
@@ -3207,17 +3523,20 @@ Foto: James Phelps from USA / Wikimedia Commons (CC BY 2.0).
 
 ### 2027-09-28 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=n.115&h=batte+il+numero+4+del+mondo&s=Paul+Haarhuis+%E2%80%94+US+Open+1989%2C+secondo+turno` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=n.115&h=con+le+scarpe+consumate&s=Paul+Haarhuis+%E2%80%94+US+Open+1989%2C+secondo+turno&foto=%2Ffoto-epoca%2Fjohn-mcenroe.jpg&cred=John+McEnroe+%C2%B7+Rob+Croes+for+Anefo+%2F+Wikimedia+Commons+%28CC0%29` (1x1)
 
 ```
-Numero 115 del mondo contro numero 4.
+Paul Haarhuis, olandese, numero 115 del mondo, uscito dalle qualificazioni. Gioca con un paio di scarpe vecchie e consumate.
 
-US Open 1989, secondo turno: Paul Haarhuis batte John McEnroe 6-4 4-6 6-3 7-5.
-111 posizioni di classifica saltate in un pomeriggio.
+Dall'altra parte John McEnroe, quattro volte campione a New York, testa di serie numero 4. 6-4 4-6 6-3 7-5 per Haarhuis.
 
-La partita sul sito: link in bio → stopvolley.it/partite/paul-haarhuis-vs-john-mcenroe-us-open-1989-r64
+Arriverà fino agli ottavi. Poi diventerà uno dei migliori doppisti del mondo.
 
-Quale altro numero di quegli anni vi è rimasto in testa?
+Tutti i numeri: link in bio → stopvolley.it/partite/paul-haarhuis-vs-john-mcenroe-us-open-1989-r64
+
+Qual è stata la vostra prima partita vista allo stadio?
+
+Foto: John McEnroe · Rob Croes for Anefo / Wikimedia Commons (CC0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #USOpen #TennisStats #GrandSlam
 ```
@@ -3225,14 +3544,17 @@ Quale altro numero di quegli anni vi è rimasto in testa?
 **Facebook** (link cliccabile):
 
 ```
-Numero 115 del mondo contro numero 4.
+Paul Haarhuis, olandese, numero 115 del mondo, uscito dalle qualificazioni. Gioca con un paio di scarpe vecchie e consumate.
 
-US Open 1989, secondo turno: Paul Haarhuis batte John McEnroe 6-4 4-6 6-3 7-5.
-111 posizioni di classifica saltate in un pomeriggio.
+Dall'altra parte John McEnroe, quattro volte campione a New York, testa di serie numero 4. 6-4 4-6 6-3 7-5 per Haarhuis.
 
-La partita sul sito: https://stopvolley.it/partite/paul-haarhuis-vs-john-mcenroe-us-open-1989-r64?utm_source=facebook&utm_medium=social&utm_campaign=2027-09-28
+Arriverà fino agli ottavi. Poi diventerà uno dei migliori doppisti del mondo.
 
-Quale altro numero di quegli anni vi è rimasto in testa?
+Tutti i numeri: https://stopvolley.it/partite/paul-haarhuis-vs-john-mcenroe-us-open-1989-r64?utm_source=facebook&utm_medium=social&utm_campaign=2027-09-28
+
+Qual è stata la vostra prima partita vista allo stadio?
+
+Foto: John McEnroe · Rob Croes for Anefo / Wikimedia Commons (CC0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #USOpen #TennisStats #GrandSlam
 ```
@@ -3243,17 +3565,20 @@ Quale altro numero di quegli anni vi è rimasto in testa?
 
 ### 2027-10-03 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento+%C2%B7+2h25&winner=Patrick+Rafter&loser=Greg+Rusedski&score=6-3+6-2+4-6+7-5&tourn=US+Open&year=1997&round=finale` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento+%C2%B7+2h25&winner=Patrick+Rafter&loser=Greg+Rusedski&score=6-3+6-2+4-6+7-5&tourn=US+Open&year=1997&round=finale&foto=%2Fplayers%2Fpatrick-rafter.png&cred=Patrick+Rafter+%C2%B7+Tourism+Victoria+from+Australia+%2F+Wikimedia+Commons+%28CC+BY+2.0%29` (4x5)
 
 ```
-US Open 1997, finale.
+Pat Rafter, australiano, serve e volée e sorriso. Greg Rusedski, il primo britannico in una finale Slam dal 1938.
 
-Patrick Rafter batte Greg Rusedski 6-3 6-2 4-6 7-5 in 2h25.
-Sul sito la scheda completa: le statistiche della partita e il video.
+Rafter vince 6-3 6-2 4-6 7-5. Il suo primo Slam.
 
-Link in bio → stopvolley.it/partite/patrick-rafter-vs-greg-rusedski-us-open-1997-f
+L'anno dopo lo vincerà ancora, contro Philippoussis.
 
-Dove eravate quel giorno? Raccontatecelo nei commenti.
+Per rivederla: link in bio → stopvolley.it/partite/patrick-rafter-vs-greg-rusedski-us-open-1997-f
+
+Rafter: il giocatore più simpatico del circuito?
+
+Foto: Patrick Rafter · Tourism Victoria from Australia / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #USOpen #ClassicTennis #GrandSlam
 ```
@@ -3261,14 +3586,17 @@ Dove eravate quel giorno? Raccontatecelo nei commenti.
 **Facebook** (link cliccabile):
 
 ```
-US Open 1997, finale.
+Pat Rafter, australiano, serve e volée e sorriso. Greg Rusedski, il primo britannico in una finale Slam dal 1938.
 
-Patrick Rafter batte Greg Rusedski 6-3 6-2 4-6 7-5 in 2h25.
-Sul sito la scheda completa: le statistiche della partita e il video.
+Rafter vince 6-3 6-2 4-6 7-5. Il suo primo Slam.
 
-https://stopvolley.it/partite/patrick-rafter-vs-greg-rusedski-us-open-1997-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-10-03
+L'anno dopo lo vincerà ancora, contro Philippoussis.
 
-Dove eravate quel giorno? Raccontatecelo nei commenti.
+Per rivederla: https://stopvolley.it/partite/patrick-rafter-vs-greg-rusedski-us-open-1997-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-10-03
+
+Rafter: il giocatore più simpatico del circuito?
+
+Foto: Patrick Rafter · Tourism Victoria from Australia / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #USOpen #ClassicTennis #GrandSlam
 ```
@@ -3283,17 +3611,20 @@ Dove eravate quel giorno? Raccontatecelo nei commenti.
 
 ### 2027-10-05 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=35&h=ace+in+una+sola+partita&s=Justin+Gimelstob+%E2%80%94+US+Open+2000%2C+primo+turno` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=35&h=ace.+Pi%C3%B9+di+otto+a+set.&s=Justin+Gimelstob+%E2%80%94+US+Open+2000%2C+primo+turno&foto=%2Fplayers%2Fjustin-gimelstob.jpg&cred=Justin+Gimelstob+%C2%B7+Diliff+%2F+Wikimedia+Commons+%28CC+BY+3.0%29` (1x1)
 
 ```
-35 ace. In una partita sola.
+Justin Gimelstob, americano, contro il belga Christophe Rochus.
 
-Justin Gimelstob contro Christophe Rochus, US Open 2000, primo turno. Finita 3-6 6-3 6-4 7-6(4).
-Tra le partite degli US Open dell'archivio (statistiche di servizio dal 1991 al 2002) solo una ne conta di più.
+Perde il primo set, poi vince i tre successivi. Gli ace sono 35, più di otto a set.
 
-La partita sul sito: link in bio → stopvolley.it/partite/justin-gimelstob-vs-christophe-rochus-us-open-2000-r128
+Nell'archivio degli US Open solo una partita ne conta di più.
 
-Lo sapevate? Taggate chi se lo ricorda.
+Il tabellino completo, link in bio → stopvolley.it/partite/justin-gimelstob-vs-christophe-rochus-us-open-2000-r128
+
+Altezza e servizio: conta tutto o conta poco?
+
+Foto: Justin Gimelstob · Diliff / Wikimedia Commons (CC BY 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis00s #USOpen #TennisStats #GrandSlam
 ```
@@ -3301,14 +3632,17 @@ Lo sapevate? Taggate chi se lo ricorda.
 **Facebook** (link cliccabile):
 
 ```
-35 ace. In una partita sola.
+Justin Gimelstob, americano, contro il belga Christophe Rochus.
 
-Justin Gimelstob contro Christophe Rochus, US Open 2000, primo turno. Finita 3-6 6-3 6-4 7-6(4).
-Tra le partite degli US Open dell'archivio (statistiche di servizio dal 1991 al 2002) solo una ne conta di più.
+Perde il primo set, poi vince i tre successivi. Gli ace sono 35, più di otto a set.
 
-La partita sul sito: https://stopvolley.it/partite/justin-gimelstob-vs-christophe-rochus-us-open-2000-r128?utm_source=facebook&utm_medium=social&utm_campaign=2027-10-05
+Nell'archivio degli US Open solo una partita ne conta di più.
 
-Lo sapevate? Taggate chi se lo ricorda.
+Il tabellino completo, https://stopvolley.it/partite/justin-gimelstob-vs-christophe-rochus-us-open-2000-r128?utm_source=facebook&utm_medium=social&utm_campaign=2027-10-05
+
+Altezza e servizio: conta tutto o conta poco?
+
+Foto: Justin Gimelstob · Diliff / Wikimedia Commons (CC BY 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis00s #USOpen #TennisStats #GrandSlam
 ```
@@ -3319,19 +3653,20 @@ Lo sapevate? Taggate chi se lo ricorda.
 
 ### 2027-10-10 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento&winner=Mats+Wilander&loser=Ivan+Lendl&score=6-4+4-6+6-3+5-7+6-4&tourn=US+Open&year=1988&round=finale&foto=%2Ffoto-epoca%2Fmats-wilander.jpg&cred=Autore+sconosciuto+%2F+Wikimedia+Commons+%28Public+domain%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento&winner=Mats+Wilander&loser=Ivan+Lendl&score=6-4+4-6+6-3+5-7+6-4&tourn=US+Open&year=1988&round=finale&foto=%2Ffoto-epoca%2Fmats-wilander.jpg&cred=Mats+Wilander+%C2%B7+Autore+sconosciuto+%2F+Wikimedia+Commons+%28Public+domain%29` (4x5)
 
 ```
-US Open 1988, finale.
+Tre Slam in un anno: Australian Open, Roland Garros, US Open. Il 1988 di Mats Wilander.
 
-Mats Wilander batte Ivan Lendl 6-4 4-6 6-3 5-7 6-4.
-Sul sito la scheda completa e il video della partita.
+La finale dura 4 ore e 54 minuti, cinque set: 6-4 4-6 6-3 5-7 6-4.
 
-Link in bio → stopvolley.it/partite/mats-wilander-vs-ivan-lendl-us-open-1988-f
+Con questa vittoria Wilander toglie a Lendl il numero 1 del mondo, dopo tre anni.
 
-L'avete vista in diretta? Con chi, e dove?
+Il video è sul sito, link in bio → stopvolley.it/partite/mats-wilander-vs-ivan-lendl-us-open-1988-f
 
-Foto: Autore sconosciuto / Wikimedia Commons (Public domain).
+Wilander nel 1988: l'anno perfetto di un giocatore?
+
+Foto: Mats Wilander · Autore sconosciuto / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #USOpen #ClassicTennis #GrandSlam
 ```
@@ -3339,16 +3674,17 @@ Foto: Autore sconosciuto / Wikimedia Commons (Public domain).
 **Facebook** (link cliccabile):
 
 ```
-US Open 1988, finale.
+Tre Slam in un anno: Australian Open, Roland Garros, US Open. Il 1988 di Mats Wilander.
 
-Mats Wilander batte Ivan Lendl 6-4 4-6 6-3 5-7 6-4.
-Sul sito la scheda completa e il video della partita.
+La finale dura 4 ore e 54 minuti, cinque set: 6-4 4-6 6-3 5-7 6-4.
 
-https://stopvolley.it/partite/mats-wilander-vs-ivan-lendl-us-open-1988-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-10-10
+Con questa vittoria Wilander toglie a Lendl il numero 1 del mondo, dopo tre anni.
 
-L'avete vista in diretta? Con chi, e dove?
+Il video è sul sito, https://stopvolley.it/partite/mats-wilander-vs-ivan-lendl-us-open-1988-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-10-10
 
-Foto: Autore sconosciuto / Wikimedia Commons (Public domain).
+Wilander nel 1988: l'anno perfetto di un giocatore?
+
+Foto: Mats Wilander · Autore sconosciuto / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #USOpen #ClassicTennis #GrandSlam
 ```
@@ -3363,17 +3699,20 @@ Foto: Autore sconosciuto / Wikimedia Commons (Public domain).
 
 ### 2027-10-12 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=21&h=palle+break+annullate+su+29&s=Carlos+Moya+%E2%80%94+US+Open+1998%2C+secondo+turno` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=21&h=palle+break.+Sotto+due+set.&s=Carlos+Moya+%E2%80%94+US+Open+1998%2C+secondo+turno&foto=%2Fplayers%2Fcarlos-moya.jpg&cred=Carlos+Moya+%C2%B7+James+Barrett+%2F+Wikimedia+Commons+%28CC+BY+3.0%29` (1x1)
 
 ```
-21 palle break annullate su 29 affrontate.
+Carlos Moyà ha vinto il Roland Garros da tre mesi. A New York, secondo turno, è sotto 3-6 1-6 contro Michael Chang.
 
-Carlos Moya contro Michael Chang, US Open 1998, secondo turno: 3-6 1-6 7-6(5) 6-4 6-3.
-Ha perso il servizio 8 volte su 29 occasioni concesse. La partita, però, l'ha vinta lui.
+Ne esce: 7-6 6-4 6-3. Nel frattempo concede 29 palle break e ne salva 21.
 
-La partita sul sito: link in bio → stopvolley.it/partite/carlos-moya-vs-michael-chang-us-open-1998-r64
+Quell'anno arriverà in semifinale.
 
-Ve lo ricordavate? Ditecelo nei commenti.
+La scheda della partita: link in bio → stopvolley.it/partite/carlos-moya-vs-michael-chang-us-open-1998-r64
+
+Rimontare da due set sotto: quale vi ricordate?
+
+Foto: Carlos Moya · James Barrett / Wikimedia Commons (CC BY 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #USOpen #TennisStats #GrandSlam
 ```
@@ -3381,14 +3720,17 @@ Ve lo ricordavate? Ditecelo nei commenti.
 **Facebook** (link cliccabile):
 
 ```
-21 palle break annullate su 29 affrontate.
+Carlos Moyà ha vinto il Roland Garros da tre mesi. A New York, secondo turno, è sotto 3-6 1-6 contro Michael Chang.
 
-Carlos Moya contro Michael Chang, US Open 1998, secondo turno: 3-6 1-6 7-6(5) 6-4 6-3.
-Ha perso il servizio 8 volte su 29 occasioni concesse. La partita, però, l'ha vinta lui.
+Ne esce: 7-6 6-4 6-3. Nel frattempo concede 29 palle break e ne salva 21.
 
-La partita sul sito: https://stopvolley.it/partite/carlos-moya-vs-michael-chang-us-open-1998-r64?utm_source=facebook&utm_medium=social&utm_campaign=2027-10-12
+Quell'anno arriverà in semifinale.
 
-Ve lo ricordavate? Ditecelo nei commenti.
+La scheda della partita: https://stopvolley.it/partite/carlos-moya-vs-michael-chang-us-open-1998-r64?utm_source=facebook&utm_medium=social&utm_campaign=2027-10-12
+
+Rimontare da due set sotto: quale vi ricordate?
+
+Foto: Carlos Moya · James Barrett / Wikimedia Commons (CC BY 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #USOpen #TennisStats #GrandSlam
 ```
@@ -3399,17 +3741,20 @@ Ve lo ricordavate? Ditecelo nei commenti.
 
 ### 2027-10-17 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento+%C2%B7+2h55&winner=Stefan+Edberg&loser=Pete+Sampras&score=3-6+6-4+7-6%285%29+6-2&tourn=US+Open&year=1992&round=finale` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento+%C2%B7+2h55&winner=Stefan+Edberg&loser=Pete+Sampras&score=3-6+6-4+7-6%285%29+6-2&tourn=US+Open&year=1992&round=finale&foto=%2Fplayers%2Fstefan-edberg.jpg&cred=Stefan+Edberg+%C2%B7+Robin+Fritzson+%2F+Wikimedia+Commons+%28CC+BY+3.0%29` (4x5)
 
 ```
-US Open 1992, finale.
+Ottavi, quarti, semifinale: tre partite al quinto set di fila, l'ultima di 5 ore e 26 minuti contro Chang.
 
-Stefan Edberg batte Pete Sampras 3-6 6-4 7-6(5) 6-2 in 2h55.
-Sul sito la scheda completa: le statistiche della partita e il video.
+In finale c'è Pete Sampras. Edberg perde il primo set, poi 6-4 7-6 6-2.
 
-Link in bio → stopvolley.it/partite/stefan-edberg-vs-pete-sampras-us-open-1992-f
+Il secondo US Open di fila. E l'ultimo dei suoi sei Slam.
 
-Per chi tifavate, quel giorno?
+Scheda e video: link in bio → stopvolley.it/partite/stefan-edberg-vs-pete-sampras-us-open-1992-f
+
+Edberg: il giocatore più elegante della sua generazione?
+
+Foto: Stefan Edberg · Robin Fritzson / Wikimedia Commons (CC BY 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #USOpen #ClassicTennis #GrandSlam
 ```
@@ -3417,14 +3762,17 @@ Per chi tifavate, quel giorno?
 **Facebook** (link cliccabile):
 
 ```
-US Open 1992, finale.
+Ottavi, quarti, semifinale: tre partite al quinto set di fila, l'ultima di 5 ore e 26 minuti contro Chang.
 
-Stefan Edberg batte Pete Sampras 3-6 6-4 7-6(5) 6-2 in 2h55.
-Sul sito la scheda completa: le statistiche della partita e il video.
+In finale c'è Pete Sampras. Edberg perde il primo set, poi 6-4 7-6 6-2.
 
-https://stopvolley.it/partite/stefan-edberg-vs-pete-sampras-us-open-1992-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-10-17
+Il secondo US Open di fila. E l'ultimo dei suoi sei Slam.
 
-Per chi tifavate, quel giorno?
+Scheda e video: https://stopvolley.it/partite/stefan-edberg-vs-pete-sampras-us-open-1992-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-10-17
+
+Edberg: il giocatore più elegante della sua generazione?
+
+Foto: Stefan Edberg · Robin Fritzson / Wikimedia Commons (CC BY 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #USOpen #ClassicTennis #GrandSlam
 ```
@@ -3439,17 +3787,20 @@ Per chi tifavate, quel giorno?
 
 ### 2027-10-19 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=35&h=ace.+E+ha+perso.&s=Wayne+Arthurs+%E2%80%94+US+Open+2002%2C+primo+turno` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=35&h=ace+al+finalista+di+Parigi&s=Wayne+Arthurs+%E2%80%94+US+Open+2002%2C+primo+turno&foto=%2Fplayers%2Fwayne-arthurs.jpg&cred=Wayne+Arthurs+%C2%B7+thomasrdotorg+%2F+Wikimedia+Commons+%28CC+BY+2.0%29` (1x1)
 
 ```
-35 ace non sono bastati.
+Juan Carlos Ferrero è arrivato in finale al Roland Garros tre mesi prima. A New York, al primo turno, c'è Wayne Arthurs.
 
-Wayne Arthurs li serve agli US Open 2002, primo turno. Vince Juan Carlos Ferrero: 7-6(4) 7-6(2) 3-6 7-5.
-La statistica che nessuno ricorda: il servizio vince i punti, non le partite.
+Arthurs serve 35 ace. Ferrero vince i due tie-break e la partita: 7-6 7-6 3-6 7-5.
 
-La partita sul sito: link in bio → stopvolley.it/partite/juan-carlos-ferrero-vs-wayne-arthurs-us-open-2002-r128
+Un anno dopo Ferrero vincerà Parigi e arriverà in finale anche qui.
 
-Quale altro numero di quegli anni vi è rimasto in testa?
+Tutti i numeri: link in bio → stopvolley.it/partite/juan-carlos-ferrero-vs-wayne-arthurs-us-open-2002-r128
+
+Un giocatore da terra che vi piaceva anche sul cemento?
+
+Foto: Wayne Arthurs · thomasrdotorg / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis00s #USOpen #TennisStats #GrandSlam
 ```
@@ -3457,14 +3808,17 @@ Quale altro numero di quegli anni vi è rimasto in testa?
 **Facebook** (link cliccabile):
 
 ```
-35 ace non sono bastati.
+Juan Carlos Ferrero è arrivato in finale al Roland Garros tre mesi prima. A New York, al primo turno, c'è Wayne Arthurs.
 
-Wayne Arthurs li serve agli US Open 2002, primo turno. Vince Juan Carlos Ferrero: 7-6(4) 7-6(2) 3-6 7-5.
-La statistica che nessuno ricorda: il servizio vince i punti, non le partite.
+Arthurs serve 35 ace. Ferrero vince i due tie-break e la partita: 7-6 7-6 3-6 7-5.
 
-La partita sul sito: https://stopvolley.it/partite/juan-carlos-ferrero-vs-wayne-arthurs-us-open-2002-r128?utm_source=facebook&utm_medium=social&utm_campaign=2027-10-19
+Un anno dopo Ferrero vincerà Parigi e arriverà in finale anche qui.
 
-Quale altro numero di quegli anni vi è rimasto in testa?
+Tutti i numeri: https://stopvolley.it/partite/juan-carlos-ferrero-vs-wayne-arthurs-us-open-2002-r128?utm_source=facebook&utm_medium=social&utm_campaign=2027-10-19
+
+Un giocatore da terra che vi piaceva anche sul cemento?
+
+Foto: Wayne Arthurs · thomasrdotorg / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis00s #USOpen #TennisStats #GrandSlam
 ```
@@ -3475,19 +3829,20 @@ Quale altro numero di quegli anni vi è rimasto in testa?
 
 ### 2027-10-24 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento&winner=John+McEnroe&loser=Bjorn+Borg&score=7-6+6-1+6-7+5-7+6-4&tourn=US+Open&year=1980&round=finale&foto=%2Ffoto-epoca%2Fjohn-mcenroe.jpg&cred=Rob+Croes+for+Anefo+%2F+Wikimedia+Commons+%28CC0%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento&winner=John+McEnroe&loser=Bjorn+Borg&score=7-6+6-1+6-7+5-7+6-4&tourn=US+Open&year=1980&round=finale&foto=%2Ffoto-epoca%2Fjohn-mcenroe.jpg&cred=John+McEnroe+%C2%B7+Rob+Croes+for+Anefo+%2F+Wikimedia+Commons+%28CC0%29` (4x5)
 
 ```
-US Open 1980, finale.
+Due mesi dopo il tie-break di Wimbledon, rivincita a New York.
 
-John McEnroe batte Bjorn Borg 7-6 6-1 6-7 5-7 6-4.
-Sul sito la scheda completa e il video della partita.
+Cinque set anche stavolta: 7-6 6-1 6-7 5-7 6-4. Vince McEnroe.
 
-Link in bio → stopvolley.it/partite/john-mcenroe-vs-bjorn-borg-us-open-1980-f
+Il secondo US Open di fila per lui. Borg in finale a New York ci arriverà quattro volte. Non lo vincerà mai.
+
+Per rivederla: link in bio → stopvolley.it/partite/john-mcenroe-vs-bjorn-borg-us-open-1980-f
 
 Qual è la prima immagine che vi torna in mente di questa partita?
 
-Foto: Rob Croes for Anefo / Wikimedia Commons (CC0).
+Foto: John McEnroe · Rob Croes for Anefo / Wikimedia Commons (CC0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #USOpen #ClassicTennis #GrandSlam
 ```
@@ -3495,16 +3850,17 @@ Foto: Rob Croes for Anefo / Wikimedia Commons (CC0).
 **Facebook** (link cliccabile):
 
 ```
-US Open 1980, finale.
+Due mesi dopo il tie-break di Wimbledon, rivincita a New York.
 
-John McEnroe batte Bjorn Borg 7-6 6-1 6-7 5-7 6-4.
-Sul sito la scheda completa e il video della partita.
+Cinque set anche stavolta: 7-6 6-1 6-7 5-7 6-4. Vince McEnroe.
 
-https://stopvolley.it/partite/john-mcenroe-vs-bjorn-borg-us-open-1980-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-10-24
+Il secondo US Open di fila per lui. Borg in finale a New York ci arriverà quattro volte. Non lo vincerà mai.
+
+Per rivederla: https://stopvolley.it/partite/john-mcenroe-vs-bjorn-borg-us-open-1980-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-10-24
 
 Qual è la prima immagine che vi torna in mente di questa partita?
 
-Foto: Rob Croes for Anefo / Wikimedia Commons (CC0).
+Foto: John McEnroe · Rob Croes for Anefo / Wikimedia Commons (CC0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #USOpen #ClassicTennis #GrandSlam
 ```
@@ -3519,18 +3875,20 @@ Foto: Rob Croes for Anefo / Wikimedia Commons (CC0).
 
 ### 2027-10-26 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=4h41&h=in+campo%2C+una+partita+sola&s=Jimmy+Connors+b.+Aaron+Krickstein+%E2%80%94+US+Open+1991&foto=%2Ffoto-epoca%2Fjimmy-connors.jpg&cred=Koen+Suyk+%2F+Anefo+%2F+Wikimedia+Commons+%28CC+BY+4.0%29` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=4h41&h=Il+giorno+del+suo+compleanno&s=Jimmy+Connors+b.+Aaron+Krickstein+%E2%80%94+US+Open+1991&foto=%2Ffoto-epoca%2Fjimmy-connors.jpg&cred=Jimmy+Connors+%C2%B7+Koen+Suyk+%2F+Anefo+%2F+Wikimedia+Commons+%28CC+BY+4.0%29` (1x1)
 
 ```
-4 ore e 41 minuti.
+2 settembre 1991, Labor Day. Jimmy Connors compie 39 anni e gioca gli ottavi contro Aaron Krickstein, 24.
 
-Jimmy Connors batte Aaron Krickstein 3-6 7-6(8) 1-6 6-3 7-6(4), US Open 1991, ottavi.
+Nel quinto set è sotto 2-5. Lo vince al tie-break.
 
-La partita sul sito: link in bio → stopvolley.it/partite/jimmy-connors-vs-aaron-krickstein-us-open-1991-r16
+4 ore e 41 minuti. Arriverà fino in semifinale. Per anni, quando pioveva a Flushing Meadows, la TV mandava in onda questa partita.
 
-Lo sapevate? Taggate chi se lo ricorda.
+Il tabellino completo, link in bio → stopvolley.it/partite/jimmy-connors-vs-aaron-krickstein-us-open-1991-r16
 
-Foto: Koen Suyk / Anefo / Wikimedia Commons (CC BY 4.0).
+Connors 1991: l'avete vista in diretta?
+
+Foto: Jimmy Connors · Koen Suyk / Anefo / Wikimedia Commons (CC BY 4.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #USOpen #TennisStats #GrandSlam
 ```
@@ -3538,15 +3896,17 @@ Foto: Koen Suyk / Anefo / Wikimedia Commons (CC BY 4.0).
 **Facebook** (link cliccabile):
 
 ```
-4 ore e 41 minuti.
+2 settembre 1991, Labor Day. Jimmy Connors compie 39 anni e gioca gli ottavi contro Aaron Krickstein, 24.
 
-Jimmy Connors batte Aaron Krickstein 3-6 7-6(8) 1-6 6-3 7-6(4), US Open 1991, ottavi.
+Nel quinto set è sotto 2-5. Lo vince al tie-break.
 
-La partita sul sito: https://stopvolley.it/partite/jimmy-connors-vs-aaron-krickstein-us-open-1991-r16?utm_source=facebook&utm_medium=social&utm_campaign=2027-10-26
+4 ore e 41 minuti. Arriverà fino in semifinale. Per anni, quando pioveva a Flushing Meadows, la TV mandava in onda questa partita.
 
-Lo sapevate? Taggate chi se lo ricorda.
+Il tabellino completo, https://stopvolley.it/partite/jimmy-connors-vs-aaron-krickstein-us-open-1991-r16?utm_source=facebook&utm_medium=social&utm_campaign=2027-10-26
 
-Foto: Koen Suyk / Anefo / Wikimedia Commons (CC BY 4.0).
+Connors 1991: l'avete vista in diretta?
+
+Foto: Jimmy Connors · Koen Suyk / Anefo / Wikimedia Commons (CC BY 4.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #USOpen #TennisStats #GrandSlam
 ```
@@ -3557,19 +3917,20 @@ Foto: Koen Suyk / Anefo / Wikimedia Commons (CC BY 4.0).
 
 ### 2027-10-31 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento&winner=Boris+Becker&loser=Ivan+Lendl&score=7-6+1-6+6-3+7-6&tourn=US+Open&year=1989&round=finale&foto=%2Ffoto-epoca%2Fboris-becker-2.jpg&cred=Mauritz+Antin+%2F+Wikimedia+Commons+%28CC+BY+4.0%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento&winner=Boris+Becker&loser=Ivan+Lendl&score=7-6+1-6+6-3+7-6&tourn=US+Open&year=1989&round=finale&foto=%2Ffoto-epoca%2Fboris-becker.jpg&cred=Boris+Becker+%C2%B7+Mauritz+Antin+%2F+Wikimedia+Commons+%28CC+BY+4.0%29` (4x5)
 
 ```
-US Open 1989, finale.
+Lendl ha giocato otto finali di fila agli US Open, dal 1982 al 1989. Questa è l'ultima.
 
-Boris Becker batte Ivan Lendl 7-6 1-6 6-3 7-6.
-Sul sito la scheda completa e il video della partita.
+Becker vince 7-6 1-6 6-3 7-6. È il suo unico US Open.
 
-Link in bio → stopvolley.it/partite/boris-becker-vs-ivan-lendl-us-open-1989-f
+Quell'anno aveva vinto anche Wimbledon.
 
-Dove eravate quel giorno? Raccontatecelo nei commenti.
+Il video è sul sito, link in bio → stopvolley.it/partite/boris-becker-vs-ivan-lendl-us-open-1989-f
 
-Foto: Mauritz Antin / Wikimedia Commons (CC BY 4.0).
+Becker: meglio sull'erba o sul cemento?
+
+Foto: Boris Becker · Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #USOpen #ClassicTennis #GrandSlam
 ```
@@ -3577,16 +3938,17 @@ Foto: Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 **Facebook** (link cliccabile):
 
 ```
-US Open 1989, finale.
+Lendl ha giocato otto finali di fila agli US Open, dal 1982 al 1989. Questa è l'ultima.
 
-Boris Becker batte Ivan Lendl 7-6 1-6 6-3 7-6.
-Sul sito la scheda completa e il video della partita.
+Becker vince 7-6 1-6 6-3 7-6. È il suo unico US Open.
 
-https://stopvolley.it/partite/boris-becker-vs-ivan-lendl-us-open-1989-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-10-31
+Quell'anno aveva vinto anche Wimbledon.
 
-Dove eravate quel giorno? Raccontatecelo nei commenti.
+Il video è sul sito, https://stopvolley.it/partite/boris-becker-vs-ivan-lendl-us-open-1989-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-10-31
 
-Foto: Mauritz Antin / Wikimedia Commons (CC BY 4.0).
+Becker: meglio sull'erba o sul cemento?
+
+Foto: Boris Becker · Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #USOpen #ClassicTennis #GrandSlam
 ```
@@ -3601,18 +3963,20 @@ Foto: Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 
 ### 2027-11-02 · martedì 19:30 · Il numero uno
 
-**Card**: `/api/social?t=player&f=4x5&k=IL+NUMERO+UNO&n=203-38&h=Pete+Sampras&s=Slam+1980%E2%80%932002+%C2%B7+84%25+di+vittorie&foto=%2Ffoto-epoca%2Fpete-sampras-2.jpg&cred=James+Marvin+Phelps+%2F+Wikimedia+Commons+%28CC+BY+2.0%29` (4x5)
+**Card**: `/api/social?t=player&f=4x5&k=IL+NUMERO+UNO&n=203-38&h=Pete+Sampras&s=Slam+1980%E2%80%932002+%C2%B7+84%25+di+vittorie&foto=%2Ffoto-epoca%2Fpete-sampras-2.jpg&cred=Pete+Sampras+%C2%B7+James+Marvin+Phelps+%2F+Wikimedia+Commons+%28CC+BY+2.0%29` (4x5)
 
 ```
-Pete Sampras, nei Grandi Slam dal 1980 al 2002: 203 vittorie, 38 sconfitte.
+Il servizio, la volée, il dritto in corsa. E il silenzio.
 
-14 finali Slam vinte nell'archivio. Numero 1 del mondo.
+Nei Grandi Slam dal 1980 al 2002, Pete Sampras ha vinto 203 partite e ne ha perse 38. Quattordici titoli: sette Wimbledon, cinque US Open, due Australian Open.
 
-Scheda completa e tutte le partite: link in bio → stopvolley.it/giocatori/pete-sampras
+Il Roland Garros mai. La sua sola semifinale a Parigi è del 1996.
 
-Qual è la sua partita che non dimenticate?
+Tutte le sue partite: link in bio → stopvolley.it/giocatori/pete-sampras
 
-Foto: James Marvin Phelps / Wikimedia Commons (CC BY 2.0).
+La partita di Sampras che non dimenticate?
+
+Foto: Pete Sampras · James Marvin Phelps / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #TennisLegends #NumeroUno
 ```
@@ -3620,15 +3984,17 @@ Foto: James Marvin Phelps / Wikimedia Commons (CC BY 2.0).
 **Facebook** (link cliccabile):
 
 ```
-Pete Sampras, nei Grandi Slam dal 1980 al 2002: 203 vittorie, 38 sconfitte.
+Il servizio, la volée, il dritto in corsa. E il silenzio.
 
-14 finali Slam vinte nell'archivio. Numero 1 del mondo.
+Nei Grandi Slam dal 1980 al 2002, Pete Sampras ha vinto 203 partite e ne ha perse 38. Quattordici titoli: sette Wimbledon, cinque US Open, due Australian Open.
 
-Scheda completa e tutte le partite: https://stopvolley.it/giocatori/pete-sampras?utm_source=facebook&utm_medium=social&utm_campaign=2027-11-02
+Il Roland Garros mai. La sua sola semifinale a Parigi è del 1996.
 
-Qual è la sua partita che non dimenticate?
+Tutte le sue partite: https://stopvolley.it/giocatori/pete-sampras?utm_source=facebook&utm_medium=social&utm_campaign=2027-11-02
 
-Foto: James Marvin Phelps / Wikimedia Commons (CC BY 2.0).
+La partita di Sampras che non dimenticate?
+
+Foto: Pete Sampras · James Marvin Phelps / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #TennisLegends #NumeroUno
 ```
@@ -3639,19 +4005,20 @@ Foto: James Marvin Phelps / Wikimedia Commons (CC BY 2.0).
 
 ### 2027-11-07 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento&winner=Pete+Sampras&loser=Andre+Agassi&score=6-4+6-3+4-6+7-5&tourn=US+Open&year=1995&round=finale&foto=%2Ffoto-epoca%2Fpete-sampras-2.jpg&cred=James+Marvin+Phelps+%2F+Wikimedia+Commons+%28CC+BY+2.0%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento&winner=Pete+Sampras&loser=Andre+Agassi&score=6-4+6-3+4-6+7-5&tourn=US+Open&year=1995&round=finale&foto=%2Ffoto-epoca%2Fpete-sampras-2.jpg&cred=Pete+Sampras+%C2%B7+James+Marvin+Phelps+%2F+Wikimedia+Commons+%28CC+BY+2.0%29` (4x5)
 
 ```
-US Open 1995, finale.
+Estate del 1995. Agassi è numero 1 del mondo e arriva da una lunga serie di vittorie.
 
-Pete Sampras batte Andre Agassi 6-4 6-3 4-6 7-5.
-Sul sito la scheda completa: le statistiche della partita e il video.
+In finale Sampras glielo ricorda: 6-4 6-3 4-6 7-5.
 
-Link in bio → stopvolley.it/partite/pete-sampras-vs-andre-agassi-us-open-1995-f
+Una delle cinque finali Slam tra i due. Sampras ne vincerà quattro.
 
-L'avete vista in diretta? Con chi, e dove?
+Scheda e video: link in bio → stopvolley.it/partite/pete-sampras-vs-andre-agassi-us-open-1995-f
 
-Foto: James Marvin Phelps / Wikimedia Commons (CC BY 2.0).
+Sampras o Agassi? Non si può rispondere «tutti e due».
+
+Foto: Pete Sampras · James Marvin Phelps / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #USOpen #ClassicTennis #GrandSlam
 ```
@@ -3659,16 +4026,17 @@ Foto: James Marvin Phelps / Wikimedia Commons (CC BY 2.0).
 **Facebook** (link cliccabile):
 
 ```
-US Open 1995, finale.
+Estate del 1995. Agassi è numero 1 del mondo e arriva da una lunga serie di vittorie.
 
-Pete Sampras batte Andre Agassi 6-4 6-3 4-6 7-5.
-Sul sito la scheda completa: le statistiche della partita e il video.
+In finale Sampras glielo ricorda: 6-4 6-3 4-6 7-5.
 
-https://stopvolley.it/partite/pete-sampras-vs-andre-agassi-us-open-1995-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-11-07
+Una delle cinque finali Slam tra i due. Sampras ne vincerà quattro.
 
-L'avete vista in diretta? Con chi, e dove?
+Scheda e video: https://stopvolley.it/partite/pete-sampras-vs-andre-agassi-us-open-1995-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-11-07
 
-Foto: James Marvin Phelps / Wikimedia Commons (CC BY 2.0).
+Sampras o Agassi? Non si può rispondere «tutti e due».
+
+Foto: Pete Sampras · James Marvin Phelps / Wikimedia Commons (CC BY 2.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #USOpen #ClassicTennis #GrandSlam
 ```
@@ -3683,18 +4051,20 @@ Foto: James Marvin Phelps / Wikimedia Commons (CC BY 2.0).
 
 ### 2027-11-09 · martedì 19:30 · Il numero uno
 
-**Card**: `/api/social?t=player&f=4x5&k=IL+NUMERO+UNO&n=218-45&h=Ivan+Lendl&s=Slam+1980%E2%80%932002+%C2%B7+83%25+di+vittorie&foto=%2Ffoto-epoca%2Fivan-lendl-2.jpg&cred=Mauritz+Antin+%2F+Wikimedia+Commons+%28CC+BY+4.0%29` (4x5)
+**Card**: `/api/social?t=player&f=4x5&k=IL+NUMERO+UNO&n=218-45&h=Ivan+Lendl&s=Slam+1980%E2%80%932002+%C2%B7+83%25+di+vittorie&foto=%2Ffoto-epoca%2Fivan-lendl-2.jpg&cred=Ivan+Lendl+%C2%B7+Mauritz+Antin+%2F+Wikimedia+Commons+%28CC+BY+4.0%29` (4x5)
 
 ```
-Ivan Lendl, nei Grandi Slam dal 1980 al 2002: 218 vittorie, 45 sconfitte.
+Otto Slam, diciannove finali. Otto finali di fila agli US Open.
 
-8 finali Slam vinte nell'archivio. Numero 1 del mondo.
+Nei Grandi Slam dal 1980 al 2002 Ivan Lendl ha vinto 218 partite e ne ha perse 45.
 
-Scheda completa e tutte le partite: link in bio → stopvolley.it/giocatori/ivan-lendl
+Gli manca solo Wimbledon. Ci è arrivato in finale due volte.
 
-Era il vostro giocatore? Raccontateci perché.
+Tutte le sue partite: link in bio → stopvolley.it/giocatori/ivan-lendl
 
-Foto: Mauritz Antin / Wikimedia Commons (CC BY 4.0).
+Lendl: grande quanto i suoi numeri, o di più?
+
+Foto: Ivan Lendl · Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #TennisLegends #NumeroUno
 ```
@@ -3702,15 +4072,17 @@ Foto: Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 **Facebook** (link cliccabile):
 
 ```
-Ivan Lendl, nei Grandi Slam dal 1980 al 2002: 218 vittorie, 45 sconfitte.
+Otto Slam, diciannove finali. Otto finali di fila agli US Open.
 
-8 finali Slam vinte nell'archivio. Numero 1 del mondo.
+Nei Grandi Slam dal 1980 al 2002 Ivan Lendl ha vinto 218 partite e ne ha perse 45.
 
-Scheda completa e tutte le partite: https://stopvolley.it/giocatori/ivan-lendl?utm_source=facebook&utm_medium=social&utm_campaign=2027-11-09
+Gli manca solo Wimbledon. Ci è arrivato in finale due volte.
 
-Era il vostro giocatore? Raccontateci perché.
+Tutte le sue partite: https://stopvolley.it/giocatori/ivan-lendl?utm_source=facebook&utm_medium=social&utm_campaign=2027-11-09
 
-Foto: Mauritz Antin / Wikimedia Commons (CC BY 4.0).
+Lendl: grande quanto i suoi numeri, o di più?
+
+Foto: Ivan Lendl · Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #TennisLegends #NumeroUno
 ```
@@ -3721,19 +4093,20 @@ Foto: Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 
 ### 2027-11-14 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra&winner=Ivan+Lendl&loser=Mats+Wilander&score=7-5+6-2+3-6+7-6&tourn=Roland+Garros&year=1987&round=finale&foto=%2Ffoto-epoca%2Fivan-lendl-3.jpg&cred=Anefo+%2F+Croes%2C+R.C.+%2F+Wikimedia+Commons+%28CC+BY-SA+3.0+nl%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=terra&winner=Ivan+Lendl&loser=Mats+Wilander&score=7-5+6-2+3-6+7-6&tourn=Roland+Garros&year=1987&round=finale&foto=%2Ffoto-epoca%2Fivan-lendl-3.jpg&cred=Ivan+Lendl+%C2%B7+Anefo+%2F+Croes%2C+R.C.+%2F+Wikimedia+Commons+%28CC+BY-SA+3.0+nl%29` (4x5)
 
 ```
-Roland Garros 1987, finale.
+Rivincita del 1985, stessa finale, stessi due.
 
-Ivan Lendl batte Mats Wilander 7-5 6-2 3-6 7-6.
-Sul sito la scheda completa e il video della partita.
+Questa volta vince Lendl: 7-5 6-2 3-6 7-6. Il suo terzo Roland Garros.
 
-Link in bio → stopvolley.it/partite/ivan-lendl-vs-mats-wilander-roland-garros-1987-f
+A Parigi ha giocato cinque finali. Ne ha vinte tre.
+
+Per rivederla: link in bio → stopvolley.it/partite/ivan-lendl-vs-mats-wilander-roland-garros-1987-f
 
 Per chi tifavate, quel giorno?
 
-Foto: Anefo / Croes, R.C. / Wikimedia Commons (CC BY-SA 3.0 nl).
+Foto: Ivan Lendl · Anefo / Croes, R.C. / Wikimedia Commons (CC BY-SA 3.0 nl).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #RolandGarros #ClassicTennis #GrandSlam
 ```
@@ -3741,16 +4114,17 @@ Foto: Anefo / Croes, R.C. / Wikimedia Commons (CC BY-SA 3.0 nl).
 **Facebook** (link cliccabile):
 
 ```
-Roland Garros 1987, finale.
+Rivincita del 1985, stessa finale, stessi due.
 
-Ivan Lendl batte Mats Wilander 7-5 6-2 3-6 7-6.
-Sul sito la scheda completa e il video della partita.
+Questa volta vince Lendl: 7-5 6-2 3-6 7-6. Il suo terzo Roland Garros.
 
-https://stopvolley.it/partite/ivan-lendl-vs-mats-wilander-roland-garros-1987-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-11-14
+A Parigi ha giocato cinque finali. Ne ha vinte tre.
+
+Per rivederla: https://stopvolley.it/partite/ivan-lendl-vs-mats-wilander-roland-garros-1987-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-11-14
 
 Per chi tifavate, quel giorno?
 
-Foto: Anefo / Croes, R.C. / Wikimedia Commons (CC BY-SA 3.0 nl).
+Foto: Ivan Lendl · Anefo / Croes, R.C. / Wikimedia Commons (CC BY-SA 3.0 nl).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #RolandGarros #ClassicTennis #GrandSlam
 ```
@@ -3765,16 +4139,20 @@ Foto: Anefo / Croes, R.C. / Wikimedia Commons (CC BY-SA 3.0 nl).
 
 ### 2027-11-16 · martedì 19:30 · Il numero uno
 
-**Card**: `/api/social?t=player&f=4x5&k=IL+NUMERO+UNO&n=182-42&h=Andre+Agassi&s=Slam+1980%E2%80%932002+%C2%B7+81%25+di+vittorie` (4x5)
+**Card**: `/api/social?t=player&f=4x5&k=IL+NUMERO+UNO&n=182-42&h=Andre+Agassi&s=Slam+1980%E2%80%932002+%C2%B7+81%25+di+vittorie&foto=%2Ffoto-epoca%2Fandre-agassi.jpg&cred=Andre+Agassi+%C2%B7+H%C3%A9ctor+Maffuche+%2F+Wikimedia+Commons+%28Public+domain%29` (4x5)
 
 ```
-Andre Agassi, nei Grandi Slam dal 1980 al 2002: 182 vittorie, 42 sconfitte.
+I capelli, poi la testa rasata. Il numero 1, poi il numero 141, poi di nuovo il numero 1.
 
-7 finali Slam vinte nell'archivio. Numero 1 del mondo.
+Nei Grandi Slam dal 1980 al 2002 Andre Agassi ha vinto 182 partite e ne ha perse 42. Ha vinto tutti e quattro gli Slam, su tre superfici diverse.
 
-Scheda completa e tutte le partite: link in bio → stopvolley.it/giocatori/andre-agassi
+Nessun altro della sua generazione ci è riuscito.
 
-Qual è la sua partita che non dimenticate?
+Tutte le sue partite: link in bio → stopvolley.it/giocatori/andre-agassi
+
+L'Agassi che preferivate: quello ribelle o quello rinato?
+
+Foto: Andre Agassi · Héctor Maffuche / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #TennisLegends #NumeroUno
 ```
@@ -3782,13 +4160,17 @@ Qual è la sua partita che non dimenticate?
 **Facebook** (link cliccabile):
 
 ```
-Andre Agassi, nei Grandi Slam dal 1980 al 2002: 182 vittorie, 42 sconfitte.
+I capelli, poi la testa rasata. Il numero 1, poi il numero 141, poi di nuovo il numero 1.
 
-7 finali Slam vinte nell'archivio. Numero 1 del mondo.
+Nei Grandi Slam dal 1980 al 2002 Andre Agassi ha vinto 182 partite e ne ha perse 42. Ha vinto tutti e quattro gli Slam, su tre superfici diverse.
 
-Scheda completa e tutte le partite: https://stopvolley.it/giocatori/andre-agassi?utm_source=facebook&utm_medium=social&utm_campaign=2027-11-16
+Nessun altro della sua generazione ci è riuscito.
 
-Qual è la sua partita che non dimenticate?
+Tutte le sue partite: https://stopvolley.it/giocatori/andre-agassi?utm_source=facebook&utm_medium=social&utm_campaign=2027-11-16
+
+L'Agassi che preferivate: quello ribelle o quello rinato?
+
+Foto: Andre Agassi · Héctor Maffuche / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #TennisLegends #NumeroUno
 ```
@@ -3799,17 +4181,20 @@ Qual è la sua partita che non dimenticate?
 
 ### 2027-11-21 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=erba+%C2%B7+2h50&winner=Andre+Agassi&loser=Goran+Ivanisevic&score=6-7%288%29+6-4+6-4+1-6+6-4&tourn=Wimbledon&year=1992&round=finale` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=erba+%C2%B7+2h50&winner=Andre+Agassi&loser=Goran+Ivanisevic&score=6-7%288%29+6-4+6-4+1-6+6-4&tourn=Wimbledon&year=1992&round=finale&foto=%2Ffoto-epoca%2Fandre-agassi-2.jpg&cred=Andre+Agassi+%C2%B7+Wikigo+%2F+Wikimedia+Commons+%28CC+BY+3.0%29` (4x5)
 
 ```
-Wimbledon 1992, finale.
+Per tre anni, dal 1988 al 1990, Andre Agassi aveva saltato Wimbledon. Nel 1992 arriva in finale.
 
-Andre Agassi batte Goran Ivanisevic 6-7(8) 6-4 6-4 1-6 6-4 in 2h50.
-Sul sito la scheda completa: le statistiche della partita e il video.
+Dall'altra parte Goran Ivanišević e i suoi ace. Cinque set: 6-7 6-4 6-4 1-6 6-4.
 
-Link in bio → stopvolley.it/partite/andre-agassi-vs-goran-ivanisevic-wimbledon-1992-f
+Agassi si inginocchia sull'erba e piange. È il suo primo Slam.
 
-Qual è la prima immagine che vi torna in mente di questa partita?
+Il video è sul sito, link in bio → stopvolley.it/partite/andre-agassi-vs-goran-ivanisevic-wimbledon-1992-f
+
+Agassi campione a Wimbledon: ve lo aspettavate?
+
+Foto: Andre Agassi · Wikigo / Wikimedia Commons (CC BY 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #Wimbledon #ClassicTennis #GrandSlam
 ```
@@ -3817,14 +4202,17 @@ Qual è la prima immagine che vi torna in mente di questa partita?
 **Facebook** (link cliccabile):
 
 ```
-Wimbledon 1992, finale.
+Per tre anni, dal 1988 al 1990, Andre Agassi aveva saltato Wimbledon. Nel 1992 arriva in finale.
 
-Andre Agassi batte Goran Ivanisevic 6-7(8) 6-4 6-4 1-6 6-4 in 2h50.
-Sul sito la scheda completa: le statistiche della partita e il video.
+Dall'altra parte Goran Ivanišević e i suoi ace. Cinque set: 6-7 6-4 6-4 1-6 6-4.
 
-https://stopvolley.it/partite/andre-agassi-vs-goran-ivanisevic-wimbledon-1992-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-11-21
+Agassi si inginocchia sull'erba e piange. È il suo primo Slam.
 
-Qual è la prima immagine che vi torna in mente di questa partita?
+Il video è sul sito, https://stopvolley.it/partite/andre-agassi-vs-goran-ivanisevic-wimbledon-1992-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-11-21
+
+Agassi campione a Wimbledon: ve lo aspettavate?
+
+Foto: Andre Agassi · Wikigo / Wikimedia Commons (CC BY 3.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #Wimbledon #ClassicTennis #GrandSlam
 ```
@@ -3839,18 +4227,20 @@ Qual è la prima immagine che vi torna in mente di questa partita?
 
 ### 2027-11-23 · martedì 19:30 · Il numero uno
 
-**Card**: `/api/social?t=player&f=4x5&k=IL+NUMERO+UNO&n=144-37&h=Mats+Wilander&s=Slam+1980%E2%80%932002+%C2%B7+80%25+di+vittorie&foto=%2Ffoto-epoca%2Fmats-wilander.jpg&cred=Autore+sconosciuto+%2F+Wikimedia+Commons+%28Public+domain%29` (4x5)
+**Card**: `/api/social?t=player&f=4x5&k=IL+NUMERO+UNO&n=144-37&h=Mats+Wilander&s=Slam+1980%E2%80%932002+%C2%B7+80%25+di+vittorie&foto=%2Ffoto-epoca%2Fmats-wilander.jpg&cred=Mats+Wilander+%C2%B7+Autore+sconosciuto+%2F+Wikimedia+Commons+%28Public+domain%29` (4x5)
 
 ```
-Mats Wilander, nei Grandi Slam dal 1980 al 2002: 144 vittorie, 37 sconfitte.
+Sette Slam, il primo a 17 anni. Tre nel solo 1988.
 
-7 finali Slam vinte nell'archivio. Numero 1 del mondo.
+Nei Grandi Slam dal 1980 al 2002 Mats Wilander ha vinto 144 partite e ne ha perse 37. Ha vinto su erba, terra e cemento.
 
-Scheda completa e tutte le partite: link in bio → stopvolley.it/giocatori/mats-wilander
+E poi, a 24 anni, quasi di colpo, ha smesso di vincere.
 
-Era il vostro giocatore? Raccontateci perché.
+Tutte le sue partite: link in bio → stopvolley.it/giocatori/mats-wilander
 
-Foto: Autore sconosciuto / Wikimedia Commons (Public domain).
+Wilander: perché è sparito così in fretta, secondo voi?
+
+Foto: Mats Wilander · Autore sconosciuto / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #TennisLegends #NumeroUno
 ```
@@ -3858,15 +4248,17 @@ Foto: Autore sconosciuto / Wikimedia Commons (Public domain).
 **Facebook** (link cliccabile):
 
 ```
-Mats Wilander, nei Grandi Slam dal 1980 al 2002: 144 vittorie, 37 sconfitte.
+Sette Slam, il primo a 17 anni. Tre nel solo 1988.
 
-7 finali Slam vinte nell'archivio. Numero 1 del mondo.
+Nei Grandi Slam dal 1980 al 2002 Mats Wilander ha vinto 144 partite e ne ha perse 37. Ha vinto su erba, terra e cemento.
 
-Scheda completa e tutte le partite: https://stopvolley.it/giocatori/mats-wilander?utm_source=facebook&utm_medium=social&utm_campaign=2027-11-23
+E poi, a 24 anni, quasi di colpo, ha smesso di vincere.
 
-Era il vostro giocatore? Raccontateci perché.
+Tutte le sue partite: https://stopvolley.it/giocatori/mats-wilander?utm_source=facebook&utm_medium=social&utm_campaign=2027-11-23
 
-Foto: Autore sconosciuto / Wikimedia Commons (Public domain).
+Wilander: perché è sparito così in fretta, secondo voi?
+
+Foto: Mats Wilander · Autore sconosciuto / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #TennisLegends #NumeroUno
 ```
@@ -3877,20 +4269,20 @@ Foto: Autore sconosciuto / Wikimedia Commons (Public domain).
 
 ### 2027-11-28 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=erba&winner=Mats+Wilander&loser=Kevin+Curren&score=6-7+6-4+7-6+6-2&tourn=Australian+Open&year=1984&round=finale&foto=%2Ffoto-epoca%2Fmats-wilander.jpg&cred=Autore+sconosciuto+%2F+Wikimedia+Commons+%28Public+domain%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=erba&winner=Mats+Wilander&loser=Kevin+Curren&score=6-7+6-4+7-6+6-2&tourn=Australian+Open&year=1984&round=finale&foto=%2Ffoto-epoca%2Fmats-wilander.jpg&cred=Mats+Wilander+%C2%B7+Autore+sconosciuto+%2F+Wikimedia+Commons+%28Public+domain%29` (4x5)
 
 ```
-Australian Open 1984, finale.
+Kooyong, dicembre 1984. Kevin Curren, sudafricano, uno dei servizi più potenti del circuito.
 
-Mats Wilander batte Kevin Curren 6-7 6-4 7-6 6-2.
-Allora l'Australian Open si giocava a dicembre, sull'erba di Kooyong.
-Sul sito la scheda completa e il video della partita.
+Wilander perde il primo set al tie-break, poi 6-4 7-6 6-2. Il secondo Australian Open di fila.
 
-Link in bio → stopvolley.it/partite/mats-wilander-vs-kevin-curren-australian-open-1984-f
+Sull'erba Wilander vincerà solo qui, in Australia. A Wimbledon non andrà mai oltre i quarti.
+
+Scheda e video: link in bio → stopvolley.it/partite/mats-wilander-vs-kevin-curren-australian-open-1984-f
 
 Dove eravate quel giorno? Raccontatecelo nei commenti.
 
-Foto: Autore sconosciuto / Wikimedia Commons (Public domain).
+Foto: Mats Wilander · Autore sconosciuto / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #AustralianOpen #ClassicTennis #GrandSlam
 ```
@@ -3898,17 +4290,17 @@ Foto: Autore sconosciuto / Wikimedia Commons (Public domain).
 **Facebook** (link cliccabile):
 
 ```
-Australian Open 1984, finale.
+Kooyong, dicembre 1984. Kevin Curren, sudafricano, uno dei servizi più potenti del circuito.
 
-Mats Wilander batte Kevin Curren 6-7 6-4 7-6 6-2.
-Allora l'Australian Open si giocava a dicembre, sull'erba di Kooyong.
-Sul sito la scheda completa e il video della partita.
+Wilander perde il primo set al tie-break, poi 6-4 7-6 6-2. Il secondo Australian Open di fila.
 
-https://stopvolley.it/partite/mats-wilander-vs-kevin-curren-australian-open-1984-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-11-28
+Sull'erba Wilander vincerà solo qui, in Australia. A Wimbledon non andrà mai oltre i quarti.
+
+Scheda e video: https://stopvolley.it/partite/mats-wilander-vs-kevin-curren-australian-open-1984-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-11-28
 
 Dove eravate quel giorno? Raccontatecelo nei commenti.
 
-Foto: Autore sconosciuto / Wikimedia Commons (Public domain).
+Foto: Mats Wilander · Autore sconosciuto / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #AustralianOpen #ClassicTennis #GrandSlam
 ```
@@ -3923,18 +4315,20 @@ Foto: Autore sconosciuto / Wikimedia Commons (Public domain).
 
 ### 2027-11-30 · martedì 19:30 · Il numero uno
 
-**Card**: `/api/social?t=player&f=4x5&k=IL+NUMERO+UNO&n=163-40&h=Boris+Becker&s=Slam+1980%E2%80%932002+%C2%B7+80%25+di+vittorie&foto=%2Ffoto-epoca%2Fboris-becker.jpg&cred=Mauritz+Antin+%2F+Wikimedia+Commons+%28CC+BY+4.0%29` (4x5)
+**Card**: `/api/social?t=player&f=4x5&k=IL+NUMERO+UNO&n=163-40&h=Boris+Becker&s=Slam+1980%E2%80%932002+%C2%B7+80%25+di+vittorie&foto=%2Ffoto-epoca%2Fboris-becker-2.jpg&cred=Boris+Becker+%C2%B7+Mauritz+Antin+%2F+Wikimedia+Commons+%28CC+BY+4.0%29` (4x5)
 
 ```
-Boris Becker, nei Grandi Slam dal 1980 al 2002: 163 vittorie, 40 sconfitte.
+Wimbledon a 17 anni, da non testa di serie. Il tuffo a rete, il servizio, il pugno chiuso.
 
-6 finali Slam vinte nell'archivio. Numero 1 del mondo.
+Nei Grandi Slam dal 1980 al 2002 Boris Becker ha vinto 163 partite e ne ha perse 40. Sei titoli, tre a Wimbledon.
 
-Scheda completa e tutte le partite: link in bio → stopvolley.it/giocatori/boris-becker
+E sette finali sul Centrale.
 
-Qual è la sua partita che non dimenticate?
+Tutte le sue partite: link in bio → stopvolley.it/giocatori/boris-becker
 
-Foto: Mauritz Antin / Wikimedia Commons (CC BY 4.0).
+Il Becker più bello: quello del 1985 o quello del 1989?
+
+Foto: Boris Becker · Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #TennisLegends #NumeroUno
 ```
@@ -3942,15 +4336,17 @@ Foto: Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 **Facebook** (link cliccabile):
 
 ```
-Boris Becker, nei Grandi Slam dal 1980 al 2002: 163 vittorie, 40 sconfitte.
+Wimbledon a 17 anni, da non testa di serie. Il tuffo a rete, il servizio, il pugno chiuso.
 
-6 finali Slam vinte nell'archivio. Numero 1 del mondo.
+Nei Grandi Slam dal 1980 al 2002 Boris Becker ha vinto 163 partite e ne ha perse 40. Sei titoli, tre a Wimbledon.
 
-Scheda completa e tutte le partite: https://stopvolley.it/giocatori/boris-becker?utm_source=facebook&utm_medium=social&utm_campaign=2027-11-30
+E sette finali sul Centrale.
 
-Qual è la sua partita che non dimenticate?
+Tutte le sue partite: https://stopvolley.it/giocatori/boris-becker?utm_source=facebook&utm_medium=social&utm_campaign=2027-11-30
 
-Foto: Mauritz Antin / Wikimedia Commons (CC BY 4.0).
+Il Becker più bello: quello del 1985 o quello del 1989?
+
+Foto: Boris Becker · Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #TennisLegends #NumeroUno
 ```
@@ -3961,19 +4357,20 @@ Foto: Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 
 ### 2027-12-05 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=erba&winner=Boris+Becker&loser=Stefan+Edberg&score=6-0+7-6+6-4&tourn=Wimbledon&year=1989&round=finale&foto=%2Ffoto-epoca%2Fboris-becker.jpg&cred=Mauritz+Antin+%2F+Wikimedia+Commons+%28CC+BY+4.0%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=erba&winner=Boris+Becker&loser=Stefan+Edberg&score=6-0+7-6+6-4&tourn=Wimbledon&year=1989&round=finale&foto=%2Ffoto-epoca%2Fboris-becker-2.jpg&cred=Boris+Becker+%C2%B7+Mauritz+Antin+%2F+Wikimedia+Commons+%28CC+BY+4.0%29` (4x5)
 
 ```
-Wimbledon 1989, finale.
+Seconda finale di fila tra Becker ed Edberg a Wimbledon. L'anno prima aveva vinto Edberg.
 
-Boris Becker batte Stefan Edberg 6-0 7-6 6-4.
-Sul sito la scheda completa e il video della partita.
+Questa volta Becker vince il primo set 6-0 e non si volta più: 6-0 7-6 6-4.
 
-Link in bio → stopvolley.it/partite/boris-becker-vs-stefan-edberg-wimbledon-1989-f
+Il suo terzo Wimbledon. Due mesi dopo vincerà anche gli US Open.
 
-L'avete vista in diretta? Con chi, e dove?
+Per rivederla: link in bio → stopvolley.it/partite/boris-becker-vs-stefan-edberg-wimbledon-1989-f
 
-Foto: Mauritz Antin / Wikimedia Commons (CC BY 4.0).
+La rivalità più bella degli anni '80: Becker–Edberg o Borg–McEnroe?
+
+Foto: Boris Becker · Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #Wimbledon #ClassicTennis #GrandSlam
 ```
@@ -3981,16 +4378,17 @@ Foto: Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 **Facebook** (link cliccabile):
 
 ```
-Wimbledon 1989, finale.
+Seconda finale di fila tra Becker ed Edberg a Wimbledon. L'anno prima aveva vinto Edberg.
 
-Boris Becker batte Stefan Edberg 6-0 7-6 6-4.
-Sul sito la scheda completa e il video della partita.
+Questa volta Becker vince il primo set 6-0 e non si volta più: 6-0 7-6 6-4.
 
-https://stopvolley.it/partite/boris-becker-vs-stefan-edberg-wimbledon-1989-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-12-05
+Il suo terzo Wimbledon. Due mesi dopo vincerà anche gli US Open.
 
-L'avete vista in diretta? Con chi, e dove?
+Per rivederla: https://stopvolley.it/partite/boris-becker-vs-stefan-edberg-wimbledon-1989-f?utm_source=facebook&utm_medium=social&utm_campaign=2027-12-05
 
-Foto: Mauritz Antin / Wikimedia Commons (CC BY 4.0).
+La rivalità più bella degli anni '80: Becker–Edberg o Borg–McEnroe?
+
+Foto: Boris Becker · Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis80s #Wimbledon #ClassicTennis #GrandSlam
 ```

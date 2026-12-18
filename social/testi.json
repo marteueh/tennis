@@ -1,0 +1,438 @@
+{
+ "_nota": "Testi scritti a mano per i post del calendario. Chiave = chiave del post. titolo: riga grande della card (solo statistiche). testo: corpo della didascalia, senza link, domanda e crediti (li aggiunge il generatore). domanda: facoltativa, altrimenti a rotazione. Fatti verificati il 18/12/2026 su fonti giornalistiche (ESPN, Tennis Majors, Sports Illustrated, Roland-Garros, Wimbledon, ATP).",
+ "stat:ace_sconfitto:andre-agassi-vs-pete-sampras-australian-open-2000-sf": {
+  "titolo": "ace. Non sono bastati.",
+  "testo": "Trentasette volte Agassi ha guardato passare la palla senza toccarla.\n\nE alla fine ha vinto lui: 6-4 3-6 6-7 7-6 6-1, semifinale degli Australian Open 2000. Nel quinto set Sampras ha fatto un game.\n\nIn finale Agassi avrebbe battuto Kafelnikov.",
+  "domanda": "Il servizio più bello degli anni '90: Sampras, Ivanišević o Krajicek?"
+ },
+ "match:mats-wilander-vs-ivan-lendl-australian-open-1983-f": {
+  "testo": "Dicembre 1983, erba di Kooyong. L'Australian Open si gioca prima di Natale e molti dei big restano a casa.\n\nWilander ha 19 anni e un Roland Garros già in tasca. Dall'altra parte c'è Lendl, che a quel punto ha perso tre finali Slam e non ne ha vinta nessuna.\n\n6-1 6-4 6-4. La quarta finale persa, per Lendl. Il primo Slam arriverà sei mesi dopo, a Parigi."
+ },
+ "stat:durata:boris-becker-vs-omar-camporese-australian-open-1991-r32": {
+  "titolo": "Becker contro Camporese",
+  "testo": "Il bolognese Omar Camporese, 22 anni, contro Boris Becker. Terzo turno, Melbourne 1991.\n\nDue tie-break a Becker, poi Camporese gli lascia zero game nel terzo set e vince anche il quarto. Al quinto non c'è tie-break: si va avanti fino al 14-12.\n\n5 ore e 11 minuti, record del torneo per più di vent'anni. Due settimane dopo Becker vinceva il titolo e diventava numero 1 del mondo per la prima volta.",
+  "domanda": "Vi ricordate Camporese? Che giocatore era?"
+ },
+ "match:jim-courier-vs-stefan-edberg-australian-open-1992-f": {
+  "testo": "Finale 1992. Jim Courier batte il campione uscente Stefan Edberg in quattro set, 6-3 3-6 6-4 6-2.\n\nPoi esce dallo stadio e si tuffa nel fiume Yarra. Un mese dopo è numero 1 del mondo.\n\nIl tennis da fondo campo, potente e martellante, si prende il cemento: è l'inizio di un'altra epoca.",
+  "domanda": "Il tuffo nello Yarra: ve lo ricordavate?"
+ },
+ "stat:upset:alex-kim-vs-yevgeny-kafelnikov-australian-open-2002-r64": {
+  "titolo": "contro il numero 4. Ha vinto lui.",
+  "testo": "Alex Kim veniva dalle qualificazioni e da una laurea in economia a Stanford. Numero 234 del mondo.\n\nKafelnikov era la testa di serie numero 4 e aveva vinto a Melbourne nel 1999. 6-3 7-5 6-3, in tre set.\n\nCon quella sconfitta, per la prima volta in 97 anni di torneo, nessuna delle prime cinque teste di serie arrivava al terzo turno.",
+  "domanda": "La sorpresa più grande che avete visto in uno Slam?"
+ },
+ "match:andre-agassi-vs-pete-sampras-australian-open-1995-f": {
+  "testo": "Prima volta di Agassi agli Australian Open. Testa rasata, bandana sparita, e la vittoria alla prima partecipazione.\n\nIn finale c'è Sampras, il numero 1. Agassi perde il primo set e poi non lo lascia più respirare: 4-6 6-1 7-6 6-4.\n\nLa loro seconda finale Slam, dopo quella degli US Open 1990. Con questa, uno a uno.",
+  "domanda": "Agassi coi capelli lunghi o rasato?"
+ },
+ "stat:ace:bryan-shelton-vs-paolo-cane-australian-open-1991-r128": {
+  "titolo": "ace a Paolo Canè",
+  "testo": "Primo turno a Melbourne, 1991. Bryan Shelton, americano dell'Alabama, contro Paolo Canè.\n\nCanè perde 7-6 4-6 6-3 6-4 e incassa 40 ace. Nel nostro archivio nessuna partita degli Australian Open, fino al 2002, ne conta di più.\n\nE il 1991 è proprio il primo anno in cui gli ace vengono contati ufficialmente.",
+  "domanda": "Canè, Camporese, Pescosolido: chi era il vostro italiano di quegli anni?"
+ },
+ "match:boris-becker-vs-ivan-lendl-australian-open-1991-f": {
+  "testo": "Due settimane, 5 ore e 11 minuti contro Camporese al terzo turno, e alla fine Lendl in finale.\n\nBecker perde il primo set 1-6, poi vince i tre successivi 6-4. È il suo primo titolo in Australia.\n\nIl lunedì successivo la classifica dice: Boris Becker, numero 1 del mondo. Per la prima volta."
+ },
+ "stat:bp:hicham-arazi-vs-francisco-clavet-australian-open-1998-r32": {
+  "titolo": "palle break salvate su 31",
+  "testo": "Hicham Arazi, mancino di Casablanca, uno dei rovesci più belli che si siano visti in quegli anni.\n\nContro Francisco Clavet concede 31 palle break. Ne salva 24. Sotto due set a uno, vince gli ultimi due 6-2 6-1.\n\nIl talento, a volte, è anche resistere.",
+  "domanda": "Il rovescio a una mano più bello degli anni '90?"
+ },
+ "match:stefan-edberg-vs-mats-wilander-australian-open-1985-f": {
+  "testo": "Kooyong, dicembre 1985. Due svedesi in finale, uno di 19 anni e uno di 21.\n\nEdberg serve e scende a rete, sempre. Wilander, campione delle due edizioni precedenti, non trova il modo: 6-4 6-3 6-3.\n\nIl primo Slam di Stefan Edberg. E l'ultima finale sull'erba di Kooyong giocata a dicembre: dal 1987 il torneo si sposta a gennaio."
+ },
+ "stat:ace_sconfitto:albert-portas-vs-gustavo-kuerten-australian-open-2000-r128": {
+  "titolo": "ace. E fuori al primo turno.",
+  "testo": "Guga Kuerten, testa di serie numero 5. Primo turno contro Albert Portas, numero 90 del mondo.\n\nKuerten vince i primi due set. Al tie-break del quarto ha tre match point. Li perde tutti, e perde anche il quinto.\n\n30 ace, nel tabellino. Non sono serviti.",
+  "domanda": "Guga sul cemento: lo avete mai visto dal vivo?"
+ },
+ "match:pete-sampras-vs-michael-chang-australian-open-1995-sf": {
+  "testo": "Due giorni prima, nei quarti contro Courier, Sampras aveva giocato piangendo: il suo allenatore Tim Gullikson si era sentito male ed era tornato in America. Più tardi gli avrebbero diagnosticato un tumore al cervello.\n\nIn semifinale c'è Michael Chang. Sampras perde il primo set al tie-break e vince i tre successivi.\n\nIn finale lo aspettava Agassi.",
+  "domanda": "Vi ricordate le lacrime di Sampras in quei quarti?"
+ },
+ "stat:durata:john-mcenroe-vs-emilio-sanchez-australian-open-1992-r16": {
+  "titolo": "McEnroe, a quasi 33 anni",
+  "testo": "John McEnroe ha quasi 33 anni ed è al suo ultimo Australian Open. Agli ottavi c'è Emilio Sánchez, testa di serie numero 13.\n\nDue set a McEnroe, due a Sánchez. Il quinto finisce 8-6. In mezzo, tre match point per Sánchez e sei per McEnroe.\n\n4 ore e 42 minuti. Poi i quarti, persi con Wayne Ferreira.",
+  "domanda": "McEnroe dei primi anni '80 o quello dell'ultimo giro?"
+ },
+ "match:andre-agassi-vs-yevgeny-kafelnikov-australian-open-2000-f": {
+  "testo": "Roland Garros 1999 vinto. Wimbledon 1999 in finale. US Open 1999 vinto. Australian Open 2000: di nuovo in finale.\n\nQuattro finali Slam di fila per Andre Agassi, a 29 anni, dopo essere sceso al numero 141 del mondo appena due stagioni prima.\n\nKafelnikov, campione uscente, vince il primo set. Agassi gli lascia nove game nei tre successivi."
+ },
+ "stat:upset:michiel-schapers-vs-boris-becker-australian-open-1985-r64": {
+  "titolo": "il campione di Wimbledon. Fuori.",
+  "testo": "Novembre 1985. Boris Becker ha appena vinto Wimbledon, a 17 anni, ed è atteso a Melbourne.\n\nSecondo turno contro un olandese, numero 188 del mondo: Michiel Schapers. Cinque set, 3-6 6-4 7-6 4-6 6-3.\n\nIn Olanda lo chiamarono per farsi spiegare com'era andata. Schapers arrivò fino ai quarti, il miglior risultato della sua carriera.",
+  "domanda": "Chi aveva scommesso su Schapers?"
+ },
+ "match:ivan-lendl-vs-stefan-edberg-australian-open-1990-f": {
+  "testo": "La finale che non è finita. Lendl avanti 4-6 7-6 5-2, Edberg si ferma: uno strappo agli addominali, non riesce più a servire.\n\nÈ l'ottavo e ultimo Slam di Ivan Lendl. Il secondo di fila in Australia.\n\nUna vittoria piena a metà. Ma nel conto finale vale uguale.",
+  "domanda": "Un titolo vinto per ritiro vale come gli altri?"
+ },
+ "stat:ace:goran-ivanisevic-vs-christian-ruud-australian-open-1997-r16": {
+  "titolo": "ace. Agli ottavi.",
+  "testo": "Mancino, alto un metro e 93, Goran Ivanišević contro il norvegese Christian Ruud.\n\nRuud vince il primo set e il terzo. Goran risponde a modo suo: 39 ace, cinque set, 4-6 6-2 6-7 6-3 6-3.\n\nSe il cognome Ruud vi dice qualcosa è normale: è il padre di Casper.",
+  "domanda": "Chi rispondeva meglio al servizio di Goran?"
+ },
+ "match:pete-sampras-vs-carlos-moya-australian-open-1997-f": {
+  "testo": "Carlos Moyà, 20 anni, non testa di serie. Al primo turno aveva eliminato Becker, campione uscente. Poi altre cinque vittorie fino alla finale.\n\nLì trova Sampras. 6-2 6-3 6-3, in un'ora e 26 minuti.\n\nMoyà si rifarà un anno dopo, a Parigi."
+ },
+ "stat:bp:darren-cahill-vs-andrei-cherkasov-australian-open-1991-r64": {
+  "titolo": "volte nei guai. 6 volte break.",
+  "testo": "Darren Cahill, australiano, sotto 4-6 2-6 contro il russo Andrei Cherkasov, davanti al pubblico di casa.\n\nNe esce 6-3 7-5 7-5. Nel frattempo concede 29 palle break e ne salva 23.\n\nAnni dopo diventerà l'allenatore di Hewitt e di Agassi: uno che di partite rimesse in piedi se ne intendeva.",
+  "domanda": "Rimonte da due set sotto: quale vi è rimasta in mente?"
+ },
+ "match:mats-wilander-vs-pat-cash-australian-open-1988-f": {
+  "testo": "Gennaio 1988, Flinders Park. Nuovo stadio, nuovo cemento, la prima finale dopo l'addio all'erba di Kooyong.\n\nPat Cash, l'australiano campione di Wimbledon, contro Mats Wilander. Cinque set: 6-3 6-7 3-6 6-1 8-6.\n\nÈ il primo dei tre Slam che Wilander vince quell'anno. A settembre sarà numero 1.",
+  "domanda": "Kooyong o Flinders Park: l'erba vi manca?"
+ },
+ "stat:ace_sconfitto:pete-sampras-vs-todd-martin-roland-garros-1996-r32": {
+  "titolo": "ace sulla terra. E ha perso.",
+  "testo": "Todd Martin, finalista agli Australian Open 1994, gioca un primo set quasi perfetto contro Sampras. E serve 27 ace sulla terra rossa.\n\nSampras salva due set point nel terzo e vince 3-6 6-4 7-5 4-6 6-2.\n\nQuel Roland Garros lo porterà fino alla semifinale: il migliore della sua carriera a Parigi.",
+  "domanda": "Sampras sulla terra: sottovalutato o giusto così?"
+ },
+ "match:ivan-lendl-vs-john-mcenroe-roland-garros-1984-f": {
+  "testo": "John McEnroe nel 1984 perde tre partite in tutto l'anno. Questa è una.\n\nVince i primi due set 6-3 6-2. Lendl sembra fuori dalla partita, e da tutte le finali: ne ha perse quattro.\n\nPoi 6-4 7-5 7-5. Il primo Slam di Ivan Lendl. McEnroe a Parigi non vincerà mai.",
+  "domanda": "La finale persa che vi brucia ancora?"
+ },
+ "stat:durata:alex-corretja-vs-hernan-gumy-roland-garros-1998-r32": {
+  "titolo": "Il match più lungo di Parigi",
+  "testo": "Terzo turno 1998, Àlex Corretja contro l'argentino Hernán Gumy.\n\nIl primo set dura poco, 6-1. Poi tre set e due tie-break, e un quinto che finisce 9-7.\n\n5 ore e 31 minuti: allora la partita più lunga nella storia del Roland Garros. Corretja arriverà fino alla finale.",
+  "domanda": "Cinque ore e mezza davanti alla TV: vi è mai successo?"
+ },
+ "match:jim-courier-vs-andre-agassi-roland-garros-1991-f": {
+  "testo": "Due americani in finale a Parigi, compagni di accademia da Bollettieri.\n\nAgassi è avanti due set a uno. Poi la partita cambia padrone: 3-6 6-4 2-6 6-1 6-4.\n\nIl primo Slam di Courier. La seconda finale di fila persa a Parigi da Agassi.",
+  "domanda": "Quanto conta una pausa per pioggia?"
+ },
+ "stat:upset:mariano-zabaleta-vs-petr-korda-roland-garros-1998-r128": {
+  "titolo": "dalle qualificazioni. Fuori il n.2.",
+  "testo": "Petr Korda, a gennaio, aveva vinto gli Australian Open. A Parigi è testa di serie numero 2.\n\nPrimo turno: Mariano Zabaleta, argentino, 20 anni, dalle qualificazioni. 6-0 6-2 per lui. Korda vince il terzo e il quarto. Al quinto, 6-3 Zabaleta.\n\nTre mesi dopo Korda perderà al primo turno anche a New York, con un altro giocatore uscito dalle qualificazioni.",
+  "domanda": "Il primo turno più crudele che ricordate?"
+ },
+ "match:yannick-noah-vs-mats-wilander-roland-garros-1983-f": {
+  "testo": "Ultimo punto, Yannick Noah cade in ginocchio. Suo padre Zacharie scende in campo e lo abbraccia.\n\nWilander era il campione uscente. Finisce 6-2 7-5 7-6.\n\nUn francese che vince il Roland Garros. Da allora nessun francese ha più vinto uno Slam in singolare.",
+  "domanda": "Dove eravate il giorno di Noah?"
+ },
+ "stat:ace:andy-roddick-vs-michael-chang-roland-garros-2001-r64": {
+  "titolo": "ace. Sulla terra. A 18 anni.",
+  "testo": "Andy Roddick ha 18 anni e i crampi alle gambe. Tra un punto e l'altro si piega dal dolore.\n\nDall'altra parte c'è Michael Chang, che proprio a Parigi, nel 1989, aveva battuto Lendl coi crampi. Roddick aveva detto che quella partita era stata una delle sue ispirazioni.\n\nVince Roddick al quinto, 7-5, con 37 ace. Al turno dopo si ritira.",
+  "domanda": "Roddick: talento sprecato o carriera giusta?"
+ },
+ "match:bjorn-borg-vs-ivan-lendl-roland-garros-1981-f": {
+  "testo": "Il sesto Roland Garros di Björn Borg. Davanti, un Lendl di 21 anni alla sua prima finale Slam.\n\nCinque set, 6-1 4-6 6-2 3-6 6-1.\n\nNessuno lo sapeva, ma era l'ultimo Slam vinto da Borg. Un anno e mezzo dopo, a 26 anni, avrebbe smesso.",
+  "domanda": "Perché Borg ha smesso così presto? Voi che idea vi siete fatti?"
+ },
+ "stat:bp:slava-dosedel-vs-greg-rusedski-roland-garros-2000-r128": {
+  "titolo": "palle break. Ne cede 3.",
+  "testo": "Greg Rusedski, uno dei servizi più veloci del circuito, sulla terra non si trova a casa. Eppure a Slava Doseděl crea 25 palle break.\n\nDoseděl ne salva 22 e vince in tre set: 6-3 7-6 7-6, con un tie-break chiuso 12-10.\n\nUna partita intera passata sull'orlo, senza mai cadere.",
+  "domanda": "Meglio vincere facile o vincere così?"
+ },
+ "match:andres-gomez-vs-andre-agassi-roland-garros-1990-f": {
+  "testo": "Andrés Gómez ha 30 anni ed è alla sua prima finale Slam. Dall'altra parte Agassi, 20 anni, completi colorati e capelli lunghi.\n\nAnni dopo Agassi racconterà che quel giorno giocava con il terrore che gli cadesse il parrucchino.\n\nVince Gómez, 6-3 2-6 6-4 6-4. Il primo Slam di un giocatore dell'Ecuador.",
+  "domanda": "Avevate letto «Open» di Agassi? Che effetto vi ha fatto?"
+ },
+ "stat:ace_sconfitto:pete-sampras-vs-jim-courier-roland-garros-1996-qf": {
+  "titolo": "ace. E Sampras rimonta.",
+  "testo": "Quarti di finale, 1996. Courier vince i primi due set: Sampras sulla terra sembra finito, come tante altre volte.\n\nInvece rimonta: 6-7 4-6 6-4 6-4 6-4, in tre ore e mezza. Courier ci mette dentro 27 ace e non bastano.\n\nÈ la sola semifinale di Sampras a Parigi in tutta la carriera.",
+  "domanda": "La rimonta più bella che avete visto da due set sotto?"
+ },
+ "match:mats-wilander-vs-guillermo-vilas-roland-garros-1982-f": {
+  "testo": "Mats Wilander ha 17 anni e non è testa di serie. In semifinale, su un match point a suo favore, chiede all'arbitro di far ripetere il punto: la palla di Clerc, dice, era buona.\n\nIn finale c'è Guillermo Vilas. Perde il primo set 1-6, poi 7-6 6-0 6-4.\n\nIl più giovane vincitore del Roland Garros, fino ad allora.",
+  "domanda": "Il gesto di fair play più bello che ricordate?"
+ },
+ "stat:durata:marcos-ondruska-vs-ivan-ljubicic-roland-garros-2001-r128": {
+  "titolo": "Sotto due set. Poi 10-8.",
+  "testo": "Primo turno al Roland Garros 2001. Ivan Ljubičić vince i primi due set 6-2 6-2 contro il sudafricano Marcos Ondruska.\n\nOndruska vince il terzo, poi il quarto al tie-break. Il quinto finisce 10-8.\n\n4 ore e 51 minuti per un primo turno. Sui campi laterali, lontano dalle telecamere.",
+  "domanda": "Avete mai visto una partita dal campo laterale di uno Slam?"
+ },
+ "match:ivan-lendl-vs-mikael-pernfors-roland-garros-1986-f": {
+  "testo": "Mikael Pernfors arrivava dai campionati universitari americani, dove aveva vinto due titoli con la University of Georgia. Al primo Roland Garros arriva fino in finale.\n\nLì c'è Lendl, numero 1 del mondo. 6-3 6-2 6-4, senza storia.\n\nIl secondo Roland Garros di Lendl. Ne vincerà un terzo l'anno dopo."
+ },
+ "stat:upset:henri-leconte-vs-michael-stich-roland-garros-1992-r32": {
+  "titolo": "con una wild card. E la schiena rotta.",
+  "testo": "Henri Leconte, finalista nel 1988, arriva a Parigi nel 1992 con la schiena operata, una wild card e una classifica crollata al numero 200.\n\nAl terzo turno trova Michael Stich, campione di Wimbledon in carica. 7-6 6-4 6-4.\n\nLeconte arriverà fino alla semifinale, sostenuto da tutto lo stadio.",
+  "domanda": "Leconte: il giocatore più divertente di quegli anni?"
+ },
+ "match:michael-chang-vs-stefan-edberg-roland-garros-1989-f": {
+  "testo": "Agli ottavi, contro Lendl, coi crampi, aveva servito dal basso. In finale c'è Stefan Edberg.\n\nChang perde il secondo e il terzo set ed è sotto due set a uno. Ne esce 6-4 6-2.\n\nA 17 anni e 3 mesi diventa il più giovane vincitore di uno Slam maschile. Un record che regge ancora.",
+  "domanda": "Il servizio dal basso di Chang: furbizia o genio?"
+ },
+ "stat:ace:marc-kevin-goellner-vs-jordi-burillo-roland-garros-1998-r128": {
+  "titolo": "ace sulla terra rossa",
+  "testo": "Sulla terra di Parigi gli ace di solito si contano sulle dita.\n\nMarc-Kevin Goellner, tedesco nato in Brasile, ne serve 29 al primo turno contro lo spagnolo Jordi Burillo. Vince 6-7 6-3 6-2 6-3.\n\nNell'archivio del Roland Garros solo una partita ne conta di più.",
+  "domanda": "Un giocatore minore che vi piaceva più dei campioni?"
+ },
+ "match:andre-agassi-vs-andrei-medvedev-roland-garros-1999-f": {
+  "testo": "Due anni prima Andre Agassi era sceso al numero 141 del mondo e giocava i Challenger.\n\nIn finale perde i primi due set 1-6 2-6 contro Andrej Medvedev. Poi 6-4 6-3 6-4.\n\nCon questo titolo Agassi ha vinto tutti e quattro gli Slam. Prima di lui, in era Open, c'era riuscito solo Rod Laver.",
+  "domanda": "La rimonta di Agassi: la ricordate in diretta?"
+ },
+ "stat:bp:bohdan-ulihrach-vs-bjorn-phau-roland-garros-2000-r128": {
+  "titolo": "palle break. Ne salva 22.",
+  "testo": "Primo turno a Parigi, 2000. Il ceco Bohdan Ulihrach contro un tedesco di 20 anni, Björn Phau.\n\nPhau gli costruisce 28 palle break. Ulihrach ne salva 22 e vince in quattro set, 6-4 6-1 5-7 6-4.\n\nSono le partite di cui non si ricorda nessuno. Per questo le teniamo noi.",
+  "domanda": "C'è una partita minore che ricordate solo voi?"
+ },
+ "match:mats-wilander-vs-ivan-lendl-roland-garros-1985-f": {
+  "testo": "Lendl campione in carica, numero 2 del mondo. Wilander perde il primo set 3-6.\n\nPoi Lendl non vince più un set: 6-4 6-2 6-2. Il secondo Roland Garros di Wilander, tre anni dopo il primo.\n\nDue anni dopo Lendl si prenderà la rivincita, nella stessa finale.",
+  "domanda": "Wilander o Lendl: per chi tifavate negli anni '80?"
+ },
+ "stat:ace_sconfitto:thomas-muster-vs-marc-kevin-goellner-roland-garros-1997-r128": {
+  "titolo": "ace al Re della terra",
+  "testo": "Thomas Muster, campione del Roland Garros nel 1995, sulla terra per tre anni ha battuto quasi tutti.\n\nAl primo turno del 1997 c'è Marc-Kevin Goellner, che gli serve 25 ace e lo porta al quinto set. Vince Muster: 4-6 7-6 6-2 6-7 6-4.\n\nDue turni dopo lo eliminerà un brasiliano che nessuno conosceva: Gustavo Kuerten.",
+  "domanda": "Muster sulla terra: il più forte di quegli anni?"
+ },
+ "match:sergi-bruguera-vs-jim-courier-roland-garros-1993-f": {
+  "testo": "Jim Courier ha vinto le ultime due edizioni e cerca la terza di fila.\n\nSergi Bruguera, spagnolo, 22 anni, gli lascia un set, poi un altro. E chiude 6-3 al quinto.\n\nIl primo Slam di Bruguera. L'anno dopo vincerà ancora.",
+  "domanda": "Bruguera o Muster: chi era il vero re della terra?"
+ },
+ "stat:durata:andrei-cherkasov-vs-jordi-arrese-roland-garros-1992-r128": {
+  "titolo": "per un primo turno",
+  "testo": "Andrej Čerkasov, russo, contro Jordi Arrese, che pochi mesi dopo vincerà l'argento alle Olimpiadi di Barcellona.\n\nPrimo turno a Parigi. Due set a Čerkasov, due ad Arrese, l'ultimo al tie-break. Poi il quinto, 6-3.\n\n4 ore e 48 minuti. Al primo turno.",
+  "domanda": "Vi ricordate Čerkasov? Il rovescio, almeno?"
+ },
+ "match:bjorn-borg-vs-vitas-gerulaitis-roland-garros-1980-f": {
+  "testo": "Il quinto Roland Garros di Björn Borg, il terzo di fila.\n\nDall'altra parte Vitas Gerulaitis, l'amico newyorkese delle notti allo Studio 54. 6-4 6-1 6-2.\n\nUn mese dopo Borg vincerà il quinto Wimbledon di fila, al tie-break più famoso della storia.",
+  "domanda": "Borg aveva un punto debole? Diteci quale."
+ },
+ "stat:upset:eric-winogradsky-vs-stefan-edberg-roland-garros-1987-r64": {
+  "titolo": "il numero 3. In tre set.",
+  "testo": "Stefan Edberg, numero 3 del mondo, ha appena vinto due Australian Open.\n\nA Parigi incontra un francese numero 152 del mondo, Éric Winogradsky. Tre set: 7-6 7-6 7-5.\n\nWinogradsky perderà il turno dopo. Ma quel giorno era lui il protagonista.",
+  "domanda": "Edberg sulla terra: avrebbe mai potuto vincere Parigi?"
+ },
+ "match:mats-wilander-vs-henri-leconte-roland-garros-1988-f": {
+  "testo": "Henri Leconte, mancino, imprevedibile, idolo di casa. Tutto lo stadio è con lui.\n\nWilander non gli lascia spazio: 7-5 6-2 6-1.\n\nIl terzo Roland Garros di Wilander e il secondo dei tre Slam di quel 1988.",
+  "domanda": "Leconte: genio o incompiuto?"
+ },
+ "stat:ace:marc-kevin-goellner-vs-mark-woodforde-roland-garros-1993-r32": {
+  "titolo": "ace. Di nuovo lui.",
+  "testo": "Ancora Marc-Kevin Goellner, ancora ace sulla terra di Parigi. Questa volta sono 29 contro l'australiano Mark Woodforde, metà della coppia dei Woodies.\n\nCinque set, 3-6 7-6 6-3 6-7 7-5.\n\nIn doppio, con Todd Woodbridge, Woodforde vincerà undici Slam.",
+  "domanda": "I Woodies: la coppia di doppio più forte di sempre?"
+ },
+ "match:jim-courier-vs-petr-korda-roland-garros-1992-f": {
+  "testo": "Courier difende il titolo. In finale trova il mancino ceco Petr Korda.\n\nFinisce in un'ora e 59 minuti: 7-5 6-2 6-1.\n\nIl secondo Roland Garros di fila per Jim Courier. Quell'anno era il numero 1 del mondo."
+ },
+ "stat:ace_sconfitto:magnus-norman-vs-goran-ivanisevic-wimbledon-1997-r64": {
+  "titolo": "ace. Fuori al secondo turno.",
+  "testo": "Goran Ivanišević è la testa di serie numero 2 di Wimbledon 1997.\n\nAl secondo turno trova lo svedese Magnus Norman. Goran serve 46 ace e porta la partita al quinto set. Che finisce 14-12. Per Norman.\n\nTre anni dopo Norman sarà finalista al Roland Garros e numero 2 del mondo.",
+  "domanda": "Quanti ace servono per vincere una partita?"
+ },
+ "match:pete-sampras-vs-andre-agassi-wimbledon-1999-f": {
+  "testo": "Agassi arriva in finale da campione del Roland Garros. Sampras non gli lascia niente: 6-3 6-4 7-5, in un'ora e 55 minuti.\n\nSesto Wimbledon per Sampras, dodicesimo Slam. Raggiunge Roy Emerson, il record di allora."
+ },
+ "stat:durata:mark-philippoussis-vs-sjeng-schalken-wimbledon-2000-r32": {
+  "titolo": "20-18 al quinto",
+  "testo": "Mark Philippoussis contro l'olandese Sjeng Schalken, Wimbledon 2000.\n\nIl quinto set dura più di due ore e finisce 20-18: 38 game, all'epoca il set decisivo più lungo nella storia del torneo.\n\nDieci anni dopo Isner e Mahut lo avrebbero cancellato, chiudendo il loro quinto set 70-68.",
+  "domanda": "Il tie-break al quinto: giusto o no?"
+ },
+ "match:boris-becker-vs-ivan-lendl-wimbledon-1986-f": {
+  "testo": "Un anno prima, a 17 anni, Becker aveva vinto Wimbledon da non testa di serie. Ora lo difende.\n\nIn finale c'è Lendl, numero 1 del mondo, che sull'erba non ha mai vinto niente. 6-4 6-3 7-5.\n\nLendl a Wimbledon arriverà in finale ancora una volta, nel 1987. Mai il titolo.",
+  "domanda": "Lendl senza Wimbledon: il più grande «quasi» della storia?"
+ },
+ "stat:upset:pat-cash-vs-mats-wilander-wimbledon-1986-r16": {
+  "titolo": "Tre settimane dopo l'appendicite",
+  "testo": "Il 2 giugno 1986 Pat Cash viene operato d'urgenza di appendicite, a Londra. È numero 413 del mondo, entra a Wimbledon con una wild card.\n\nAgli ottavi trova Mats Wilander, numero 2: 4-6 7-5 6-4 6-3.\n\nLa sua classifica salta di oltre 300 posizioni in un torneo. L'anno dopo Wimbledon lo vincerà.",
+  "domanda": "Il ritorno più incredibile che avete visto?"
+ },
+ "match:bjorn-borg-vs-john-mcenroe-wimbledon-1980-f": {
+  "testo": "Quarto set, tie-break: 18-16 per McEnroe, che annulla cinque match point a Borg.\n\nChiunque altro sarebbe crollato. Borg vince il quinto 8-6.\n\nIl quinto Wimbledon di fila. Per molti la partita più bella di sempre.",
+  "domanda": "Borg o McEnroe? Una parola sola."
+ },
+ "stat:ace:goran-ivanisevic-vs-andy-roddick-wimbledon-2001-r32": {
+  "titolo": "ace. Era entrato con una wild card.",
+  "testo": "Wimbledon 2001. Goran Ivanišević è numero 125 del mondo e il torneo gli dà una wild card per le sue tre finali perse.\n\nAl terzo turno c'è Andy Roddick, 18 anni. Goran vince in quattro set, con 42 ace.\n\nDieci giorni dopo diventa il primo giocatore con una wild card a vincere Wimbledon.",
+  "domanda": "Dove eravate il lunedì della finale Ivanišević–Rafter?"
+ },
+ "match:pete-sampras-vs-jim-courier-wimbledon-1993-f": {
+  "testo": "Sampras ha 21 anni e ha vinto un solo Slam, gli US Open 1990.\n\nDue tie-break vinti, un set perso, poi 6-3. È il suo primo Wimbledon.\n\nNe vincerà sette. Courier, invece, non arriverà mai più in una finale Slam."
+ },
+ "stat:bp:roger-federer-vs-xavier-malisse-wimbledon-2001-r64": {
+  "titolo": "palle break. Aveva 19 anni.",
+  "testo": "Prima del 2001 Roger Federer non aveva mai vinto una partita a Wimbledon.\n\nAl secondo turno trova il belga Xavier Malisse: due set avanti, poi due persi. Concede 26 palle break e ne salva 22. Vince il quinto 6-3.\n\nDue turni dopo, contro Sampras, sarebbe cominciata un'altra storia.",
+  "domanda": "Il primo Federer, coi capelli lunghi: chi l'aveva visto arrivare?"
+ },
+ "match:stefan-edberg-vs-boris-becker-wimbledon-1988-f": {
+  "testo": "La prima delle tre finali di fila tra Edberg e Becker a Wimbledon. Piove, la partita si chiude il lunedì.\n\nBecker vince il primo set. Edberg poi 7-6 6-4 6-2, tutto servizio e volée.\n\nIl primo Wimbledon di Stefan Edberg.",
+  "domanda": "Edberg o Becker: chi giocava meglio a rete?"
+ },
+ "stat:ace_sconfitto:goran-ivanisevic-vs-richard-krajicek-wimbledon-1998-sf": {
+  "titolo": "ace. Il quinto set finisce 15-13.",
+  "testo": "Semifinale 1998, due servizi tra i più temuti del circuito. Krajicek era il campione del 1996.\n\nIvanišević vince i primi due set, Krajicek i due successivi. Il quinto dura un'ora e 19 minuti: 15-13 per Goran.\n\nKrajicek ci mette dentro 42 ace. In finale Ivanišević perderà con Sampras: la sua terza finale persa a Wimbledon.",
+  "domanda": "Era più bello il tennis di servizio o quello di oggi?"
+ },
+ "match:jimmy-connors-vs-john-mcenroe-wimbledon-1982-f": {
+  "testo": "Otto anni dopo il primo titolo, Jimmy Connors torna a vincere Wimbledon. Ha 29 anni, McEnroe è il campione in carica.\n\nCinque set, 3-6 6-3 6-7 7-6 6-4. Connors salva la partita nel tie-break del quarto.\n\nDue americani, due caratteri impossibili. Il pubblico inglese non sapeva per chi tifare.",
+  "domanda": "Connors o McEnroe: chi era più insopportabile, e chi più amato?"
+ },
+ "stat:durata:tim-henman-vs-jim-courier-wimbledon-1999-r16": {
+  "titolo": "in tre giorni, per la pioggia",
+  "testo": "Tim Henman contro Jim Courier, ottavi di Wimbledon 1999. Mezza Inghilterra davanti alla TV.\n\nLa pioggia la spezza in tre giorni. Henman salva tre match point e chiude il quinto 9-7.\n\n4 ore e 30 minuti. In semifinale lo aspettava Sampras.",
+  "domanda": "«Come on Tim!»: avete mai tifato Henman?"
+ },
+ "match:pete-sampras-vs-patrick-rafter-wimbledon-2000-f": {
+  "testo": "Sampras gioca con una tendinite alla gamba, Rafter vince il primo set al tie-break 12-10.\n\nPoi Sampras ne vince tre. Gli ultimi punti si giocano quasi al buio, verso le nove di sera.\n\nSettimo Wimbledon, tredicesimo Slam. Il record di Roy Emerson è superato.",
+  "domanda": "Il record di Sampras: pensavate che qualcuno lo avrebbe mai battuto?"
+ },
+ "stat:upset:doug-flach-vs-andre-agassi-wimbledon-1996-r128": {
+  "titolo": "dalle qualificazioni. Fuori Agassi.",
+  "testo": "Primo turno di Wimbledon 1996. Doug Flach, americano, numero 281 del mondo, uscito dalle qualificazioni.\n\nDall'altra parte Andre Agassi, testa di serie numero 3. Flach perde il primo set 2-6 e vince i successivi tre: 7-6 6-4 7-6.\n\nNello stesso turno uscirono anche Courier e Chang.",
+  "domanda": "Il primo turno degli Slam: lo seguivate o aspettavate la seconda settimana?"
+ },
+ "match:pat-cash-vs-ivan-lendl-wimbledon-1987-f": {
+  "testo": "Ultimo punto, e Pat Cash fa una cosa che non aveva mai fatto nessuno: si arrampica sugli spalti fino al box della sua famiglia.\n\n7-6 6-2 7-5 a Lendl, numero 1 del mondo. Un anno prima Cash era fuori dalle prime 400.\n\nDa allora lo hanno imitato in tanti.",
+  "domanda": "La bandana a scacchi di Cash: qualcuno l'aveva comprata?"
+ },
+ "stat:ace:goran-ivanisevic-vs-daniel-vacek-wimbledon-1998-r32": {
+  "titolo": "ace in quattro set",
+  "testo": "Terzo turno di Wimbledon 1998, il ceco Daniel Vacek.\n\nQuattro set, 6-7 7-6 6-3 6-4, e 42 ace di Goran Ivanišević. Più di dieci a set.\n\nQuell'anno arriverà in finale. La perderà con Sampras in cinque set.",
+  "domanda": "Goran: il servizio mancino più forte di sempre?"
+ },
+ "match:john-mcenroe-vs-bjorn-borg-wimbledon-1981-f": {
+  "testo": "Borg ha vinto Wimbledon cinque volte di fila. A Wimbledon non perde una partita da cinque anni.\n\nMcEnroe vince 4-6 7-6 7-6 6-4. La serie si ferma a 41 vittorie.\n\nDue mesi dopo lo batterà anche agli US Open. Borg non giocherà più una finale Slam.",
+  "domanda": "Il giorno in cui finì l'era Borg: dove eravate?"
+ },
+ "stat:bp:jeff-tarango-vs-sandor-noszaly-wimbledon-1995-r128": {
+  "titolo": "palle break. Poi il caos.",
+  "testo": "Primo turno di Wimbledon 1995: Jeff Tarango salva 21 palle break su 27 e batte l'ungherese Sándor Noszály in cinque set.\n\nDue turni dopo, contro Alexander Mronz, litiga con l'arbitro, prende la borsa e se ne va dal campo. Sua moglie, poco dopo, schiaffeggia l'arbitro.\n\nL'anno dopo Wimbledon non lo fa giocare.",
+  "domanda": "Il momento più assurdo che avete visto su un campo da tennis?"
+ },
+ "match:pete-sampras-vs-boris-becker-wimbledon-1995-f": {
+  "testo": "Becker vince il primo set al tie-break. Poi Sampras non gli dà più niente: 6-2 6-4 6-2.\n\nIl terzo Wimbledon di fila per Pete Sampras.\n\nPer Becker era la settima finale a Wimbledon. Non ne giocherà altre."
+ },
+ "stat:ace_sconfitto:yevgeny-kafelnikov-vs-richard-krajicek-us-open-1999-qf": {
+  "titolo": "ace. Record. E ha perso.",
+  "testo": "Quarti di finale degli US Open 1999. Richard Krajicek serve 49 ace a Kafelnikov.\n\nÈ il record del torneo. Resisterà diciassette anni, fino ai 61 di Karlović nel 2016.\n\nLa partita, però, la vince Kafelnikov: 7-6 7-6 3-6 1-6 7-6.",
+  "domanda": "Gli ace o le risposte: cosa vi faceva alzare dal divano?"
+ },
+ "match:ivan-lendl-vs-mats-wilander-us-open-1987-f": {
+  "testo": "La finale più lunga degli US Open fino ad allora: 4 ore e 47 minuti.\n\nLendl perde il primo set al tie-break, poi 6-0 7-6 6-4. Il terzo US Open di fila.\n\nUn anno dopo, nella stessa finale, toccherà a Wilander.",
+  "domanda": "Lendl: freddo o semplicemente perfetto?"
+ },
+ "stat:durata:stefan-edberg-vs-michael-chang-us-open-1992-sf": {
+  "titolo": "La partita più lunga di New York",
+  "testo": "Semifinale degli US Open 1992. Stefan Edberg contro Michael Chang, servizio e volée contro chi riprende tutto.\n\n5 ore e 26 minuti, 60 game, due giorni per la pioggia. Per 32 anni è la partita più lunga nella storia del torneo.\n\nIl giorno dopo Edberg giocava la finale. E la vinceva.",
+  "domanda": "Edberg e Chang: due stili opposti. Voi da che parte stavate?"
+ },
+ "match:andre-agassi-vs-michael-stich-us-open-1994-f": {
+  "testo": "Andre Agassi agli US Open 1994 non è testa di serie. È numero 20 del mondo, reduce da un'operazione al polso.\n\nIn finale batte Michael Stich: 6-1 7-6 7-5.\n\nIl primo giocatore senza testa di serie a vincere gli US Open in era Open.",
+  "domanda": "Agassi 1994: il suo anno più bello?"
+ },
+ "stat:upset:bernd-karbacher-vs-petr-korda-us-open-1998-r128": {
+  "titolo": "Korda, ancora al primo turno",
+  "testo": "Ricordate Zabaleta che a Parigi aveva eliminato Korda al primo turno? A New York succede di nuovo.\n\nBernd Karbacher, tedesco, numero 155 del mondo, uscito dalle qualificazioni. Perde il primo set 2-6, poi 6-3 6-2 6-1.\n\nKorda era il campione degli Australian Open. Due Slam di fila fuori al primo turno con un qualificato.",
+  "domanda": "Il campione più sfortunato di quegli anni?"
+ },
+ "match:lleyton-hewitt-vs-pete-sampras-us-open-2001-f": {
+  "testo": "Per arrivare in finale Sampras ha battuto Rafter, Agassi in una notte di quattro tie-break, e Safin.\n\nIn finale c'è Lleyton Hewitt, 20 anni. 7-6 6-1 6-1, un'ora e 54 minuti.\n\nIl primo Slam di Hewitt. Sampras si prenderà la rivincita un anno dopo, sullo stesso campo, con l'ultimo titolo della carriera."
+ },
+ "stat:ace:wayne-arthurs-vs-alex-corretja-us-open-1999-r128": {
+  "titolo": "ace. Tie-break al quinto.",
+  "testo": "Wayne Arthurs, mancino australiano, è uno dei servizi più difficili da leggere del circuito.\n\nPrimo turno contro Àlex Corretja, testa di serie numero 13. Due set avanti, due set pari, poi il tie-break del quinto: 8-6 per Arthurs.\n\nNel nostro archivio nessuna partita degli US Open conta più ace dei suoi 38.",
+  "domanda": "Il tie-break al quinto set: emozione o lotteria?"
+ },
+ "match:john-mcenroe-vs-ivan-lendl-us-open-1984-f": {
+  "testo": "Il giorno prima era stato il «Super Saturday»: semifinali maschili e finale femminile, tutte lunghissime. McEnroe aveva battuto Connors al quinto set.\n\nIn finale non lascia spazio a Lendl: 6-3 6-4 6-1.\n\nIl quarto US Open di John McEnroe. L'ultimo Slam della sua carriera.",
+  "domanda": "McEnroe 1984: il tennis più bello mai visto?"
+ },
+ "stat:ace_sconfitto:michael-tebbutt-vs-richard-krajicek-us-open-1995-r32": {
+  "titolo": "ace e tre tie-break",
+  "testo": "Terzo turno degli US Open 1995. Richard Krajicek contro l'australiano Michael Tebbutt.\n\nKrajicek serve 36 ace. Ci sono tre tie-break, e due li vince Tebbutt, compreso quello del quinto set.\n\nUn anno dopo Krajicek vincerà Wimbledon. Tebbutt resterà questa partita.",
+  "domanda": "Vi ricordate un giocatore che ha avuto la sua partita della vita?"
+ },
+ "match:stefan-edberg-vs-jim-courier-us-open-1991-f": {
+  "testo": "Courier aveva appena vinto il Roland Garros. Edberg lo travolge: 6-2 6-4 6-0, in poco più di due ore.\n\nUno dei pochi momenti in cui serve e volée sembra non avere difese.\n\nIl primo US Open di Stefan Edberg. L'anno dopo lo vincerà ancora."
+ },
+ "stat:durata:ivan-lendl-vs-boris-becker-us-open-1992-r16": {
+  "titolo": "Lendl–Becker, l'ultima volta",
+  "testo": "L'ultima sfida Slam tra Ivan Lendl e Boris Becker: ottavi degli US Open 1992.\n\nDue tie-break per Becker, due set per Lendl, poi il quinto: 6-4 Lendl.\n\n5 ore e un minuto, record del torneo. È durato pochi giorni: in semifinale Edberg e Chang sono andati oltre.",
+  "domanda": "Lendl–Becker: la rivalità più dura degli anni '80?"
+ },
+ "match:pete-sampras-vs-andre-agassi-us-open-1990-f": {
+  "testo": "Pete Sampras ha 19 anni e 28 giorni. In finale batte Andre Agassi 6-4 6-3 6-2.\n\nIl più giovane vincitore nella storia degli US Open.\n\nÈ la prima finale Slam tra i due. Nei dieci anni dopo ne giocheranno altre quattro.",
+  "domanda": "Chi l'aveva capito, nel 1990, che Sampras sarebbe diventato Sampras?"
+ },
+ "stat:upset:paul-haarhuis-vs-john-mcenroe-us-open-1989-r64": {
+  "titolo": "con le scarpe consumate",
+  "testo": "Paul Haarhuis, olandese, numero 115 del mondo, uscito dalle qualificazioni. Gioca con un paio di scarpe vecchie e consumate.\n\nDall'altra parte John McEnroe, quattro volte campione a New York, testa di serie numero 4. 6-4 4-6 6-3 7-5 per Haarhuis.\n\nArriverà fino agli ottavi. Poi diventerà uno dei migliori doppisti del mondo.",
+  "domanda": "Qual è stata la vostra prima partita vista allo stadio?"
+ },
+ "match:patrick-rafter-vs-greg-rusedski-us-open-1997-f": {
+  "testo": "Pat Rafter, australiano, serve e volée e sorriso. Greg Rusedski, il primo britannico in una finale Slam dal 1938.\n\nRafter vince 6-3 6-2 4-6 7-5. Il suo primo Slam.\n\nL'anno dopo lo vincerà ancora, contro Philippoussis.",
+  "domanda": "Rafter: il giocatore più simpatico del circuito?"
+ },
+ "stat:ace:justin-gimelstob-vs-christophe-rochus-us-open-2000-r128": {
+  "titolo": "ace. Più di otto a set.",
+  "testo": "Justin Gimelstob, americano, contro il belga Christophe Rochus.\n\nPerde il primo set, poi vince i tre successivi. Gli ace sono 35, più di otto a set.\n\nNell'archivio degli US Open solo una partita ne conta di più.",
+  "domanda": "Altezza e servizio: conta tutto o conta poco?"
+ },
+ "match:mats-wilander-vs-ivan-lendl-us-open-1988-f": {
+  "testo": "Tre Slam in un anno: Australian Open, Roland Garros, US Open. Il 1988 di Mats Wilander.\n\nLa finale dura 4 ore e 54 minuti, cinque set: 6-4 4-6 6-3 5-7 6-4.\n\nCon questa vittoria Wilander toglie a Lendl il numero 1 del mondo, dopo tre anni.",
+  "domanda": "Wilander nel 1988: l'anno perfetto di un giocatore?"
+ },
+ "stat:bp:carlos-moya-vs-michael-chang-us-open-1998-r64": {
+  "titolo": "palle break. Sotto due set.",
+  "testo": "Carlos Moyà ha vinto il Roland Garros da tre mesi. A New York, secondo turno, è sotto 3-6 1-6 contro Michael Chang.\n\nNe esce: 7-6 6-4 6-3. Nel frattempo concede 29 palle break e ne salva 21.\n\nQuell'anno arriverà in semifinale.",
+  "domanda": "Rimontare da due set sotto: quale vi ricordate?"
+ },
+ "match:stefan-edberg-vs-pete-sampras-us-open-1992-f": {
+  "testo": "Ottavi, quarti, semifinale: tre partite al quinto set di fila, l'ultima di 5 ore e 26 minuti contro Chang.\n\nIn finale c'è Pete Sampras. Edberg perde il primo set, poi 6-4 7-6 6-2.\n\nIl secondo US Open di fila. E l'ultimo dei suoi sei Slam.",
+  "domanda": "Edberg: il giocatore più elegante della sua generazione?"
+ },
+ "stat:ace_sconfitto:juan-carlos-ferrero-vs-wayne-arthurs-us-open-2002-r128": {
+  "titolo": "ace al finalista di Parigi",
+  "testo": "Juan Carlos Ferrero è arrivato in finale al Roland Garros tre mesi prima. A New York, al primo turno, c'è Wayne Arthurs.\n\nArthurs serve 35 ace. Ferrero vince i due tie-break e la partita: 7-6 7-6 3-6 7-5.\n\nUn anno dopo Ferrero vincerà Parigi e arriverà in finale anche qui.",
+  "domanda": "Un giocatore da terra che vi piaceva anche sul cemento?"
+ },
+ "match:john-mcenroe-vs-bjorn-borg-us-open-1980-f": {
+  "testo": "Due mesi dopo il tie-break di Wimbledon, rivincita a New York.\n\nCinque set anche stavolta: 7-6 6-1 6-7 5-7 6-4. Vince McEnroe.\n\nIl secondo US Open di fila per lui. Borg in finale a New York ci arriverà quattro volte. Non lo vincerà mai."
+ },
+ "stat:durata:jimmy-connors-vs-aaron-krickstein-us-open-1991-r16": {
+  "titolo": "Il giorno del suo compleanno",
+  "testo": "2 settembre 1991, Labor Day. Jimmy Connors compie 39 anni e gioca gli ottavi contro Aaron Krickstein, 24.\n\nNel quinto set è sotto 2-5. Lo vince al tie-break.\n\n4 ore e 41 minuti. Arriverà fino in semifinale. Per anni, quando pioveva a Flushing Meadows, la TV mandava in onda questa partita.",
+  "domanda": "Connors 1991: l'avete vista in diretta?"
+ },
+ "match:boris-becker-vs-ivan-lendl-us-open-1989-f": {
+  "testo": "Lendl ha giocato otto finali di fila agli US Open, dal 1982 al 1989. Questa è l'ultima.\n\nBecker vince 7-6 1-6 6-3 7-6. È il suo unico US Open.\n\nQuell'anno aveva vinto anche Wimbledon.",
+  "domanda": "Becker: meglio sull'erba o sul cemento?"
+ },
+ "player:pete-sampras": {
+  "testo": "Il servizio, la volée, il dritto in corsa. E il silenzio.\n\nNei Grandi Slam dal 1980 al 2002, Pete Sampras ha vinto 203 partite e ne ha perse 38. Quattordici titoli: sette Wimbledon, cinque US Open, due Australian Open.\n\nIl Roland Garros mai. La sua sola semifinale a Parigi è del 1996.",
+  "domanda": "La partita di Sampras che non dimenticate?"
+ },
+ "match:pete-sampras-vs-andre-agassi-us-open-1995-f": {
+  "testo": "Estate del 1995. Agassi è numero 1 del mondo e arriva da una lunga serie di vittorie.\n\nIn finale Sampras glielo ricorda: 6-4 6-3 4-6 7-5.\n\nUna delle cinque finali Slam tra i due. Sampras ne vincerà quattro.",
+  "domanda": "Sampras o Agassi? Non si può rispondere «tutti e due»."
+ },
+ "player:ivan-lendl": {
+  "testo": "Otto Slam, diciannove finali. Otto finali di fila agli US Open.\n\nNei Grandi Slam dal 1980 al 2002 Ivan Lendl ha vinto 218 partite e ne ha perse 45.\n\nGli manca solo Wimbledon. Ci è arrivato in finale due volte.",
+  "domanda": "Lendl: grande quanto i suoi numeri, o di più?"
+ },
+ "match:ivan-lendl-vs-mats-wilander-roland-garros-1987-f": {
+  "testo": "Rivincita del 1985, stessa finale, stessi due.\n\nQuesta volta vince Lendl: 7-5 6-2 3-6 7-6. Il suo terzo Roland Garros.\n\nA Parigi ha giocato cinque finali. Ne ha vinte tre."
+ },
+ "player:andre-agassi": {
+  "testo": "I capelli, poi la testa rasata. Il numero 1, poi il numero 141, poi di nuovo il numero 1.\n\nNei Grandi Slam dal 1980 al 2002 Andre Agassi ha vinto 182 partite e ne ha perse 42. Ha vinto tutti e quattro gli Slam, su tre superfici diverse.\n\nNessun altro della sua generazione ci è riuscito.",
+  "domanda": "L'Agassi che preferivate: quello ribelle o quello rinato?"
+ },
+ "match:andre-agassi-vs-goran-ivanisevic-wimbledon-1992-f": {
+  "testo": "Per tre anni, dal 1988 al 1990, Andre Agassi aveva saltato Wimbledon. Nel 1992 arriva in finale.\n\nDall'altra parte Goran Ivanišević e i suoi ace. Cinque set: 6-7 6-4 6-4 1-6 6-4.\n\nAgassi si inginocchia sull'erba e piange. È il suo primo Slam.",
+  "domanda": "Agassi campione a Wimbledon: ve lo aspettavate?"
+ },
+ "player:mats-wilander": {
+  "testo": "Sette Slam, il primo a 17 anni. Tre nel solo 1988.\n\nNei Grandi Slam dal 1980 al 2002 Mats Wilander ha vinto 144 partite e ne ha perse 37. Ha vinto su erba, terra e cemento.\n\nE poi, a 24 anni, quasi di colpo, ha smesso di vincere.",
+  "domanda": "Wilander: perché è sparito così in fretta, secondo voi?"
+ },
+ "match:mats-wilander-vs-kevin-curren-australian-open-1984-f": {
+  "testo": "Kooyong, dicembre 1984. Kevin Curren, sudafricano, uno dei servizi più potenti del circuito.\n\nWilander perde il primo set al tie-break, poi 6-4 7-6 6-2. Il secondo Australian Open di fila.\n\nSull'erba Wilander vincerà solo qui, in Australia. A Wimbledon non andrà mai oltre i quarti."
+ },
+ "player:boris-becker": {
+  "testo": "Wimbledon a 17 anni, da non testa di serie. Il tuffo a rete, il servizio, il pugno chiuso.\n\nNei Grandi Slam dal 1980 al 2002 Boris Becker ha vinto 163 partite e ne ha perse 40. Sei titoli, tre a Wimbledon.\n\nE sette finali sul Centrale.",
+  "domanda": "Il Becker più bello: quello del 1985 o quello del 1989?"
+ },
+ "match:boris-becker-vs-stefan-edberg-wimbledon-1989-f": {
+  "testo": "Seconda finale di fila tra Becker ed Edberg a Wimbledon. L'anno prima aveva vinto Edberg.\n\nQuesta volta Becker vince il primo set 6-0 e non si volta più: 6-0 7-6 6-4.\n\nIl suo terzo Wimbledon. Due mesi dopo vincerà anche gli US Open.",
+  "domanda": "La rivalità più bella degli anni '80: Becker–Edberg o Borg–McEnroe?"
+ },
+ "stat:upset:mark-draper-vs-greg-rusedski-wimbledon-1998-r128": {
+  "titolo": "Una caviglia e un allenatore perso",
+  "testo": "Due settimane prima, al Queen's, Greg Rusedski cade e si fa male alla caviglia. A Wimbledon è la testa di serie numero 4 e decide di giocare lo stesso.\n\nPrimo turno contro Mark Draper, australiano, numero 238, dalle qualificazioni. Rusedski vince il primo set, poi comincia a zoppicare. Sul 4-6 6-2 5-4 per Draper si ritira.\n\nIl suo allenatore, Tony Pickard, contrario a quella scelta, lascia l'incarico.",
+  "domanda": "Giocare infortunati: coraggio o errore?"
+ }
+}

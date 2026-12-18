@@ -1,8 +1,24 @@
 {
+ "andre-agassi": [
+  {
+   "file": "andre-agassi.jpg",
+   "credito": "Héctor Maffuche / Wikimedia Commons (Public domain)",
+   "anno": 1988,
+   "file_commons": "File:Agassi playing in argentina.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Agassi_playing_in_argentina.jpg"
+  },
+  {
+   "file": "andre-agassi-2.jpg",
+   "credito": "Wikigo / Wikimedia Commons (CC BY 3.0)",
+   "anno": 2005,
+   "file_commons": "File:Andre Agassi (2005).jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Andre_Agassi_(2005).jpg"
+  }
+ ],
  "andrei-cherkasov": [
   {
    "file": "andrei-cherkasov.jpg",
-   "credito": "Leo Medvedev/Лев Леонидович Медведев / Wikimedia Commons (CC BY-SA 4.0)",
+   "credito": "Leo Medvedev / Wikimedia Commons (CC BY-SA 4.0)",
    "anno": 1990,
    "file_commons": "File:CherkasovAG.jpg",
    "pagina": "https://commons.wikimedia.org/wiki/File:CherkasovAG.jpg"
@@ -24,6 +40,15 @@
    "pagina": "https://commons.wikimedia.org/wiki/File:Bj%C3%B6rn_Borg_(1979)_cropped.jpg"
   }
  ],
+ "bjorn-phau": [
+  {
+   "file": "bjorn-phau.jpg",
+   "credito": "Alexisrael / Wikimedia Commons (Public domain)",
+   "anno": 2004,
+   "file_commons": "File:Bjorn phau.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Bjorn_phau.jpg"
+  }
+ ],
  "boris-becker": [
   {
    "file": "boris-becker.jpg",
@@ -38,6 +63,42 @@
    "anno": 1988,
    "file_commons": "File:Davis Cup tennis tournament in Frankfurt in 1988 (JOKAMAA2C-4).tif",
    "pagina": "https://commons.wikimedia.org/wiki/File:Davis_Cup_tennis_tournament_in_Frankfurt_in_1988_(JOKAMAA2C-4).tif"
+  }
+ ],
+ "christian-ruud": [
+  {
+   "file": "christian-ruud.jpg",
+   "credito": "Asadnoy / Wikimedia Commons (CC BY-SA 4.0)",
+   "anno": 2000,
+   "file_commons": "File:Christian Ruud Forehand.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Christian_Ruud_Forehand.jpg"
+  }
+ ],
+ "goran-ivanisevic": [
+  {
+   "file": "goran-ivanisevic.jpg",
+   "credito": "daramot, Danyele / Wikimedia Commons (CC BY 2.0)",
+   "anno": 2004,
+   "file_commons": "File:Goran Ivanisevic serve Wimbledon 2004 (cropped).jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Goran_Ivanisevic_serve_Wimbledon_2004_(cropped).jpg"
+  }
+ ],
+ "greg-rusedski": [
+  {
+   "file": "greg-rusedski.jpg",
+   "credito": "Alexisrael / Wikimedia Commons (Public domain)",
+   "anno": 2004,
+   "file_commons": "File:Greg rusedski us open.JPG",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Greg_rusedski_us_open.JPG"
+  }
+ ],
+ "gustavo-kuerten": [
+  {
+   "file": "gustavo-kuerten.jpg",
+   "credito": "Steff / Wikimedia Commons (CC BY 2.5)",
+   "anno": 2005,
+   "file_commons": "File:Gustavo Kuerten French Open 2005 (cropped).jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Gustavo_Kuerten_French_Open_2005_(cropped).jpg"
   }
  ],
  "ivan-lendl": [
@@ -88,6 +149,15 @@
    "pagina": "https://commons.wikimedia.org/wiki/File:McEnroe_in_aktie,_Bestanddeelnr_930-2093.jpg"
   }
  ],
+ "juan-carlos-ferrero": [
+  {
+   "file": "juan-carlos-ferrero.jpg",
+   "credito": "Thomas Steiner / Wikimedia Commons (CC BY-SA 3.0)",
+   "anno": 2003,
+   "file_commons": "File:JCFerrero RG2003 (cropped).jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:JCFerrero_RG2003_(cropped).jpg"
+  }
+ ],
  "mats-wilander": [
   {
    "file": "mats-wilander.jpg",
@@ -115,6 +185,24 @@
    "pagina": "https://commons.wikimedia.org/wiki/File:Michiel_Schapers_(1986).jpg"
   }
  ],
+ "paolo-cane": [
+  {
+   "file": "paolo-cane.jpg",
+   "credito": "Autore sconosciuto / Wikimedia Commons (Public domain)",
+   "anno": 1986,
+   "file_commons": "File:Paolo Canè - Assoluti 1986, Bari.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Paolo_Can%C3%A8_-_Assoluti_1986,_Bari.jpg"
+  }
+ ],
+ "pat-cash": [
+  {
+   "file": "pat-cash.jpg",
+   "credito": "José Miguel Zambrano / Wikimedia Commons (Public domain)",
+   "anno": 1987,
+   "file_commons": "File:Pat Cash el gráfico 3535 (1).jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Pat_Cash_el_gr%C3%A1fico_3535_(1).jpg"
+  }
+ ],
  "pete-sampras": [
   {
    "file": "pete-sampras.jpg",
@@ -134,7 +222,7 @@
  "roger-federer": [
   {
    "file": "roger-federer.jpg",
-   "credito": "Original: Alexisrael / Modified version: Bella B. / Wikimedia Commons (Public domain)",
+   "credito": "Alexisrael, Bella B. / Wikimedia Commons (Public domain)",
    "anno": 2002,
    "file_commons": "File:Roger federer 2002 2.jpg",
    "pagina": "https://commons.wikimedia.org/wiki/File:Roger_federer_2002_2.jpg"
