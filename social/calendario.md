@@ -137,7 +137,7 @@ Foto: Boris Becker · Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 
 ### 2027-01-03 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento&winner=Ivan+Lendl&loser=Stefan+Edberg&score=4-6+7-6+5-2+RET&tourn=Australian+Open&year=1990&round=finale&foto=%2Ffoto-epoca%2Fivan-lendl.jpg&cred=Ivan+Lendl+%C2%B7+Mauritz+Antin+%2F+Wikimedia+Commons+%28CC+BY+4.0%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento&winner=Ivan+Lendl&loser=Stefan+Edberg&score=4-6+7-6+5-2+ritiro&tourn=Australian+Open&year=1990&round=finale&foto=%2Ffoto-epoca%2Fivan-lendl.jpg&cred=Ivan+Lendl+%C2%B7+Mauritz+Antin+%2F+Wikimedia+Commons+%28CC+BY+4.0%29` (4x5)
 
 ```
 La finale che non è finita. Lendl avanti 4-6 7-6 5-2, Edberg si ferma: uno strappo agli addominali, non riesce più a servire.

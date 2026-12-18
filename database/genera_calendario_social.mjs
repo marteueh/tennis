@@ -631,7 +631,8 @@ function urlCard(post) {
   if (post.tipo === 'match') {
     p.set('winner', post.vincitore)
     p.set('loser', post.sconfitto)
-    p.set('score', post.punteggio)
+    // sigle per esteso: sulla card «RET» non lo capisce chi non segue il tennis
+    p.set('score', post.punteggio.replace(/\bRET\b/, 'ritiro').replace(/\bW\/O\b/, 'a tavolino'))
     p.set('tourn', post.torneo)
     p.set('year', String(post.anno))
     p.set('round', post.turno)
