@@ -714,6 +714,11 @@ async function main() {
       const scritto = TESTI[p.chiave]
       if (scritto) {
         if (scritto.titolo && p.tipo === 'stat') p.titolo = scritto.titolo
+        // foto scelta a mano (giocatore diverso dal protagonista, se più adatto)
+        if (scritto.foto) {
+          const f = fotoEpoca(scritto.foto.slug)
+          if (f) Object.assign(p, { foto: f.foto, fotoNome: scritto.foto.nome, credFoto: `${scritto.foto.nome} · ${f.credito}`.slice(0, 140) })
+        }
         const righe = RIGHE_LINK[p.tipo]
         const riga = righe[giroLink[p.tipo]++ % righe.length].replace('{u}', pagina(p).replace('https://', ''))
         p.didascalia = `${scritto.testo}\n\n${riga}`

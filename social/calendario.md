@@ -271,7 +271,7 @@ Foto: Andre Agassi · Wikigo / Wikimedia Commons (CC BY 3.0).
 
 ### 2027-01-12 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=40&h=ace+a+Paolo+Can%C3%A8&s=Bryan+Shelton+%E2%80%94+Australian+Open+1991%2C+primo+turno&foto=%2Fplayers%2Fbryan-shelton.jpg&cred=Bryan+Shelton+%C2%B7+Hameltion+%2F+Wikimedia+Commons+%28CC+BY-SA+4.0%29` (1x1)
+**Card**: `/api/social?t=stat&f=1x1&k=IL+NUMERO&n=40&h=ace+a+Paolo+Can%C3%A8&s=Bryan+Shelton+%E2%80%94+Australian+Open+1991%2C+primo+turno&foto=%2Ffoto-epoca%2Fpaolo-cane.jpg&cred=Paolo+Can%C3%A8+%C2%B7+Autore+sconosciuto+%2F+Wikimedia+Commons+%28Public+domain%29` (1x1)
 
 ```
 Primo turno a Melbourne, 1991. Bryan Shelton, americano dell'Alabama, contro Paolo Canè.
@@ -284,7 +284,7 @@ La scheda della partita: link in bio → stopvolley.it/partite/bryan-shelton-vs-
 
 Canè, Camporese, Pescosolido: chi era il vostro italiano di quegli anni?
 
-Foto: Bryan Shelton · Hameltion / Wikimedia Commons (CC BY-SA 4.0).
+Foto: Paolo Canè · Autore sconosciuto / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #AustralianOpen #TennisStats #GrandSlam
 ```
@@ -302,7 +302,7 @@ La scheda della partita: https://stopvolley.it/partite/bryan-shelton-vs-paolo-ca
 
 Canè, Camporese, Pescosolido: chi era il vostro italiano di quegli anni?
 
-Foto: Bryan Shelton · Hameltion / Wikimedia Commons (CC BY-SA 4.0).
+Foto: Paolo Canè · Autore sconosciuto / Wikimedia Commons (Public domain).
 
 #Stopvolley #TennisHistory #ArchivioTennis #Tennis90s #AustralianOpen #TennisStats #GrandSlam
 ```

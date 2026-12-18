@@ -29,7 +29,11 @@
  "stat:ace:bryan-shelton-vs-paolo-cane-australian-open-1991-r128": {
   "titolo": "ace a Paolo Canè",
   "testo": "Primo turno a Melbourne, 1991. Bryan Shelton, americano dell'Alabama, contro Paolo Canè.\n\nCanè perde 7-6 4-6 6-3 6-4 e incassa 40 ace. Nel nostro archivio nessuna partita degli Australian Open, fino al 2002, ne conta di più.\n\nE il 1991 è proprio il primo anno in cui gli ace vengono contati ufficialmente.",
-  "domanda": "Canè, Camporese, Pescosolido: chi era il vostro italiano di quegli anni?"
+  "domanda": "Canè, Camporese, Pescosolido: chi era il vostro italiano di quegli anni?",
+  "foto": {
+   "slug": "paolo-cane",
+   "nome": "Paolo Canè"
+  }
  },
  "match:boris-becker-vs-ivan-lendl-australian-open-1991-f": {
   "testo": "Due settimane, 5 ore e 11 minuti contro Camporese al terzo turno, e alla fine Lendl in finale.\n\nBecker perde il primo set 1-6, poi vince i tre successivi 6-4. È il suo primo titolo in Australia.\n\nIl lunedì successivo la classifica dice: Boris Becker, numero 1 del mondo. Per la prima volta."
