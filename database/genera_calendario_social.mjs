@@ -33,13 +33,22 @@ const arg = (nome, def) => {
   const i = argv.indexOf(`--${nome}`)
   return i >= 0 && argv[i + 1] ? argv[i + 1] : def
 }
-const SETTIMANE = parseInt(arg('settimane', '8'), 10)
+const SETTIMANE = parseInt(arg('settimane', '50'), 10)
 const DA = arg('da', prossimoLunedi())
 const RESET = argv.includes('--reset')
-// Tema stagionale: per le prime N settimane si pesca solo dal torneo indicato
-// (es. --tema "Australian Open" --settimane-tema 3 a ridosso del torneo vero).
-const TEMA = arg('tema', '')
-const SETTIMANE_TEMA = parseInt(arg('settimane-tema', '0'), 10)
+/**
+ * Stagioni: ogni settimana prende il tema dal mese del suo lunedì.
+ * dicembre-febbraio Australian Open, marzo-maggio Roland Garros, giugno-metà
+ * agosto Wimbledon, metà agosto-ottobre US Open, novembre i numeri uno.
+ */
+function temaDi(lunedi) {
+  const md = lunedi.slice(5)
+  if (md >= '12-01' || md <= '02-31') return 'Australian Open'
+  if (md <= '05-31') return 'Roland Garros'
+  if (md <= '08-14') return 'Wimbledon'
+  if (md <= '10-31') return 'US Open'
+  return 'numeri uno'
+}
 
 function prossimoLunedi() {
   const d = new Date()
@@ -60,13 +69,38 @@ const HASHTAG = {
   stat: ['#TennisStats', '#GrandSlam'],
   match: ['#ClassicTennis', '#GrandSlam'],
   cultura: ['#CulturaPop', '#TennisStyle'],
-  player: ['#TennisLegends', '#Tennis80s'],
+  player: ['#TennisLegends', '#NumeroUno'],
 }
 
 // il decennio segue l'anno del contenuto: una finale del 1984 non è #Tennis90s
 const decennio = (anno) => (anno ? [`#Tennis${String(Math.floor(anno / 10) * 10).slice(2)}s`] : [])
-const tag = (tipo, anno) =>
-  [...new Set([...HASHTAG.base, ...decennio(anno), ...(HASHTAG[tipo] ?? [])])].join(' ')
+const HASHTAG_TORNEO = {
+  'Australian Open': '#AustralianOpen', 'Roland Garros': '#RolandGarros',
+  'Wimbledon': '#Wimbledon', 'US Open': '#USOpen',
+}
+const tag = (tipo, anno, torneo) =>
+  [...new Set([...HASHTAG.base, ...decennio(anno), ...(HASHTAG_TORNEO[torneo] ? [HASHTAG_TORNEO[torneo]] : []), ...(HASHTAG[tipo] ?? [])])].join(' ')
+
+// ── Foto ────────────────────────────────────────────────────────────────
+
+/**
+ * Foto sulle card solo se la licenza è stata ritrovata su Commons (verifica
+ * del 18/12/2026). Queste nove hanno il soggetto giusto ma nessuna fonte
+ * ritrovata; i crediti rimasti con il «(CC-BY-SA)» generico sono nello stesso
+ * caso. Il credito va sulla card e in didascalia.
+ */
+const FOTO_NON_VERIFICATE = new Set([
+  'roger-smith', 'mahesh-bhupathi', 'ricardo-cano', 'tomas-smid', 'fernando-vicente',
+  'mike-bryan', 'alex-kim', 'bjorn-phau', 'adriano-panatta',
+])
+function fotoDi(slug, url, credito) {
+  if (!url || !credito || FOTO_NON_VERIFICATE.has(slug)) return {}
+  const c = credito.replace(/\s+/g, ' ').trim()
+  if (/\(CC-BY-SA\)$/.test(c)) return {}
+  return { foto: url, credFoto: c.slice(0, 140) }
+}
+const CAMPI_FOTO = (db) => db`, w.slug AS w_slug, w.photo_url AS w_foto, w.photo_credit AS w_cred,
+  l.slug AS l_slug, l.photo_url AS l_foto, l.photo_credit AS l_cred`
 
 const SUPERFICI = { Hard: 'cemento', Clay: 'terra', Grass: 'erba', Carpet: 'sintetico' }
 const TURNI = { F: 'finale', SF: 'semifinale', QF: 'quarti', R16: 'ottavi', R32: 'terzo turno', R64: 'secondo turno', R128: 'primo turno' }
@@ -91,32 +125,32 @@ async function bacinoStat(torneo = '') {
   const [ace, durata, bp, upset, aceSconfitto] = await Promise.all([
     db`SELECT m.slug, m.year, m.round, m.score, m.w_ace AS valore,
               w.first_name||' '||w.last_name AS vincitore,
-              l.first_name||' '||l.last_name AS sconfitto, t.name AS torneo
+              l.first_name||' '||l.last_name AS sconfitto, t.name AS torneo ${CAMPI_FOTO(db)}
        FROM matches m JOIN players w ON w.id=m.winner_id JOIN players l ON l.id=m.loser_id
        JOIN tournaments t ON t.id=m.tournament_id
        WHERE m.w_ace IS NOT NULL ${filtro} ORDER BY m.w_ace DESC LIMIT 12`,
     db`SELECT m.slug, m.year, m.round, m.score, m.duration_min AS valore,
               w.first_name||' '||w.last_name AS vincitore,
-              l.first_name||' '||l.last_name AS sconfitto, t.name AS torneo
+              l.first_name||' '||l.last_name AS sconfitto, t.name AS torneo ${CAMPI_FOTO(db)}
        FROM matches m JOIN players w ON w.id=m.winner_id JOIN players l ON l.id=m.loser_id
        JOIN tournaments t ON t.id=m.tournament_id
        WHERE m.duration_min IS NOT NULL ${filtro} ORDER BY m.duration_min DESC LIMIT 12`,
     db`SELECT m.slug, m.year, m.round, m.score, m.w_bpSaved AS valore, m.w_bpFaced AS su,
               w.first_name||' '||w.last_name AS vincitore,
-              l.first_name||' '||l.last_name AS sconfitto, t.name AS torneo
+              l.first_name||' '||l.last_name AS sconfitto, t.name AS torneo ${CAMPI_FOTO(db)}
        FROM matches m JOIN players w ON w.id=m.winner_id JOIN players l ON l.id=m.loser_id
        JOIN tournaments t ON t.id=m.tournament_id
        WHERE m.w_bpSaved IS NOT NULL ${filtro} ORDER BY m.w_bpSaved DESC LIMIT 12`,
     db`SELECT m.slug, m.year, m.round, m.score, m.winner_rank AS valore, m.loser_rank AS su,
               w.first_name||' '||w.last_name AS vincitore,
-              l.first_name||' '||l.last_name AS sconfitto, t.name AS torneo
+              l.first_name||' '||l.last_name AS sconfitto, t.name AS torneo ${CAMPI_FOTO(db)}
        FROM matches m JOIN players w ON w.id=m.winner_id JOIN players l ON l.id=m.loser_id
        JOIN tournaments t ON t.id=m.tournament_id
        WHERE m.winner_rank > 80 AND m.loser_rank <= 5 ${filtro}
        ORDER BY m.winner_rank DESC LIMIT 12`,
     db`SELECT m.slug, m.year, m.round, m.score, m.l_ace AS valore,
               w.first_name||' '||w.last_name AS vincitore,
-              l.first_name||' '||l.last_name AS sconfitto, t.name AS torneo
+              l.first_name||' '||l.last_name AS sconfitto, t.name AS torneo ${CAMPI_FOTO(db)}
        FROM matches m JOIN players w ON w.id=m.winner_id JOIN players l ON l.id=m.loser_id
        JOIN tournaments t ON t.id=m.tournament_id
        WHERE m.l_ace IS NOT NULL ${filtro} ORDER BY m.l_ace DESC LIMIT 12`,
@@ -130,6 +164,7 @@ async function bacinoStat(torneo = '') {
     slug: r.slug,
     anno: r.year,
     ...costruisciStat(chiave, r, lista.filter((x) => Number(x.valore) > Number(r.valore)).length, torneo),
+    ...(chiave === 'ace_sconfitto' ? fotoDi(r.l_slug, r.l_foto, r.l_cred) : fotoDi(r.w_slug, r.w_foto, r.w_cred)),
   })
 
   // alterno le famiglie di statistica: cinque lunedì di fila sugli ace stancano
@@ -168,6 +203,11 @@ const PREP = {
 }
 
 function costruisciStat(chiave, r, sopra = 0, torneo = '') {
+  const res = costruisciStatBase(chiave, r, sopra, torneo)
+  return { ...res, didascalia: `${res.didascalia}\n\nLa partita sul sito: link in bio → ${SITO}/partite/${r.slug}` }
+}
+
+function costruisciStatBase(chiave, r, sopra = 0, torneo = '') {
   const p = PREP[torneo]
   const dove = `${r.torneo} ${r.year}`
   const turno = TURNI[r.round] ?? r.round
@@ -285,14 +325,14 @@ async function bacinoPartite() {
            m.youtube_video_id, m.w_ace, m.l_ace,
            w.first_name||' '||w.last_name AS vincitore,
            l.first_name||' '||l.last_name AS sconfitto,
-           t.name AS torneo,
+           t.name AS torneo, m.featured ${CAMPI_FOTO(db)},
            COALESCE(w.grand_slams,0) + COALESCE(l.grand_slams,0) AS richiamo
     FROM matches m
     JOIN players w ON w.id=m.winner_id
     JOIN players l ON l.id=m.loser_id
     JOIN tournaments t ON t.id=m.tournament_id
-    WHERE m.featured AND m.youtube_video_id IS NOT NULL
-    ORDER BY richiamo DESC, m.year`
+    WHERE m.youtube_video_id IS NOT NULL AND (m.featured OR m.round IN ('F', 'SF'))
+    ORDER BY m.featured DESC, richiamo DESC, m.year`
   // Ordine del feed: dentro i vincoli escono prima i nomi più riconoscibili
   // (quello che serve a un profilo appena aperto), ma un giocatore non torna
   // prima di 3 partite e la stessa coppia non prima di 10. Senza questi
@@ -315,6 +355,8 @@ async function bacinoPartite() {
     chiave: `match:${r.slug}`,
     tipo: 'match',
     richiamo: Number(r.richiamo),
+    evidenza: r.featured,
+    ...fotoDi(r.w_slug, r.w_foto, r.w_cred),
     slug: r.slug,
     anno: r.year,
     vincitore: r.vincitore,
@@ -426,15 +468,17 @@ async function bacinoCultura() {
 }
 
 /** Ritratti: solo giocatori con biografia e foto già pubblicate sul sito. */
-async function bacinoGiocatori() {
+async function bacinoGiocatori(soloNumeriUno = false) {
   const righe = await db`
     SELECT p.slug, p.first_name||' '||p.last_name AS nome, p.country_code, p.atp_peak_rank,
+           p.photo_url, p.photo_credit,
            p.grand_slams, p.active_from, p.active_to,
            (SELECT count(*) FROM matches m WHERE m.winner_id = p.id) AS vinte,
            (SELECT count(*) FROM matches m WHERE m.loser_id  = p.id) AS perse,
            (SELECT count(*) FROM matches m WHERE m.winner_id = p.id AND m.round='F') AS titoli_archivio
     FROM players p
     WHERE p.bio_it IS NOT NULL AND p.photo_url IS NOT NULL
+      ${soloNumeriUno ? db`AND p.atp_peak_rank = 1` : db``}
     ORDER BY p.grand_slams DESC NULLS LAST, p.atp_peak_rank ASC NULLS LAST`
   return righe
     .filter((r) => Number(r.vinte) + Number(r.perse) >= 20)
@@ -451,12 +495,14 @@ async function bacinoGiocatori() {
         chiave: `player:${r.slug}`,
         tipo: 'player',
         slug: r.slug,
+        vincitore: r.nome,
+        ...fotoDi(r.slug, r.photo_url, r.photo_credit),
         titolo: r.nome,
         numero: `${v}-${p}`,
         sottotitolo: `Slam 1980–2002 · ${pct}% di vittorie`,
         didascalia: [
           `${r.nome}, nei Grandi Slam dal 1980 al 2002: ${v} vittorie, ${p} sconfitte.`,
-          [rigaTitoli, r.atp_peak_rank ? `Best ranking: n.${r.atp_peak_rank}.` : ''].filter(Boolean).join(' '),
+          [rigaTitoli, r.atp_peak_rank === 1 ? 'Numero 1 del mondo.' : r.atp_peak_rank ? `Best ranking: n.${r.atp_peak_rank}.` : ''].filter(Boolean).join(' '),
           `Scheda completa e tutte le partite: link in bio → ${SITO}/giocatori/${r.slug}`,
         ].join('\n\n'),
       }
@@ -485,6 +531,39 @@ const SCHEMA = [
   // { offset: 6, giorno: 'domenica', ora: '11:00', rubrica: 'Il ritratto',     bacino: 'player',  formato: '4x5' },
 ]
 
+// ── Interazione ─────────────────────────────────────────────────────────
+
+/** Domande in chiusura di didascalia, a rotazione per rubrica. */
+const DOMANDE = {
+  match: [
+    'Dove eravate quel giorno? Raccontatecelo nei commenti.',
+    "L'avete vista in diretta? Con chi, e dove?",
+    'Per chi tifavate, quel giorno?',
+    'Qual è la prima immagine che vi torna in mente di questa partita?',
+  ],
+  stat: [
+    'Ve lo ricordavate? Ditecelo nei commenti.',
+    'Quale altro numero di quegli anni vi è rimasto in testa?',
+    'Lo sapevate? Taggate chi se lo ricorda.',
+  ],
+  player: [
+    'Qual è la sua partita che non dimenticate?',
+    'Era il vostro giocatore? Raccontateci perché.',
+  ],
+}
+
+const pagina = (p) => `https://${SITO}/${p.tipo === 'player' ? 'giocatori' : 'partite'}/${p.slug}`
+const conUtm = (url, fonte, mezzo, campagna) =>
+  `${url}?utm_source=${fonte}&utm_medium=${mezzo}&utm_campaign=${campagna}`
+
+/** Storia del giorno: un adesivo per far rispondere, poi la card con il link. */
+function storia(p) {
+  const link = conUtm(pagina(p), 'instagram', 'story', p.data)
+  if (p.tipo === 'match') return `Sondaggio «Chi la vinse?»: ${p.vincitore} / ${p.sconfitto}. Poi la card con adesivo link → ${link}`
+  if (p.tipo === 'stat') return `Quiz «Indovinate il numero» (risposta: ${p.numero}). Poi la card con adesivo link → ${link}`
+  return `Domanda aperta «${DOMANDE.player[0]}». Poi la card con adesivo link → ${link}`
+}
+
 function urlCard(post) {
   const p = new URLSearchParams()
   p.set('t', post.tipo)
@@ -501,6 +580,10 @@ function urlCard(post) {
     p.set('year', String(post.anno))
     p.set('round', post.turno)
   }
+  if (post.foto) {
+    p.set('foto', post.foto)
+    p.set('cred', post.credFoto)
+  }
   return `/api/social?${p.toString()}`
 }
 
@@ -511,68 +594,90 @@ async function main() {
     ? new Set(JSON.parse(fs.readFileSync(FILE_USATI, 'utf8')))
     : new Set()
 
-  const bacini = {
-    statTema: TEMA ? (await bacinoStat(TEMA)).filter((x) => !usati.has(x.chiave)) : [],
-    stat:    (await bacinoStat()).filter((x) => !usati.has(x.chiave)),
-    match:   (await bacinoPartite()).filter((x) => !usati.has(x.chiave)),
-    cultura: (await bacinoCultura()).filter((x) => !usati.has(x.chiave)),
-    player:  (await bacinoGiocatori()).filter((x) => !usati.has(x.chiave)),
-  }
-
-  for (const [nome, lista] of Object.entries(bacini)) {
-    if (!SCHEMA.some((v) => v.bacino === nome)) continue
-    if (nome === 'statTema') continue
-    if (lista.length < SETTIMANE) {
-      console.warn(`[avviso] bacino "${nome}": ${lista.length} contenuti liberi per ${SETTIMANE} settimane richieste`)
-    }
-  }
+  // una partita esce una volta sola, come statistica o come partita
+  const partiteUscite = new Set()
+  const libero = (x) => !usati.has(x.chiave) && !(x.slug && x.tipo !== 'player' && partiteUscite.has(x.slug))
+  const TORNEI = ['Australian Open', 'Roland Garros', 'Wimbledon', 'US Open']
+  const statPer = Object.fromEntries(
+    await Promise.all(TORNEI.map(async (t) => [t, (await bacinoStat(t)).filter(libero)]))
+  )
+  const partite = (await bacinoPartite()).filter(libero)
+  const numeriUno = (await bacinoGiocatori(true)).filter(libero)
 
   const settimane = []
   const fatti = []
+  const conta = { match: 0, stat: 0, player: 0 }
+
+  // la partita più nota del tema che non ripeta giocatori dei quattro post
+  // precedenti; prima quelle in evidenza (video e scheda curata)
+  function scegliPartita(filtro) {
+    const occupati = new Set(fatti.slice(-4).flatMap((x) => [x.vincitore, x.sconfitto]))
+    const coppia = (x) => [x.vincitore, x.sconfitto].sort().join('|')
+    const coppieRecenti = new Set(fatti.filter((x) => x.tipo === 'match').slice(-4).map(coppia))
+    const candidate = partite
+      .filter((x) => libero(x) && filtro(x))
+      .sort((a, b) => Number(b.evidenza) - Number(a.evidenza) || b.richiamo - a.richiamo)
+    const senzaGiocatori = (x) => !occupati.has(x.vincitore) && !occupati.has(x.sconfitto)
+    return candidate.find((x) => senzaGiocatori(x) && !coppieRecenti.has(coppia(x)))
+      ?? candidate.find((x) => !coppieRecenti.has(coppia(x)))
+      ?? candidate[0]
+  }
+
   for (let s = 0; s < SETTIMANE; s++) {
     const lunedi = giorno(DA, s * 7)
+    const tema = temaDi(lunedi)
     const post = []
     for (const voce of SCHEMA) {
-      const inTema = TEMA && s < SETTIMANE_TEMA
-      // nelle settimane a tema le statistiche vengono dai primati del torneo
-      const lista = inTema && voce.bacino === 'stat' ? bacini.statTema : bacini[voce.bacino]
-      // una stessa partita può stare in più bacini: si salta ciò che è già uscito
-      while (lista.length && usati.has(lista[0].chiave)) lista.shift()
-      let iTema = -1
-      if (inTema && voce.bacino === 'match') {
-        // partite a tema: la più nota del torneo che non ripeta giocatori dei
-        // tre post precedenti né delle partite a tema già uscite
-        const occupati = new Set([
-          ...fatti.slice(-3).flatMap((x) => [x.vincitore, x.sconfitto]),
-          ...fatti.filter((x) => x.tipo === 'match' && x.torneo === TEMA).flatMap((x) => [x.vincitore, x.sconfitto]),
-        ])
-        const candidate = lista
-          .map((x, i) => ({ x, i }))
-          .filter(({ x }) => x.torneo === TEMA && !usati.has(x.chiave))
-          .sort((a, b) => b.x.richiamo - a.x.richiamo)
-        const libera = candidate.find(({ x }) => !occupati.has(x.vincitore) && !occupati.has(x.sconfitto))
-        iTema = (libera ?? candidate[0])?.i ?? -1
-      } else if (inTema) {
-        iTema = lista.findIndex((x) => x.torneo === TEMA && !usati.has(x.chiave))
+      let contenuto, rubrica = voce.rubrica, formato = voce.formato
+      if (tema === 'numeri uno') {
+        if (voce.bacino === 'stat') {
+          // martedì di novembre: il ritratto di un numero uno
+          contenuto = numeriUno.find(libero)
+          rubrica = 'Il numero uno'
+          formato = '4x5'
+        } else {
+          // domenica: una sua partita, la più nota tra quelle vinte
+          const n1 = [...fatti].reverse().find((x) => x.tipo === 'player')
+          contenuto = scegliPartita((x) => n1 && x.vincitore === n1.titolo)
+        }
+      } else if (voce.bacino === 'stat') {
+        contenuto = statPer[tema].find(libero)
+      } else {
+        contenuto = scegliPartita((x) => x.torneo === tema)
       }
-      if (inTema && iTema < 0) console.warn(`[avviso] nessun contenuto "${TEMA}" libero per ${voce.rubrica}, settimana ${s + 1}`)
-      const contenuto = iTema >= 0 ? lista.splice(iTema, 1)[0] : lista.shift()
-      if (!contenuto) continue
+      if (!contenuto) {
+        console.warn(`[avviso] settimana ${s + 1} (${tema}): nessun contenuto libero per ${rubrica}`)
+        continue
+      }
       usati.add(contenuto.chiave)
+      if (contenuto.tipo !== 'player') partiteUscite.add(contenuto.slug)
       const p = {
         data: giorno(lunedi, voce.offset),
         giorno: voce.giorno,
         ora: voce.ora,
-        rubrica: voce.rubrica,
-        formato: voce.formato,
+        rubrica,
+        formato,
+        tema,
         ...contenuto,
-        hashtag: tag(contenuto.tipo, contenuto.anno),
+        hashtag: tag(contenuto.tipo, contenuto.anno, contenuto.torneo),
       }
+      const domande = DOMANDE[p.tipo]
+      p.domanda = domande[conta[p.tipo]++ % domande.length]
+      const crediti = p.foto ? `Foto: ${p.credFoto}.` : ''
+      const base = p.didascalia
+      p.didascalia = [base, p.domanda, crediti].filter(Boolean).join('\n\n')
+      // su Facebook i link nel testo sono cliccabili: al posto di «link in bio» l'indirizzo vero
+      p.didascaliaFacebook = [
+        base.replace(/[Ll]ink in bio → \S+/, conUtm(pagina(p), 'facebook', 'social', p.data)),
+        p.domanda, crediti,
+      ].filter(Boolean).join('\n\n')
+      p.linkBio = conUtm(pagina(p), 'instagram', 'bio', p.data)
+      p.storia = storia(p)
       p.card = urlCard(p)
       post.push(p)
       fatti.push(p)
     }
-    settimane.push({ numero: s + 1, lunedi, post })
+    settimane.push({ numero: s + 1, lunedi, tema, post })
   }
 
   fs.writeFileSync(FILE_USATI, JSON.stringify([...usati], null, 1), 'utf8')
@@ -593,14 +698,14 @@ async function main() {
 
 function markdown(settimane) {
   const righe = [
-    '# Calendario Instagram — Stopvolley',
+    '# Calendario social — Stopvolley',
     '',
     `Generato il ${new Date().toISOString().slice(0, 10)} da \`database/genera_calendario_social.mjs\`.`,
     'Ogni didascalia usa solo dati presenti in archivio. Dove serve una rifinitura umana è segnalato.',
     '',
   ]
   for (const s of settimane) {
-    righe.push(`## Settimana ${s.numero} — dal ${s.lunedi}${TEMA && s.numero <= SETTIMANE_TEMA ? ` · tema ${TEMA}` : ''}`, '')
+    righe.push(`## Settimana ${s.numero} — dal ${s.lunedi} · ${s.tema}`, '')
     for (const p of s.post) {
       righe.push(`### ${p.data} · ${p.giorno} ${p.ora} · ${p.rubrica}`)
       righe.push('')
@@ -611,6 +716,9 @@ function markdown(settimane) {
       righe.push('')
       righe.push(p.hashtag)
       righe.push('```')
+      righe.push('', '**Facebook** (link cliccabile):', '', '```', p.didascaliaFacebook, '', p.hashtag, '```')
+      righe.push('', `**Link in bio** (Instagram, da mettere in cima quel giorno): ${p.linkBio}`)
+      righe.push('', `**Storia**: ${p.storia}`)
       if (p.daRifinire) righe.push('', `> Da rifinire: ${p.daRifinire}`)
       righe.push('')
     }

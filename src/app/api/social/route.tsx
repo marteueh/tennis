@@ -44,6 +44,22 @@ async function caricaFont(nome: string): Promise<ArrayBuffer | null> {
   }
 }
 
+/**
+ * Foto del giocatore, letta dal disco come per i font. Si accettano solo i
+ * file di public/players: il parametro arriva dall'URL e non deve poter
+ * puntare altrove.
+ */
+async function caricaFoto(percorso: string): Promise<string | null> {
+  const m = percorso.match(/^\/players\/([a-z0-9-]+\.(jpg|png))$/)
+  if (!m) return null
+  try {
+    const b = await readFile(path.join(process.cwd(), 'public', 'players', m[1]))
+    return `data:image/${m[2] === 'png' ? 'png' : 'jpeg'};base64,${b.toString('base64')}`
+  } catch {
+    return null
+  }
+}
+
 export async function GET(req: NextRequest) {
   const { searchParams } = new URL(req.url)
 
@@ -62,6 +78,9 @@ export async function GET(req: NextRequest) {
   const tourn   = searchParams.get('tourn')  ?? ''
   const year    = searchParams.get('year')   ?? ''
   const round   = searchParams.get('round')  ?? ''
+  // foto: percorso /players/… e credito (autore e licenza), obbligatorio con la foto
+  const credito = (searchParams.get('cred') ?? '').slice(0, 140)
+  const foto    = credito ? await caricaFoto(searchParams.get('foto') ?? '') : null
 
   const [bebasData, serifData, serifBoldData] = await Promise.all([
     caricaFont('BebasNeue-Regular.ttf'),
@@ -144,10 +163,31 @@ export async function GET(req: NextRequest) {
     </div>
   )
 
+  const Foto = ({ w, h }: { w: number; h: number }) =>
+    foto ? (
+      <div style={{ display: 'flex', flexDirection: 'column', width: w }}>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={foto} width={w} height={h} style={{ objectFit: 'cover', objectPosition: 'center 25%' }} alt="" />
+        <span style={{ fontSize: 15, color: tenue, fontFamily: serif, marginTop: 8, lineHeight: 1.3 }}>
+          {`Foto: ${credito}`}
+        </span>
+      </div>
+    ) : null
+
   let corpo: React.ReactNode
 
+  // con la foto: testo a sinistra, foto verticale a destra (i ritratti sono
+  // quasi tutti verticali: una fascia orizzontale taglierebbe i volti)
+  const conFoto = (testo: React.ReactNode) =>
+    foto ? (
+      <div style={{ display: 'flex', flex: 1, alignItems: 'center', gap: 44 }}>
+        {testo}
+        <Foto w={formato.h > formato.w ? 380 : 320} h={formato.h > formato.w ? 640 : 470} />
+      </div>
+    ) : testo
+
   if (tipo === 'match') {
-    corpo = (
+    corpo = conFoto(
       <div style={{ display: 'flex', flexDirection: 'column', flex: 1, justifyContent: 'center' }}>
         <span
           style={{
@@ -162,7 +202,7 @@ export async function GET(req: NextRequest) {
           {[tourn, year, round].filter(Boolean).join(' · ')}
         </span>
 
-        <span style={{ fontSize: 104, color: ACCENT, lineHeight: 1, fontFamily: bebas, letterSpacing: '0.02em' }}>
+        <span style={{ fontSize: foto ? 78 : 104, color: ACCENT, lineHeight: 1, fontFamily: bebas, letterSpacing: '0.02em' }}>
           {winner.toUpperCase()}
         </span>
 
@@ -179,7 +219,7 @@ export async function GET(req: NextRequest) {
           batte
         </span>
 
-        <span style={{ fontSize: 68, color: 'rgba(28,26,23,0.32)', lineHeight: 1, fontFamily: bebas, letterSpacing: '0.02em' }}>
+        <span style={{ fontSize: foto ? 54 : 68, color: 'rgba(28,26,23,0.32)', lineHeight: 1, fontFamily: bebas, letterSpacing: '0.02em' }}>
           {loser.toUpperCase()}
         </span>
 
@@ -232,23 +272,23 @@ export async function GET(req: NextRequest) {
     const nome    = parti.length > 1 ? parti.slice(0, -1).join(' ') : ''
     const cognome = parti.at(-1) ?? titolo
 
-    corpo = (
+    corpo = conFoto(
       <div style={{ display: 'flex', flexDirection: 'column', flex: 1, justifyContent: 'center' }}>
         {nome !== '' && (
-          <span style={{ fontSize: 54, color: 'rgba(255,255,255,0.4)', lineHeight: 1, fontFamily: bebas, letterSpacing: '0.05em' }}>
+          <span style={{ fontSize: foto ? 44 : 54, color: 'rgba(255,255,255,0.4)', lineHeight: 1, fontFamily: bebas, letterSpacing: '0.05em' }}>
             {nome.toUpperCase()}
           </span>
         )}
-        <span style={{ fontSize: 132, color: '#FFFFFF', lineHeight: 0.92, fontFamily: bebas, letterSpacing: '0.02em' }}>
+        <span style={{ fontSize: foto ? 96 : 132, color: '#FFFFFF', lineHeight: 0.92, fontFamily: bebas, letterSpacing: '0.02em' }}>
           {cognome.toUpperCase()}
         </span>
         {numero !== '' && (
-          <span style={{ fontSize: 96, color: ACCENT, lineHeight: 1, fontFamily: bebas, marginTop: 48 }}>
+          <span style={{ fontSize: foto ? 80 : 96, color: ACCENT, lineHeight: 1, fontFamily: bebas, marginTop: 48 }}>
             {numero}
           </span>
         )}
         {sotto !== '' && (
-          <span style={{ fontSize: 30, color: 'rgba(255,255,255,0.75)', fontFamily: serif, lineHeight: 1.5, marginTop: 18 }}>
+          <span style={{ fontSize: foto ? 26 : 30, color: 'rgba(255,255,255,0.75)', fontFamily: serif, lineHeight: 1.5, marginTop: 18 }}>
             {sotto}
           </span>
         )}
@@ -295,12 +335,13 @@ export async function GET(req: NextRequest) {
       </div>
     )
   } else {
-    // stat — il formato base: un numero enorme e una frase che lo qualifica
-    corpo = (
+    // stat — il formato base: un numero enorme e una frase che lo qualifica;
+    // con la foto il testo sta a sinistra e la foto in colonna a destra
+    const testoStat = (
       <div style={{ display: 'flex', flexDirection: 'column', flex: 1, justifyContent: 'center' }}>
         <span
           style={{
-            fontSize: numero.length > 5 ? 190 : 260,
+            fontSize: foto ? (numero.length > 3 ? 170 : 220) : numero.length > 5 ? 190 : 260,
             color: ACCENT,
             lineHeight: 0.86,
             fontFamily: bebas,
@@ -309,7 +350,7 @@ export async function GET(req: NextRequest) {
         >
           {numero}
         </span>
-        <span style={{ fontSize: 52, lineHeight: 1.3, color: INK, fontFamily: serif, fontWeight: 600, marginTop: 36 }}>
+        <span style={{ fontSize: foto ? 44 : 52, lineHeight: 1.3, color: INK, fontFamily: serif, fontWeight: 600, marginTop: 36 }}>
           {titolo}
         </span>
         {sotto !== '' && (
@@ -319,6 +360,7 @@ export async function GET(req: NextRequest) {
         )}
       </div>
     )
+    corpo = conFoto(testoStat)
   }
 
   return new ImageResponse(
