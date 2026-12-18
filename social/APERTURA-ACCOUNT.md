@@ -1,8 +1,9 @@
 # Apertura account social — Stopvolley
 
-Versione 18/12/2026. Piano: 2 post a settimana su Instagram, ripresi in
-automatico sulla Pagina Facebook. Partenza lunedì 4 gennaio 2027, prime tre
-settimane a tema Australian Open (il torneo vero comincia il 10 gennaio).
+Versione 18/12/2026 (sera). Piano: 2 post a settimana su Instagram e sulla
+Pagina Facebook. Partenza **lunedì 21 dicembre 2026**, calendario stagionale:
+dicembre-febbraio Australian Open, marzo-maggio Roland Garros, giugno-metà
+agosto Wimbledon, metà agosto-ottobre US Open, novembre i numeri uno.
 
 ## 1. Instagram (dal telefono, 10 minuti)
 
@@ -44,21 +45,23 @@ settimane a tema Australian Open (il torneo vero comincia il 10 gennaio).
 ## 3. Programmazione (Meta Business Suite)
 
 business.facebook.com → **Planner** → Crea post: seleziona sia Instagram sia
-Facebook, carica la card da `social/cards/`, incolla didascalia e hashtag da
-`social/calendario.md`, imposta data e ora indicate. Si possono programmare
-tutte e sei le settimane a tema in una sola sessione.
+Facebook, carica la card da `social/cards/`, poi **Personalizza il post per
+piattaforma**: su Instagram la didascalia normale, su Facebook quella marcata
+«Facebook» in `social/calendario.md` (lì il link è cliccabile). Imposta data e
+ora indicate. Conviene programmare un mese per volta.
+
+Le storie non si programmano dal Planner con l'adesivo link: si pubblicano dal
+telefono il giorno del post, seguendo la riga «Storia» del calendario
+(sondaggio o quiz, poi la card con l'adesivo link).
 
 Orari: martedì 19:30 «Il numero», domenica 11:00 «La partita».
 
-## 4. Il giorno dell'apertura (lunedì 4 gennaio)
+## 4. Il giorno dell'apertura (lunedì 21 dicembre)
 
-Un profilo con un solo post non trattiene chi arriva. Pubblica insieme:
-
-1. il post di apertura (card `cards/2027-01-04-apertura.png`, didascalia
-   sotto), poi **fissalo in alto** (… → Fissa sul profilo);
-2. due card di riserva prese dalla coda dopo le settimane a tema, così la
-   griglia parte con tre riquadri. In alternativa pubblica solo l'apertura e
-   lascia che il calendario riempia la griglia.
+Pubblica il post di apertura (card `cards/2026-12-21-apertura.png`,
+didascalia sotto) e **fissalo in alto** (… → Fissa sul profilo). Il giorno
+dopo parte il calendario. Non cercare visibilità prima di avere 5-6 post in
+griglia, cioè per le prime tre settimane.
 
 Didascalia del post di apertura:
 
@@ -67,7 +70,7 @@ Stopvolley è un archivio del tennis dal 1980 al 2002.
 
 11.269 partite dei quattro Slam, con punteggi e turni. Per quelle dal 1991 le statistiche di servizio. 427 partite con il video. Le schede di 1.151 giocatori.
 
-Qui, due volte a settimana: il martedì un numero che nessuno ricorda, la domenica una partita da rivedere. Si comincia con gli Australian Open.
+Qui, due volte a settimana: il martedì un numero che nessuno ricorda, la domenica una partita da rivedere. Ogni stagione il suo Slam: si comincia con gli Australian Open.
 
 Dati: Jeff Sackmann / Tennis Abstract (CC BY-NC-SA 4.0).
 Tutto l'archivio: link in bio.
@@ -87,6 +90,8 @@ Tutto l'archivio: link in bio.
 
 ## 6. Regole che restano
 
-- Niente fotogrammi o clip dei video: solo le card tipografiche.
+- Niente fotogrammi o clip dei video. Le foto sulle card sono solo quelle con
+  licenza ritrovata su Commons, con il credito stampato sulla card e ripetuto
+  in didascalia (le licenze CC BY e CC BY-SA lo richiedono).
 - Niente estratti di Clerici.
 - Ogni dato in didascalia viene dal database: se non c'è, non si scrive.
