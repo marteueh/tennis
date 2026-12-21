@@ -28,6 +28,9 @@
  *   node --env-file=.env.local database/pubblica_social.mjs --verifica   controlla token, account e card dei prossimi 14 giorni
  *   node --env-file=.env.local database/pubblica_social.mjs --prova [--ora 2026-12-27T11:05]
  *                                                                        mostra cosa pubblicherebbe, senza pubblicare
+ *   node --env-file=.env.local database/pubblica_social.mjs --apertura [--prova]
+ *                                                                        pubblica SUBITO i post del giorno di apertura
+ *                                                                        (social/apertura-extra-post.json), uno ogni 90 s
  */
 import fs from 'node:fs'
 import path from 'node:path'
@@ -221,10 +224,42 @@ async function giro() {
   if (prova && !dovuti.length) log(`[prova] nessun post da pubblicare alle ${adesso.toISOString()}`)
 }
 
+// ---------------------------------------------------------------------------
+// Giorno di apertura: post extra e apertura, pubblicati subito e in ordine
+// (su Instagram l'ultimo pubblicato compare per primo: l'apertura va per ultima)
+async function apertura() {
+  const prova = ha('prova')
+  if (!(TOKEN && PAGINA && IG)) return log('mancano le variabili META_*')
+  const lista = JSON.parse(fs.readFileSync(path.join(RADICE, 'social', 'apertura-extra-post.json'), 'utf8'))
+  const stato = leggiStato()
+  for (const [i, x] of lista.entries()) {
+    const immagine = `${SITO}/api/social/card/${x.jpg}`
+    const voce = (stato[`apertura ${x.id}`] ??= {})
+    if (!(await immagineRaggiungibile(immagine))) return log(`STOP: card non trovata ${immagine}`)
+    for (const pf of PIATTAFORME) {
+      if (voce[pf]?.id) { log(`${pf} già fatto: ${x.id}`); continue }
+      if (prova) { log(`[prova] ${pf}: ${x.id} — ${immagine}`); continue }
+      try {
+        const r = await PUBBLICA[pf]({ didascalia: x.ig, didascaliaFacebook: x.fb }, immagine)
+        voce[pf] = { id: r.id, link: r.link, quando: new Date().toISOString() }
+        scriviStato(stato)
+        log(`${pf} ok: ${x.id} → ${r.link}`)
+      } catch (e) {
+        // ci si ferma: proseguire romperebbe l'ordine della griglia
+        return log(`STOP ${pf} ${x.id}: ${e.message}`)
+      }
+    }
+    if (!prova && i < lista.length - 1) await attesa(90e3)
+  }
+  log('apertura completata')
+}
+
 // il giro del cron non deve sovrapporsi a se stesso
 const LUCCHETTO = STATO + '.lock'
 if (ha('verifica')) {
   await verifica()
+} else if (ha('apertura')) {
+  await apertura()
 } else {
   try {
     const st = fs.statSync(LUCCHETTO)

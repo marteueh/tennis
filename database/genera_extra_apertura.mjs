@@ -61,6 +61,8 @@ for (const [i, p] of post.entries()) {
   const ig = [p.testo, p.rigaLink.replace('{u}', u), p.domanda, cred, p.hashtag].join('\n\n')
   const fb = [p.testo, p.rigaLink.replace(/link in bio → \{u\}/, utm(u, 'facebook', 'social')), p.domanda, cred, p.hashtag].join('\n\n')
   p.file = `${DATA}-${p.id}.png`
+  p.ig = ig
+  p.fb = fb
   righe.push(
     `## ${i + 1}. ${p.rubrica}${p.numero ? ` · ${p.numero}` : ` · ${p.vincitore}–${p.sconfitto} ${p.anno}`}`, '',
     `**Card**: \`cards/${p.file}\``, '',
@@ -70,6 +72,19 @@ for (const [i, p] of post.entries()) {
   )
 }
 fs.writeFileSync(path.join(RADICE, 'social', 'apertura-extra.md'), righe.join('\n'), 'utf8')
+
+// versione per la pubblicazione automatica (pubblica_apertura.mjs): post extra
+// nell'ordine, poi l'apertura; stesso testo del .md, card in JPG sul server
+const guida = fs.readFileSync(path.join(RADICE, 'social', 'APERTURA-ACCOUNT.md'), 'utf8')
+const testoApertura = guida.replace(/\r\n/g, '\n').match(/Didascalia del post di apertura:\n\n```\n([\s\S]*?)\n```/)[1]
+const daPubblicare = [
+  ...post.map((p) => ({ id: p.id, jpg: p.file.replace(/\.png$/, '.jpg'), ig: p.ig, fb: p.fb })),
+  {
+    id: 'apertura', jpg: `${DATA}-apertura.jpg`, ig: testoApertura,
+    fb: testoApertura.replace("Tutto l'archivio: link in bio.", `Tutto l'archivio: ${utm(SITO + '/', 'facebook', 'social')}`),
+  },
+]
+fs.writeFileSync(path.join(RADICE, 'social', 'apertura-extra-post.json'), JSON.stringify(daPubblicare, null, 1), 'utf8')
 console.log('Scritto social/apertura-extra.md')
 
 if (BASE) {
