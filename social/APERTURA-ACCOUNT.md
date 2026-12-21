@@ -33,13 +33,8 @@ escono firmati «Stopvolley».
    professionisti → Azienda**, categoria *Sito web di sport* (oppure
    *Editore*). **Indispensabile**: senza account Azienda la pubblicazione
    automatica non funziona.
-6. Bio (copia così):
-
-   ```
-   Grandi Slam 1980-2002: statistiche, video, la storia intorno.
-   Un archivio, non un amarcord.
-   ↓ le partite
-   ```
+6. Bio: scritta dall'utente il 21/12 direttamente sul profilo (fa fede
+   quella su Instagram).
 
 7. Link nella bio (Modifica profilo → Link → Aggiungi link esterno):
 
