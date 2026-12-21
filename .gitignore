@@ -49,3 +49,4 @@ next-env.d.ts
 # pubblicazione automatica: card in JPG (rigenerabili) e token di Meta da non versionare mai
 /social/cards-jpg/
 /.meta-token.txt
+/social/pubblica-oggi.html
