@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { Logo } from './Logo'
+import { SOCIAL } from '@/lib/site'
 
 export function Footer() {
   return (
@@ -30,6 +31,23 @@ export function Footer() {
             >
               Ogni partita di quei ventitré anni ha una storia che i numeri non raccontano da soli
               e le parole non raccontano senza i numeri. Noi le raccontiamo insieme.
+            </p>
+            {/* social: link testuali come il resto del piè di pagina, niente icone */}
+            <p style={{ marginTop: 18, fontFamily: 'var(--font-sans)', fontSize: 13, color: 'var(--muted)' }}>
+              Seguici su{' '}
+              {SOCIAL.map((s, i) => (
+                <span key={s.nome}>
+                  {i > 0 && ' e '}
+                  <a
+                    href={s.url}
+                    target="_blank"
+                    rel="noopener noreferrer me"
+                    style={{ color: 'var(--accent)', textDecoration: 'underline', textUnderlineOffset: 2 }}
+                  >
+                    {s.nome}
+                  </a>
+                </span>
+              ))}
             </p>
           </div>
 

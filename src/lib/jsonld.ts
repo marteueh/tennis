@@ -10,7 +10,7 @@
  * VideoObject: Google richiede la data di caricamento del video, che non
  * abbiamo; niente valutazioni o recensioni.
  */
-import { SITE_URL } from '@/lib/site'
+import { SITE_URL, SOCIAL } from '@/lib/site'
 import { nomePaese } from '@/lib/paesi'
 import { ROUND_LABELS } from '@/lib/types'
 import type { Match, Player, Tournament } from '@/lib/types'
@@ -91,7 +91,7 @@ export function schedaSito(): Nodo[] {
       '@id': ID_EDITORE,
       name: 'Stopvolley',
       url: `${SITE_URL}/`,
-      // sameAs con Instagram e Facebook da aggiungere quando gli account esistono
+      sameAs: SOCIAL.map((s) => s.url),
     },
   ]
 }

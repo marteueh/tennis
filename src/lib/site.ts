@@ -29,3 +29,13 @@ export const indicizzabile = (() => {
  * all'indirizzo provvisorio.
  */
 export const PUBLIC_URL = 'https://stopvolley.it'
+
+/**
+ * Profili social ufficiali: piè di pagina del sito, newsletter e dati
+ * strutturati (sameAs). La Pagina Facebook non ha ancora un nome utente:
+ * quando ci sarà, basta cambiare l'indirizzo qui.
+ */
+export const SOCIAL = [
+  { nome: 'Instagram', url: 'https://www.instagram.com/stopvolley.it/' },
+  { nome: 'Facebook', url: 'https://www.facebook.com/1407037819169754' },
+] as const

@@ -4,7 +4,7 @@
  * La stessa funzione serve l'anteprima di approvazione, l'invio e la
  * versione web dei numeri usciti.
  */
-import { PUBLIC_URL } from '@/lib/site'
+import { PUBLIC_URL, SOCIAL } from '@/lib/site'
 import type { Contenuto } from './contenuti'
 
 export interface Numero {
@@ -109,6 +109,9 @@ export function renderHtml(n: Numero, o: Opzioni = {}): string {
     blocchi.push(sezione('Novità sul sito', righe.join('')))
   }
 
+  // i profili social stanno sopra il piede, in chiaro: sono l'invito, il piede è la nota legale
+  const seguici = `Il martedì un numero, la domenica una partita: seguici su ${SOCIAL.map((s) => `<a href="${esc(s.url)}" style="${LINK}">${s.nome}</a>`).join(' e ')}.`
+
   const piede = [
     `Ricevi questa email perché hai chiesto la newsletter mensile di Stopvolley.`,
     o.unsubscribeUrl ? `<a href="${esc(o.unsubscribeUrl)}" style="color:${GRIGIO}">Disiscriviti con un clic</a>.` : '',
@@ -128,6 +131,7 @@ ${o.avviso ? `<div style="padding:14px 20px;background:${INCHIOSTRO};color:#fff;
   </td></tr>
   ${blocchi.join('\n')}
   <tr><td style="padding:32px">
+    <p style="${PICCOLO};margin:0 0 16px">${seguici}</p>
     <p style="margin:0;padding-top:16px;border-top:1px solid #E6E0D4;font:12px/1.6 ${SANS};color:${GRIGIO}">${piede}</p>
   </td></tr>
 </table>
@@ -158,6 +162,7 @@ export function renderText(n: Numero, o: Opzioni = {}): string {
     if (c.novita.fotoTotale) r.push(`Nuove foto nelle schede giocatore: ${c.novita.fotoTotale}`)
     r.push('')
   }
+  r.push(`Seguici: ${SOCIAL.map((s) => `${s.nome} ${s.url}`).join(' · ')}`, '')
   r.push('—', 'Ricevi questa email perché hai chiesto la newsletter mensile di Stopvolley.')
   if (o.unsubscribeUrl) r.push(`Disiscriviti: ${o.unsubscribeUrl}`)
   return r.join('\n')
