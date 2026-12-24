@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
+import { NewsletterBox } from '@/components/NewsletterBox'
 import { MatchVideo } from '@/components/MatchVideo'
 import { ClericiVoice } from '@/components/ClericiVoice'
 import { CulturalImpactSection } from '@/components/CulturalImpactCard'
@@ -613,6 +614,9 @@ export default async function PartitaPage({
       </div>
 
       <SectionDivider />
+
+      {/* Newsletter: chi arriva da Google su una partita è il lettore da trattenere */}
+      <NewsletterBox titolo="Ti è piaciuta questa partita? Ogni mese ne riscopriamo una." fonte="scheda-partita" />
 
       {/* Commenti */}
       <section style={{ maxWidth: 760, margin: '0 auto 48px' }}>

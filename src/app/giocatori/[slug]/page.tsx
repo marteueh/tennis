@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { NewsletterBox } from '@/components/NewsletterBox'
 import { JsonLd } from '@/components/JsonLd'
 import { schedaGiocatore } from '@/lib/jsonld'
 import Image from 'next/image'
@@ -427,6 +428,10 @@ export default async function GiocatorePage({
             </p>
           )}
         </aside>
+      </div>
+
+      <div style={{ marginTop: 56 }}>
+        <NewsletterBox titolo="Le sue partite, e quelle di tutti gli altri: una al mese, via email." fonte="scheda-giocatore" />
       </div>
     </div>
   )
