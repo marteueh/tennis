@@ -2,10 +2,10 @@
 Grafiche fisse dei canali social di Stopvolley, con i colori e i caratteri del sito.
 
   social/grafiche/facebook-copertina-A.png   copertina Pagina FB, solo tipografia
-  social/grafiche/facebook-copertina-wilander-edberg.png   copertina Pagina FB con i ritratti d'epoca
-  social/grafiche/crediti-copertina-wilander-edberg.txt     crediti delle foto (da incollare nella descrizione)
+  social/grafiche/facebook-copertina.png   copertina Pagina FB con i ritratti d'epoca
+  social/grafiche/crediti-copertina.txt     crediti delle foto (da incollare nella descrizione)
   social/grafiche/highlight-*.png            copertine delle storie in evidenza di Instagram
-  social/grafiche/anteprima-*.png            come appaiono (area visibile da telefono, cerchio)
+  social/grafiche/anteprima-highlight.png     come appaiono i cerchi delle storie
 
 Copertina FB: 1640x624 (il doppio di 820x312, la misura da computer). Da telefono
 Facebook taglia i lati e mostra la parte centrale (circa 1100 px): testo lì dentro.
@@ -92,14 +92,20 @@ def credito(file):
                 return x['credito']
     return ''
 
-SINISTRA = [('bjorn-borg-2.jpg', 'Borg'), ('john-mcenroe.jpg', 'McEnroe'), ('mats-wilander.jpg', 'Wilander')]
+SINISTRA = [('bjorn-borg-2.jpg', 'Borg'), ('john-mcenroe.jpg', 'McEnroe'), ('pat-cash.jpg', 'Cash')]
 DESTRA = [('ivan-lendl.jpg', 'Lendl'), ('boris-becker.jpg', 'Becker'), ('pete-sampras.jpg', 'Sampras')]
+
+RITAGLI = {'pat-cash.jpg': (0.30, 0.0, 0.78, 0.62)}
 
 def ritratto(file, w, h):
     f = Image.open(RADICE / 'public' / 'foto-epoca' / file).convert('L')
     # via i margini: alcune foto hanno bordi chiari o cornici della scansione
-    mw, mh = int(f.width * 0.07), int(f.height * 0.04)
-    f = f.crop((mw, mh, f.width - mw, f.height - mh))
+    if file in RITAGLI:   # foto in cui il giocatore sta in un angolo
+        x0, y0, x1, y1 = RITAGLI[file]
+        f = f.crop((int(f.width * x0), int(f.height * y0), int(f.width * x1), int(f.height * y1)))
+    else:
+        mw, mh = int(f.width * 0.07), int(f.height * 0.04)
+        f = f.crop((mw, mh, f.width - mw, f.height - mh))
     f = ImageOps.fit(f, (w, h), centering=(0.5, 0.22))
     f = ImageEnhance.Contrast(f).enhance(1.08)
     # bicromia inchiostro → carta, come una stampa d'epoca
@@ -122,25 +128,13 @@ fondo = marchio(d, cx, 150, 150)
 centra(d, "L'archivio del tennis", corsivo(36), cx, fondo + 30, INCHIOSTRO)
 centra(d, "degli anni d'oro", corsivo(36), cx, fondo + 76, INCHIOSTRO)
 # Edberg non ha foto libere dei suoi anni: lo si nomina nel testo
-centra(d, 'Da Borg a Sampras, da Wilander a Edberg', serif(22), cx, fondo + 128, ORO)
+centra(d, 'Da Borg a Sampras, da Cash a Edberg', serif(22), cx, fondo + 128, ORO)
 centra(d, 'SLAM  ·  STATISTICHE  ·  VIDEO', serif(19, True), cx, fondo + 168, ACCENTO, spaziatura=2.2)
 centra(d, 'stopvolley.it', serif(24), cx, H - 62, ORO, spaziatura=1.5)
 img = grana(img)
-img.save(OUT / 'facebook-copertina-wilander-edberg.png')
+img.save(OUT / 'facebook-copertina.png')
 righe = ['Foto, da sinistra:'] + [f'{n}: {credito(f)}' for f, n in SINISTRA + DESTRA]
-(OUT / 'crediti-copertina-wilander-edberg.txt').write_text('\n'.join(righe) + '\n', encoding='utf-8')
-
-# ── Anteprima copertine: area visibile da telefono ──────────────────────────
-for nome in ['wilander-edberg']:
-    c = Image.open(OUT / f'facebook-copertina-{nome}.png').convert('RGBA')
-    velo = Image.new('RGBA', c.size, (0, 0, 0, 0))
-    dv = ImageDraw.Draw(velo)
-    visibile = int(H * 16 / 9)   # da telefono la copertina è circa 16:9
-    x0 = (W - visibile) // 2
-    dv.rectangle([0, 0, x0, H], fill=(0, 0, 0, 120))
-    dv.rectangle([x0 + visibile, 0, W, H], fill=(0, 0, 0, 120))
-    dv.rectangle([x0, 0, x0 + visibile - 1, H - 1], outline=(255, 255, 0, 255), width=3)
-    Image.alpha_composite(c, velo).convert('RGB').save(OUT / f'anteprima-copertina-{nome}-telefono.png')
+(OUT / 'crediti-copertina.txt').write_text('\n'.join(righe) + '\n', encoding='utf-8')
 
 # ── Copertine delle storie in evidenza (Instagram) ──────────────────────────
 # Instagram mostra solo un cerchio al centro: il segno sta nel quadrato centrale.
