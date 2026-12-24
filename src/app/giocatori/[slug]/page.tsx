@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { NewsletterBox } from '@/components/NewsletterBox'
+import { Condividi } from '@/components/Condividi'
 import { JsonLd } from '@/components/JsonLd'
 import { schedaGiocatore } from '@/lib/jsonld'
 import Image from 'next/image'
@@ -268,6 +269,13 @@ export default async function GiocatorePage({
               </div>
             )}
           </div>
+
+          <Condividi
+            percorso={`/giocatori/${player.slug}`}
+            testo={`${playerFullName(player)}: tutte le partite negli Slam, con statistiche e video, su Stopvolley`}
+            etichetta="Condividi questo giocatore"
+            tipo="giocatore"
+          />
 
           {/* Bio (IT con fallback EN) */}
           {(player.bio_it || player.bio_en) && (() => {

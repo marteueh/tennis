@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { NewsletterBox } from '@/components/NewsletterBox'
+import { Condividi } from '@/components/Condividi'
 import { MatchVideo } from '@/components/MatchVideo'
 import { ClericiVoice } from '@/components/ClericiVoice'
 import { CulturalImpactSection } from '@/components/CulturalImpactCard'
@@ -366,6 +367,13 @@ export default async function PartitaPage({
               </div>
             </div>
           </div>
+
+          <Condividi
+            percorso={`/partite/${match.slug}`}
+            testo={`${matchTitle} ${match.score.replace(/\bRET\b/, "ritiro").replace(/\bW\/O\b/, "a tavolino")}, ${ROUND_LABELS[match.round] ?? match.round} ${tournLabel} ${match.year}`.replace(/\s+/g, ' ')}
+            etichetta="Condividi questa partita"
+            tipo="partita"
+          />
 
           {/* Video */}
           {(match.youtube_video_id || match.youtube_tommasi_id) && (
