@@ -383,7 +383,7 @@ export default async function PartitaPage({
 
           {/* Video */}
           {(match.youtube_video_id || match.youtube_tommasi_id) && (
-            <div style={{ marginBottom: 32 }}>
+            <div id="video" style={{ marginBottom: 32, scrollMarginTop: 80 }}>
               <p
                 style={{
                   fontFamily: "var(--font-sans)",

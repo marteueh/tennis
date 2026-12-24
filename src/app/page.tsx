@@ -6,7 +6,8 @@ import { ScoreCard } from '@/components/ScoreCard'
 import { SectionDivider } from '@/components/SectionDivider'
 import { NewsletterForm } from '@/components/NewsletterForm'
 import { HeroDuoCarousel } from '@/components/HeroDuoCarousel'
-import { getFeaturedMatches } from '@/lib/supabase'
+import { getFeaturedMatches, getMatchesConTelecronaca } from '@/lib/supabase'
+import { Telecronache } from '@/components/Telecronache'
 import { stagioneSlam, settimanaAssoluta, mescola, type Stagione } from '@/lib/stagione'
 import type { Match } from '@/lib/types'
 
@@ -82,6 +83,13 @@ async function getFeatured(stagione: Stagione): Promise<Match[]> {
 export default async function HomePage() {
   const stagione = stagioneSlam()
   const featured = await getFeatured(stagione)
+  // telecronache: prima quelle dello Slam di stagione, poi le altre, al massimo sei
+  let telecronache: Match[] = []
+  try {
+    const tutte = await getMatchesConTelecronaca()
+    const diStagione = tutte.filter((m) => m.tournament?.name === stagione.torneo)
+    telecronache = [...mescola(diStagione, settimanaAssoluta()), ...mescola(tutte.filter((m) => !diStagione.includes(m)), settimanaAssoluta())].slice(0, 6)
+  } catch { /* DB non disponibile */ }
 
   return (
     <>
@@ -306,6 +314,20 @@ export default async function HomePage() {
       </section>
 
       <SectionDivider />
+
+      {/* ── TELECRONACHE DI TOMMASI E CLERICI ───────────────── */}
+      {telecronache.length > 0 && (
+        <>
+          <section className="max-w-7xl mx-auto px-6">
+            <Telecronache
+              partite={telecronache}
+              testo="Le partite di quegli anni come le abbiamo sentite in Italia: la voce di Rino Tommasi, i numeri, e Gianni Clerici a raccontare il resto."
+              tutteHref="/la-voce-narrante#telecronache"
+            />
+          </section>
+          <SectionDivider />
+        </>
+      )}
 
       {/* ── TORNEI PRINCIPALI ────────────────────────────────── */}
       <section className="max-w-7xl mx-auto px-6">

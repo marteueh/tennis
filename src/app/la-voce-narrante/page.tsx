@@ -1,5 +1,11 @@
 import type { Metadata } from 'next'
 import { SectionDivider } from '@/components/SectionDivider'
+import { Telecronache } from '@/components/Telecronache'
+import { getMatchesConTelecronaca } from '@/lib/supabase'
+import type { Match } from '@/lib/types'
+
+// l'elenco delle telecronache viene dal database: si aggiorna da solo ogni ora
+export const revalidate = 3600
 
 export const metadata: Metadata = {
   alternates: { canonical: '/la-voce-narrante' },
@@ -46,7 +52,9 @@ const TENNIS_BOOKS: Book[] = [
   { title: 'String Theory', year: 2016, publisher: 'Library of America', note: 'David Foster Wallace — raccolta saggi tennis' },
 ]
 
-export default function LaVoceNarrantePage() {
+export default async function LaVoceNarrantePage() {
+  let telecronache: Match[] = []
+  try { telecronache = await getMatchesConTelecronaca() } catch { /* DB non disponibile */ }
   return (
     <>
       {/* Hero — tipografico-editoriale */}
@@ -207,6 +215,18 @@ export default function LaVoceNarrantePage() {
               </p>
             </div>
           </div>
+        </div>
+
+        <SectionDivider />
+
+        {/* Tutte le telecronache in archivio */}
+        <div id="telecronache" style={{ marginBottom: 56, scrollMarginTop: 80 }}>
+          <Telecronache
+            partite={telecronache}
+            occhiello="Da ascoltare"
+            titolo="Tutte le telecronache in archivio"
+            testo={`${telecronache.length} partite con la voce di Tommasi e Clerici, dalla più recente. Ognuna si apre nella sua scheda, con statistiche e tabellino.`}
+          />
         </div>
 
         <SectionDivider />

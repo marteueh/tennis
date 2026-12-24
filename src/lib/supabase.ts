@@ -122,6 +122,25 @@ export async function getFeaturedMatches(limit = 10): Promise<Match[]> {
   return rows as unknown as Match[]
 }
 
+/** Partite con la telecronaca italiana di Tommasi e Clerici (dalla più recente). */
+export async function getMatchesConTelecronaca(): Promise<Match[]> {
+  const db = getDb()
+  const rows = await db`
+    SELECT
+      m.*,
+      row_to_json(w.*) AS winner,
+      row_to_json(l.*) AS loser,
+      row_to_json(t.*) AS tournament
+    FROM matches m
+    LEFT JOIN players w ON w.id = m.winner_id
+    LEFT JOIN players l ON l.id = m.loser_id
+    LEFT JOIN tournaments t ON t.id = m.tournament_id
+    WHERE m.youtube_tommasi_id IS NOT NULL
+    ORDER BY m.year DESC, m.match_date DESC NULLS LAST
+  `
+  return rows as unknown as Match[]
+}
+
 export async function getMatchBySlug(slug: string): Promise<Match | null> {
   const db = getDb()
   const rows = await db`
