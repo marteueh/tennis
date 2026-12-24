@@ -170,7 +170,6 @@ await db.end()
 
 // ── Pagina da guardare ──────────────────────────────────────────────────────
 const tutte = [...trovate.values()]
-tutte.forEach((f, k) => { f.codice ??= `F${k + 1}` })
 let ultimo = Math.max(0, ...tutte.map((f) => Number(String(f.codice).slice(1)) || 0))
 for (const f of tutte) if (!f.codice) f.codice = `F${++ultimo}`
 fs.writeFileSync(FOTO_JSON, JSON.stringify(tutte, null, 1), 'utf8')
