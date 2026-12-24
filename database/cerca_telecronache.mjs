@@ -110,10 +110,8 @@ for (const q of DA_CACHE && video.size ? [] : ricerche) {
   await sleep(300)
 }
 if (!DA_CACHE) fs.writeFileSync(CACHE, JSON.stringify([...video.values()]), 'utf8')
-const italiani = [...video.values()].filter((v) => ITALIANO.test(`${v.titolo} ${v.desc}`))
-console.log(`Video trovati: ${video.size}, con indizi di telecronaca italiana: ${italiani.length}`)
 
-// ── 2. Abbinamento alle partite ───────────────────────────────────────────
+// ── 2. Le telecronache già in archivio ─────────────────────────────────────
 const partite = await db`
   SELECT m.id, m.slug, m.year, m.round, m.youtube_tommasi_id, m.youtube_tommasi_parti,
          w.last_name AS w, l.last_name AS l, t.name AS torneo
@@ -121,6 +119,36 @@ const partite = await db`
   JOIN players w ON w.id = m.winner_id
   JOIN players l ON l.id = m.loser_id
   JOIN tournaments t ON t.id = m.tournament_id`
+const nome = (p) => `${p.year} ${p.torneo} ${p.round} ${p.w}–${p.l}`
+// titolo e descrizione dei video già assegnati: entrano nell'abbinamento come gli
+// altri (così si completano le parti) e si scoprono quelli sulla partita sbagliata
+const conVideo = partite.filter((p) => p.youtube_tommasi_id)
+const titoloEsistente = new Map()
+for (let i = 0; i < conVideo.length; i += 50) {
+  const ids = [...new Set(conVideo.slice(i, i + 50).flatMap((p) => [p.youtube_tommasi_id, ...(p.youtube_tommasi_parti ?? []).map((x) => x.id)]))]
+  const d = await yt('videos', { part: 'snippet', id: ids.join(',') })
+  usate += 1
+  for (const x of d.items ?? []) {
+    titoloEsistente.set(x.id, x.snippet.title)
+    video.set(x.id, { id: x.id, titolo: x.snippet.title, desc: x.snippet.description ?? '', canale: x.snippet.channelTitle })
+  }
+}
+const sbagliate = []   // video che nominano un altro Slam o un altro anno
+const sparite = []     // video non più su YouTube
+for (const p of conVideo) {
+  const titolo = titoloEsistente.get(p.youtube_tommasi_id)
+  if (!titolo) { sparite.push(p); continue }
+  const t = norm(titolo)
+  const slam = Object.entries(SLAM).filter(([, re]) => re.test(t)).map(([n]) => n)
+  const anni = t.match(/\b(19[89]\d|200[0-2])\b/g) ?? []
+  if ((slam.length && !slam.includes(p.torneo)) || (anni.length && !anni.includes(String(p.year)))) sbagliate.push({ partita: p, titolo })
+}
+const daTogliere = new Set(sbagliate.map((x) => x.partita.id))
+for (const p of partite) if (daTogliere.has(p.id)) { p.youtube_tommasi_id = null; p.youtube_tommasi_parti = null }
+
+const italiani = [...video.values()].filter((v) => ITALIANO.test(`${v.titolo} ${v.desc}`))
+console.log(`Video trovati: ${video.size}, con indizi di telecronaca italiana: ${italiani.length}`)
+
 const perAnno = new Map()
 for (const p of partite) {
   if (!perAnno.has(p.year)) perAnno.set(p.year, [])
@@ -225,23 +253,17 @@ const ok = await incorporabili(proposte.flatMap((x) => x.parti.map((y) => y.id))
 for (const x of proposte) x.parti = x.parti.filter((y) => ok.has(y.id))
 const validi = proposte.filter((x) => x.parti.length > 0)
 
-// ── 5. Le telecronache già in archivio: intere o solo una parte? ──────────
-const esistenti = partite.filter((p) => p.youtube_tommasi_id && !p.youtube_tommasi_parti && !validi.some((x) => x.partita.id === p.id))
-const sospette = []
-for (let i = 0; i < esistenti.length; i += 50) {
-  const blocco = esistenti.slice(i, i + 50)
-  const d = await yt('videos', { part: 'snippet', id: blocco.map((p) => p.youtube_tommasi_id).join(',') })
-  usate += 1
-  const titoli = new Map((d.items ?? []).map((x) => [x.id, x.snippet.title]))
-  for (const p of blocco) {
-    const titolo = titoli.get(p.youtube_tommasi_id)
-    if (!titolo) sospette.push({ partita: p, titolo: '(video non più disponibile)' })
-    else if (leggiParte(titolo)) sospette.push({ partita: p, titolo })
-  }
-}
+// ── 5. Telecronache in archivio che restano una parte sola ────────────────
+const sospette = partite
+  .filter((p) => p.youtube_tommasi_id && !p.youtube_tommasi_parti && !validi.some((x) => x.partita.id === p.id))
+  .map((p) => ({ partita: p, titolo: titoloEsistente.get(p.youtube_tommasi_id) }))
+  .filter((x) => x.titolo && leggiParte(x.titolo))
 
 // ── Resoconto ─────────────────────────────────────────────────────────────
-const nome = (p) => `${p.year} ${p.torneo} ${p.round} ${p.w}–${p.l}`
+console.log(`\nTelecronache in archivio sulla partita sbagliata (${sbagliate.length}), da togliere:`)
+for (const x of sbagliate) console.log(`  ${nome(x.partita)}  ←  «${x.titolo}»`)
+console.log(`Telecronache in archivio non più su YouTube: ${sparite.length}`)
+for (const p of sparite) console.log(`  ${nome(p)}`)
 const etichettaParti = (parti) => parti.length === 1 && parti[0].di === 1 ? 'intera'
   : `parti ${parti.map((y) => y.n).join(', ')}${parti[0].di ? ` di ${parti[0].di}` : ''}`
 console.log(`\nScartati: ${JSON.stringify(scartati)}`)
@@ -250,7 +272,7 @@ for (const x of validi.sort((a, b) => a.partita.year - b.partita.year)) {
   console.log(`  ${x.tipo === 'nuova' ? 'NUOVA     ' : 'COMPLETATA'} ${nome(x.partita)}  [${etichettaParti(x.parti)}]  «${x.parti[0].titolo}»`)
 }
 console.log(`\nDubbi da controllare a mano: ${dubbi.length}`)
-console.log(`Già in archivio ma forse solo una parte: ${sospette.length}`)
+console.log(`In archivio, solo una parte e le altre non trovate: ${sospette.length}`)
 for (const s of sospette) console.log(`  ${nome(s.partita)}  «${s.titolo}»`)
 
 // elenco dei dubbi in una pagina HTML, da aprire nel browser
@@ -269,6 +291,14 @@ fs.writeFileSync(DUBBI, `<!doctype html><meta charset="utf-8"><title>Telecronach
 <table>${righe}</table>`, 'utf8')
 console.log(`Elenco dei dubbi: ${DUBBI}`)
 
+if (APPLICA) {
+  for (const x of sbagliate) {
+    if (validi.some((v) => v.partita.id === x.partita.id)) continue
+    await db`UPDATE matches SET youtube_tommasi_id = NULL, youtube_tommasi_channel = NULL, youtube_tommasi_parti = NULL
+             WHERE id = ${x.partita.id}`
+  }
+  if (sbagliate.length) console.log(`\nTolte ${sbagliate.length} telecronache dalla partita sbagliata.`)
+}
 if (APPLICA && validi.length) {
   for (const x of validi) {
     const parti = x.parti.length === 1 && x.parti[0].di === 1 ? null : x.parti.map(({ id, n, di }) => ({ id, n, di }))
