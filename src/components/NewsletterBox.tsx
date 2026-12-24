@@ -44,8 +44,8 @@ export function NewsletterBox({ titolo, fonte }: { titolo: string; fonte: string
         {titolo}
       </h2>
       <p style={{ fontFamily: 'var(--font-sans)', fontSize: 14, lineHeight: 1.65, color: 'var(--muted)', marginBottom: 18 }}>
-        Ogni mese una partita scelta dall&apos;archivio, con statistiche e video, un primato che nessuno
-        ricorda, gli anniversari del mese. Una sola email, senza pubblicità.
+        Una partita scelta dall&apos;archivio, con statistiche e video, un primato che nessuno
+        ricorda, gli anniversari del mese. Una sola email al mese, senza pubblicità.
       </p>
       <NewsletterForm source={fonte} compact />
     </section>
