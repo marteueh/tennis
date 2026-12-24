@@ -79,6 +79,8 @@ export interface Match {
   youtube_verified_at: string | null
   youtube_tommasi_id: string | null
   youtube_tommasi_channel: string | null
+  /** telecronaca divisa in più video su YouTube, in ordine (null = video unico) */
+  youtube_tommasi_parti?: { id: string; n: number; di: number | null }[] | null
   youtube_tommasi_searched_at: string | null
   clerici_article_url: string | null
   clerici_excerpt_it: string | null

@@ -7,20 +7,28 @@ interface MatchVideoProps {
   videoId: string | null
   tommasiVideoId?: string | null
   tommasiChannel?: string | null
+  tommasiParti?: { id: string; n: number; di: number | null }[] | null
   title: string
   tournament?: string
   year?: number
 }
 
 export function MatchVideo({
-  videoId, tommasiVideoId, tommasiChannel,
+  videoId, tommasiVideoId, tommasiChannel, tommasiParti,
   title, tournament = '', year = 0,
 }: MatchVideoProps) {
   // Se è disponibile la versione italiana, di default mostriamo quella (esperienza editoriale italiana)
   const hasTommasi = !!tommasiVideoId
   const [version, setVersion] = useState<'main' | 'tommasi'>(hasTommasi ? 'tommasi' : 'main')
 
-  const activeVideoId = version === 'tommasi' && tommasiVideoId ? tommasiVideoId : videoId
+  // telecronaca divisa in più video: si sceglie la parte
+  const parti = tommasiParti && tommasiParti.length > 0 ? tommasiParti : null
+  const [parte, setParte] = useState(0)
+  const tommasiAttivo = parti ? parti[Math.min(parte, parti.length - 1)].id : tommasiVideoId
+  const totale = parti?.[0]?.di ?? null
+  const mancanti = !!parti && !!totale && parti.length < totale
+
+  const activeVideoId = version === 'tommasi' && tommasiAttivo ? tommasiAttivo : videoId
 
   // Il player YouTube si carica solo al clic: l'evento video_play misura chi
   // avvia davvero il video (non chi apre la scheda) e fino a quel momento la
@@ -68,6 +76,37 @@ export function MatchVideo({
           >
             Telecronaca Tommasi/Clerici
           </button>
+        </div>
+      )}
+
+      {/* Parti della telecronaca, se su YouTube è divisa in più video */}
+      {version === 'tommasi' && parti && (parti.length > 1 || mancanti) && (
+        <div style={{ display: 'flex', alignItems: 'center', gap: 6, marginBottom: 10, flexWrap: 'wrap' }}>
+          <span style={{ fontFamily: 'var(--font-sans)', fontSize: 10, letterSpacing: '0.08em', textTransform: 'uppercase', color: 'var(--muted)', marginRight: 4 }}>
+            Parte
+          </span>
+          {parti.map((x, i) => (
+            <button
+              key={x.id}
+              type="button"
+              onClick={() => setParte(i)}
+              aria-pressed={i === parte}
+              aria-label={`Parte ${x.n}${totale ? ` di ${totale}` : ''}`}
+              style={{
+                fontFamily: 'var(--font-sans)', fontSize: 12, fontWeight: 600, minWidth: 34, padding: '5px 10px',
+                background: i === parte ? 'var(--accent)' : 'transparent',
+                color: i === parte ? '#FFFFFF' : 'var(--accent)',
+                border: '1px solid var(--accent)', borderRadius: 2, cursor: 'pointer',
+              }}
+            >
+              {x.n}
+            </button>
+          ))}
+          {totale && (
+            <span style={{ fontFamily: 'var(--font-sans)', fontSize: 11, color: 'var(--muted)', marginLeft: 4 }}>
+              di {totale}{mancanti ? ' · alcune parti non sono disponibili su YouTube' : ''}
+            </span>
+          )}
         </div>
       )}
 

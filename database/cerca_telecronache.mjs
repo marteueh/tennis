@@ -22,17 +22,24 @@
  *   node --env-file=.env.local database/cerca_telecronache.mjs --applica  # scrive gli abbinamenti
  *   … --cache   riusa i video dell'ultima ricerca (file CACHE), senza quota
  *
- * Si scrivono solo i video in cui Tommasi o Clerici sono nominati: «telecronaca
+ * Si scrivono solo i video in cui Tommasi e Clerici sono nominati: «telecronaca
  * italiana» da sola non basta (ci sono anche Scanagatta, Lombardi, la RAI…).
- * Con --anche-parziali si accettano i video divisi in parti («2/3»).
+ * Le partite divise in più video («2/3») si salvano con tutte le parti trovate.
+ * I video che non nominano lo Slam (né nel titolo né nella descrizione) non si
+ * scrivono: finiscono in una pagina HTML da controllare a mano (DUBBI), e quelli
+ * giusti si aggiungono con --conferma <videoId>,<videoId>.
  */
 import postgres from 'postgres'
 import fs from 'node:fs'
 
 const APPLICA = process.argv.includes('--applica')
 const DA_CACHE = process.argv.includes('--cache')
-const ANCHE_PARZIALI = process.argv.includes('--anche-parziali')
 const CACHE = process.env.TELECRONACHE_CACHE || '/home/users/tennis/files/logs/telecronache-youtube.json'
+const DUBBI = process.env.TELECRONACHE_DUBBI || '/home/users/tennis/files/logs/telecronache-da-verificare.html'
+// sul sito il blocco si chiama «Tommasi · Clerici»: servono tutti e due (con --anche-solo-tommasi basta uno)
+const SOLO_UNO = process.argv.includes('--anche-solo-tommasi')
+// --conferma id1,id2: video dei dubbi controllati a mano e giudicati giusti
+const CONFERMATI = new Set((() => { const i = process.argv.indexOf('--conferma'); return i >= 0 ? process.argv[i + 1].split(',') : [] })())
 const KEY = process.env.YOUTUBE_API_KEY
 if (!KEY || !process.env.DATABASE_URL) {
   console.error('Mancano YOUTUBE_API_KEY o DATABASE_URL')
@@ -47,7 +54,7 @@ const SLAM = {
   'Wimbledon': /wimbledon/i,
   'US Open': /\bus\s*open|u\.s\.?\s*open|flushing/i,
 }
-const ALTRI_TORNEI = /\b(masters|coppa davis|davis cup|roma|internazionali|monte[- ]?carlo|barcellona|barcelona|amburgo|hamburg|indian wells|miami|key biscayne|cincinnati|stoccarda|stuttgart|bercy|olimpiadi|olympic|grand slam cup|atp finals|esibizione|exhibition)\b/i
+const ALTRI_TORNEI = /\b(masters|coppa davis|davis cup|roma|internazionali|monte[- ]?carlo|barcellona|barcelona|amburgo|hamburg|indian wells|miami|key biscayne|cincinnati|stoccarda|stuttgart|bercy|olimpiadi|olympic|grand slam cup|atp finals|esibizione|exhibition|los angeles|washington|indianapolis|queen'?s|halle|rotterdam|milano|milan|firenze|bologna|palermo|san marino|tokyo|stoccolma|stockholm|basilea|basel|vienna|lione|lyon|philadelphia|memphis|dubai|doha|kitzbuhel|gstaad|umag|toronto|montreal|canada|madrid|essen|munich|monaco|wct|dallas|compaq|world team cup|hopman|antwerp|anversa|sydney|adelaide|auckland|marsiglia|marseille|san jose|scottsdale|atlanta|long island|new haven|boston)\b/i
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
 const norm = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
@@ -108,87 +115,168 @@ console.log(`Video trovati: ${video.size}, con indizi di telecronaca italiana: $
 
 // ── 2. Abbinamento alle partite ───────────────────────────────────────────
 const partite = await db`
-  SELECT m.id, m.slug, m.year, m.round, m.youtube_tommasi_id,
+  SELECT m.id, m.slug, m.year, m.round, m.youtube_tommasi_id, m.youtube_tommasi_parti,
          w.last_name AS w, l.last_name AS l, t.name AS torneo
   FROM matches m
   JOIN players w ON w.id = m.winner_id
   JOIN players l ON l.id = m.loser_id
   JOIN tournaments t ON t.id = m.tournament_id`
-const giaUsati = new Set(partite.map((p) => p.youtube_tommasi_id).filter(Boolean))
 const perAnno = new Map()
 for (const p of partite) {
   if (!perAnno.has(p.year)) perAnno.set(p.year, [])
   perAnno.get(p.year).push(p)
 }
+const partitaDelVideo = new Map()
+for (const p of partite) {
+  if (p.youtube_tommasi_id) partitaDelVideo.set(p.youtube_tommasi_id, p.id)
+  for (const x of p.youtube_tommasi_parti ?? []) partitaDelVideo.set(x.id, p.id)
+}
 
 const TURNI = { F: /\bfinal[ei]?\b/i, SF: /semi[- ]?final[ei]?/i, QF: /quart[io]|quarter/i }
-const abbinati = []
-const scartati = { giaAssegnato: 0, nessunaPartita: 0, ambigui: 0, altroTorneo: 0, anni: 0 }
+const scartati = { altroTorneo: 0, anni: 0, nessunaPartita: 0, voci: 0, giaAltrove: 0 }
+const accettati = []   // { video, partita, parte }
+const dubbi = []       // { video, candidate, motivo, parte }
+
+function leggiParte(titolo) {
+  const a = titolo.match(/\(?\b(\d{1,2})\s*\/\s*(\d{1,2})\b\)?/)
+  if (a && Number(a[2]) > 1 && Number(a[1]) <= Number(a[2])) return { n: Number(a[1]), di: Number(a[2]) }
+  const b = titolo.match(/\b(?:parte|part|pt\.?)\s*(\d{1,2})\b/i)
+  if (b) return { n: Number(b[1]), di: null }
+  return null
+}
 
 for (const v of italiani) {
-  if (giaUsati.has(v.id)) { scartati.giaAssegnato++; continue }
   const t = norm(v.titolo)
+  const d = norm(v.desc)
   if (ALTRI_TORNEI.test(t)) { scartati.altroTorneo++; continue }
   const anni = [...new Set(t.match(/\b(19[89]\d|200[0-2])\b/g) ?? [])]
   if (anni.length !== 1) { scartati.anni++; continue }
   const anno = Number(anni[0])
-  const slamNelTitolo = Object.entries(SLAM).filter(([, re]) => re.test(t)).map(([n]) => n)
+  const tutto = `${v.titolo} ${v.desc}`
+  const voci = [/tommasi/i.test(tutto) && 'Tommasi', /clerici/i.test(tutto) && 'Clerici'].filter(Boolean)
+  if (voci.length < (SOLO_UNO ? 1 : 2)) { scartati.voci++; continue }
+
   let candidate = (perAnno.get(anno) ?? []).filter((p) => t.includes(norm(p.w)) && t.includes(norm(p.l)))
-  if (slamNelTitolo.length) candidate = candidate.filter((p) => slamNelTitolo.includes(p.torneo))
+  if (candidate.length === 0) { scartati.nessunaPartita++; continue }
+  // lo Slam si cerca nel titolo e poi nella descrizione
+  const slamTitolo = Object.entries(SLAM).filter(([, re]) => re.test(t)).map(([n]) => n)
+  const slamDesc = Object.entries(SLAM).filter(([, re]) => re.test(d)).map(([n]) => n)
+  const slam = slamTitolo.length ? slamTitolo : slamDesc.length === 1 ? slamDesc : []
+  if (slam.length) candidate = candidate.filter((p) => slam.includes(p.torneo))
   if (candidate.length > 1) {
     const perTurno = candidate.filter((p) => TURNI[p.round]?.test(t))
     if (perTurno.length === 1) candidate = perTurno
   }
   if (candidate.length === 0) { scartati.nessunaPartita++; continue }
-  if (candidate.length > 1) { scartati.ambigui++; continue }
-  abbinati.push({ video: v, partita: candidate[0] })
+  const parte = leggiParte(v.titolo)
+  const giaDi = partitaDelVideo.get(v.id)
+  if (giaDi && !candidate.some((p) => p.id === giaDi)) { scartati.giaAltrove++; continue }
+
+  const confermato = CONFERMATI.has(v.id) && candidate.length === 1
+  if (!slam.length && !confermato) dubbi.push({ video: v, candidate, voci, parte, motivo: 'nessuno Slam nominato nel titolo o nella descrizione' })
+  else if (candidate.length > 1) dubbi.push({ video: v, candidate, voci, parte, motivo: 'più partite possibili tra gli stessi giocatori' })
+  else accettati.push({ video: v, partita: candidate[0], voci, parte })
 }
 
-// un video per partita, una partita per video; niente partite già con telecronaca
-const visti = new Set()
-// chi commenta e se è solo una parte della partita
-for (const a of abbinati) {
-  const tutto = `${a.video.titolo} ${a.video.desc}`
-  a.voci = [/tommasi/i.test(tutto) && 'Tommasi', /clerici/i.test(tutto) && 'Clerici'].filter(Boolean)
-  const parte = a.video.titolo.match(/\(?\b(\d)\s*\/\s*(\d)\b\)?/)
-  a.parte = parte && parte[2] !== '1' ? `${parte[1]}/${parte[2]}` : null
+// ── 3. Per ogni partita: un video intero, oppure le parti di uno stesso caricamento
+const perPartita = new Map()
+for (const a of accettati) {
+  if (!perPartita.has(a.partita.id)) perPartita.set(a.partita.id, [])
+  perPartita.get(a.partita.id).push(a)
 }
-// sul sito il blocco si chiama «Tommasi · Clerici»: servono tutti e due
-// (con --anche-solo-tommasi basta uno dei due)
-const SOLO_UNO = process.argv.includes('--anche-solo-tommasi')
-const esclusi = abbinati.filter((a) => a.voci.length < (SOLO_UNO ? 1 : 2) || (a.parte && !ANCHE_PARZIALI))
-const nuovi = abbinati.filter((a) => !esclusi.includes(a)).filter(({ partita: p }) => {
-  if (p.youtube_tommasi_id || visti.has(p.id)) return false
-  visti.add(p.id)
-  return true
-})
+const proposte = []   // { partita, parti: [{id,n,di,titolo}], canale, tipo }
+for (const lista of perPartita.values()) {
+  const p = lista[0].partita
+  const intero = lista.find((a) => !a.parte)
+  let scelta
+  if (intero) scelta = { parti: [{ id: intero.video.id, n: 1, di: 1, titolo: intero.video.titolo }], canale: intero.video.canale }
+  else {
+    // stesso canale e stesso numero di parti; si sceglie il gruppo più completo
+    const gruppi = new Map()
+    for (const a of lista) {
+      const k = `${a.video.canale}|${a.parte.di ?? '?'}`
+      if (!gruppi.has(k)) gruppi.set(k, new Map())
+      if (!gruppi.get(k).has(a.parte.n)) gruppi.get(k).set(a.parte.n, a)
+    }
+    const [, migliore] = [...gruppi.entries()].sort((x, y) => y[1].size - x[1].size)[0]
+    const parti = [...migliore.values()].sort((x, y) => x.parte.n - y.parte.n)
+    scelta = { parti: parti.map((a) => ({ id: a.video.id, n: a.parte.n, di: a.parte.di, titolo: a.video.titolo })), canale: parti[0].video.canale }
+  }
+  // partita che ha già una telecronaca: si tocca solo per completarne le parti
+  if (p.youtube_tommasi_id) {
+    const giaTutte = (p.youtube_tommasi_parti ?? [{ id: p.youtube_tommasi_id }]).map((x) => x.id)
+    const stessa = scelta.parti.some((x) => giaTutte.includes(x.id))
+    if (!stessa || scelta.parti.length <= giaTutte.length) continue
+    proposte.push({ partita: p, ...scelta, tipo: 'completata' })
+  } else proposte.push({ partita: p, ...scelta, tipo: 'nuova' })
+}
 
-// ── 3. Video pubblici e incorporabili ─────────────────────────────────────
-const validi = []
-for (let i = 0; i < nuovi.length; i += 50) {
-  const blocco = nuovi.slice(i, i + 50)
-  const d = await yt('videos', { part: 'status', id: blocco.map((x) => x.video.id).join(',') })
+// ── 4. Video pubblici e incorporabili ─────────────────────────────────────
+async function incorporabili(ids) {
+  const ok = new Set()
+  for (let i = 0; i < ids.length; i += 50) {
+    const d = await yt('videos', { part: 'status', id: ids.slice(i, i + 50).join(',') })
+    usate += 1
+    for (const x of d.items ?? []) if (x.status?.privacyStatus === 'public' && x.status?.embeddable) ok.add(x.id)
+  }
+  return ok
+}
+const ok = await incorporabili(proposte.flatMap((x) => x.parti.map((y) => y.id)))
+for (const x of proposte) x.parti = x.parti.filter((y) => ok.has(y.id))
+const validi = proposte.filter((x) => x.parti.length > 0)
+
+// ── 5. Le telecronache già in archivio: intere o solo una parte? ──────────
+const esistenti = partite.filter((p) => p.youtube_tommasi_id && !p.youtube_tommasi_parti && !validi.some((x) => x.partita.id === p.id))
+const sospette = []
+for (let i = 0; i < esistenti.length; i += 50) {
+  const blocco = esistenti.slice(i, i + 50)
+  const d = await yt('videos', { part: 'snippet', id: blocco.map((p) => p.youtube_tommasi_id).join(',') })
   usate += 1
-  const ok = new Set((d.items ?? []).filter((x) => x.status?.privacyStatus === 'public' && x.status?.embeddable).map((x) => x.id))
-  validi.push(...blocco.filter((x) => ok.has(x.video.id)))
+  const titoli = new Map((d.items ?? []).map((x) => [x.id, x.snippet.title]))
+  for (const p of blocco) {
+    const titolo = titoli.get(p.youtube_tommasi_id)
+    if (!titolo) sospette.push({ partita: p, titolo: '(video non più disponibile)' })
+    else if (leggiParte(titolo)) sospette.push({ partita: p, titolo })
+  }
 }
 
+// ── Resoconto ─────────────────────────────────────────────────────────────
+const nome = (p) => `${p.year} ${p.torneo} ${p.round} ${p.w}–${p.l}`
+const etichettaParti = (parti) => parti.length === 1 && parti[0].di === 1 ? 'intera'
+  : `parti ${parti.map((y) => y.n).join(', ')}${parti[0].di ? ` di ${parti[0].di}` : ''}`
 console.log(`\nScartati: ${JSON.stringify(scartati)}`)
-console.log(`Nuove telecronache abbinate: ${validi.length} (non incorporabili o private: ${nuovi.length - validi.length})\n`)
-for (const { video: v, partita: p, voci } of validi.sort((a, b) => a.partita.year - b.partita.year)) {
-  console.log(`  ${p.year} ${p.torneo} ${p.round} ${p.w}–${p.l}  [${voci.join(' + ')}]  ←  «${v.titolo}»`)
+console.log(`\nDa scrivere (${validi.length}):`)
+for (const x of validi.sort((a, b) => a.partita.year - b.partita.year)) {
+  console.log(`  ${x.tipo === 'nuova' ? 'NUOVA     ' : 'COMPLETATA'} ${nome(x.partita)}  [${etichettaParti(x.parti)}]  «${x.parti[0].titolo}»`)
 }
-console.log(`\nEsclusi (${esclusi.length}): senza la coppia Tommasi e Clerici, o solo una parte della partita`)
-for (const { video: v, partita: p, voci, parte } of esclusi) {
-  console.log(`  ${p.year} ${p.torneo} ${p.round} ${p.w}–${p.l}  [${voci.join(' + ') || 'altre voci'}${parte ? `, parte ${parte}` : ''}]  «${v.titolo}»`)
-}
+console.log(`\nDubbi da controllare a mano: ${dubbi.length}`)
+console.log(`Già in archivio ma forse solo una parte: ${sospette.length}`)
+for (const s of sospette) console.log(`  ${nome(s.partita)}  «${s.titolo}»`)
+
+// elenco dei dubbi in una pagina HTML, da aprire nel browser
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c])
+const righe = dubbi.sort((a, b) => a.video.titolo.localeCompare(b.video.titolo)).map((x, i) => `
+<tr><td>${i + 1}</td>
+<td><a href="https://www.youtube.com/watch?v=${x.video.id}" target="_blank"><img src="https://i.ytimg.com/vi/${x.video.id}/mqdefault.jpg" width="200"></a></td>
+<td><b>${esc(x.video.titolo)}</b><br><small>canale: ${esc(x.video.canale)} · voci: ${x.voci.join(' + ')}${x.parte ? ` · parte ${x.parte.n}${x.parte.di ? '/' + x.parte.di : ''}` : ''}</small>
+<details><summary>descrizione</summary><pre>${esc(x.video.desc.slice(0, 600))}</pre></details>
+<br><code>${x.video.id}</code></td>
+<td>${x.candidate.map((p) => `<a href="https://stopvolley.it/partite/${p.slug}" target="_blank">${esc(nome(p))}</a>${p.youtube_tommasi_id ? ' <small>(ha già una telecronaca)</small>' : ''}`).join('<br>')}<br><small>${esc(x.motivo)}</small></td></tr>`).join('')
+fs.writeFileSync(DUBBI, `<!doctype html><meta charset="utf-8"><title>Telecronache da verificare</title>
+<style>body{font:14px system-ui;margin:24px;max-width:1200px}td{vertical-align:top;padding:10px;border-bottom:1px solid #ddd}pre{white-space:pre-wrap;font-size:12px}</style>
+<h1>Telecronache Tommasi–Clerici da verificare (${dubbi.length})</h1>
+<p>Video con Tommasi e Clerici in cui il titolo non dice di quale Slam si tratti, o che corrispondono a più partite. Aprite il video e dite quali numeri sono giusti (e, se le partite possibili sono più di una, quale).</p>
+<table>${righe}</table>`, 'utf8')
+console.log(`Elenco dei dubbi: ${DUBBI}`)
 
 if (APPLICA && validi.length) {
-  for (const { video: v, partita: p } of validi) {
+  for (const x of validi) {
+    const parti = x.parti.length === 1 && x.parti[0].di === 1 ? null : x.parti.map(({ id, n, di }) => ({ id, n, di }))
     await db`
       UPDATE matches
-      SET youtube_tommasi_id = ${v.id}, youtube_tommasi_channel = ${v.canale}, youtube_tommasi_searched_at = NOW()
-      WHERE id = ${p.id} AND youtube_tommasi_id IS NULL`
+      SET youtube_tommasi_id = ${x.parti[0].id}, youtube_tommasi_channel = ${x.canale},
+          youtube_tommasi_parti = ${parti ? db.json(parti) : null}, youtube_tommasi_searched_at = NOW()
+      WHERE id = ${x.partita.id}`
   }
   console.log(`\nScritte ${validi.length} telecronache nel database.`)
 } else if (validi.length) {

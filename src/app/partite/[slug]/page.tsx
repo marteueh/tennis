@@ -405,6 +405,7 @@ export default async function PartitaPage({
                 videoId={match.youtube_video_id}
                 tommasiVideoId={match.youtube_tommasi_id}
                 tommasiChannel={match.youtube_tommasi_channel}
+                tommasiParti={match.youtube_tommasi_parti}
                 title={matchTitle}
                 tournament={tournLabel}
                 year={match.year}

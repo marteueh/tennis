@@ -96,6 +96,16 @@ export function Telecronache({
                 >
                   Tommasi · Clerici
                 </span>
+                {m.youtube_tommasi_parti && m.youtube_tommasi_parti.length > 1 && (
+                  <span
+                    style={{
+                      position: 'absolute', right: 10, bottom: 10, fontFamily: 'var(--font-sans)', fontSize: 9, fontWeight: 600,
+                      letterSpacing: '0.1em', textTransform: 'uppercase', color: '#FFFFFF', background: 'rgba(0,0,0,0.6)', padding: '3px 7px',
+                    }}
+                  >
+                    In {m.youtube_tommasi_parti.length} parti
+                  </span>
+                )}
               </div>
               <p style={{ fontFamily: 'var(--font-sans)', fontSize: 10, letterSpacing: '0.1em', textTransform: 'uppercase', color: tenue, marginTop: 10 }}>
                 {torneo} {m.year} · {turno}
