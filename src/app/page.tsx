@@ -83,12 +83,12 @@ async function getFeatured(stagione: Stagione): Promise<Match[]> {
 export default async function HomePage() {
   const stagione = stagioneSlam()
   const featured = await getFeatured(stagione)
-  // telecronache: prima quelle dello Slam di stagione, poi le altre, al massimo sei
+  // telecronache: prima quelle dello Slam di stagione, poi le altre; quattro = una riga piena
   let telecronache: Match[] = []
   try {
     const tutte = await getMatchesConTelecronaca()
     const diStagione = tutte.filter((m) => m.tournament?.name === stagione.torneo)
-    telecronache = [...mescola(diStagione, settimanaAssoluta()), ...mescola(tutte.filter((m) => !diStagione.includes(m)), settimanaAssoluta())].slice(0, 6)
+    telecronache = [...mescola(diStagione, settimanaAssoluta()), ...mescola(tutte.filter((m) => !diStagione.includes(m)), settimanaAssoluta())].slice(0, 4)
   } catch { /* DB non disponibile */ }
 
   return (
