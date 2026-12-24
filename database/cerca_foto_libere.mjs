@@ -19,6 +19,8 @@
 import postgres from 'postgres'
 import fs from 'node:fs'
 
+// --solo-openverse: ripete solo Openverse (che limita le richieste) e aggiunge ai risultati precedenti
+const SOLO_OV = process.argv.includes('--solo-openverse')
 const N = (() => { const i = process.argv.indexOf('--giocatori'); return i >= 0 ? Number(process.argv[i + 1]) : 70 })()
 const DIR = process.env.FOTO_DIR || '/home/users/tennis/files/logs'
 const FOTO_HTML = `${DIR}/foto-libere.html`
@@ -37,7 +39,7 @@ async function prendi(url, tentativi = 4) {
     const r = await fetch(url, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(30000) }).catch((e) => ({ ok: false, status: 0, e }))
     if (r.ok) return r.json()
     if (i >= tentativi) throw new Error(`${r.status} ${url.slice(0, 120)}`)
-    await sleep(r.status === 429 ? 15000 * (i + 1) : 3000 * (i + 1))
+    await sleep(r.status === 429 ? 60000 * (i + 1) : 3000 * (i + 1))
   }
 }
 
@@ -98,7 +100,7 @@ function daCommons(pg, gruppo) {
 async function openverse(q) {
   const p = new URLSearchParams({ q, license: 'by,by-sa,cc0,pdm', page_size: '20', mature: 'false' })
   const d = await prendi(`https://api.openverse.org/v1/images/?${p}`)
-  await sleep(4000)   // senza registrazione Openverse concede poche richieste al minuto
+  await sleep(SOLO_OV ? 15000 : 4000)   // senza registrazione Openverse concede poche richieste al minuto
   return d.results ?? []
 }
 function daOpenverse(r, gruppo) {
@@ -115,6 +117,9 @@ function daOpenverse(r, gruppo) {
 
 // ── Ricerca ─────────────────────────────────────────────────────────────────
 const trovate = new Map()   // chiave: originale
+const precedenti = SOLO_OV && fs.existsSync(FOTO_JSON) ? JSON.parse(fs.readFileSync(FOTO_JSON, 'utf8')) : []
+for (const f of precedenti) trovate.set(f.originale, f)
+const giaOV = new Set(precedenti.filter((f) => f.fonte.startsWith('Openverse')).map((f) => f.gruppo))
 let scartateAnno = 0
 function tieni(f, cognome) {
   if (!f) return
@@ -128,6 +133,11 @@ for (const g of scelti) {
   const nome = `${g.first_name} ${g.last_name}`
   const gruppo = `${nome}`
   try {
+    if (SOLO_OV) {
+      if (giaOV.has(gruppo)) continue
+      for (const r of await openverse(`${nome} tennis`)) tieni(daOpenverse(r, gruppo), g.last_name)
+      continue
+    }
     for (const pg of await commons({ generator: 'search', gsrsearch: `"${nome}" tennis filetype:bitmap`, gsrnamespace: '6', gsrlimit: '50' })) tieni(daCommons(pg, gruppo), g.last_name)
     for (const pg of await commons({ generator: 'categorymembers', gcmtitle: `Category:${nome}`, gcmtype: 'file', gcmlimit: '100' })) tieni(daCommons(pg, gruppo), g.last_name)
     for (const r of await openverse(`${nome} tennis`)) tieni(daOpenverse(r, gruppo), g.last_name)
@@ -144,7 +154,7 @@ const CATEGORIE_SLAM = {
   'Wimbledon': (a) => `${a} Wimbledon Championships`,
   'US Open': (a) => `${a} US Open (tennis)`,
 }
-for (const [slam, cat] of Object.entries(CATEGORIE_SLAM)) {
+for (const [slam, cat] of SOLO_OV ? [] : Object.entries(CATEGORIE_SLAM)) {
   for (let a = 1980; a <= 2002; a++) {
     try {
       for (const pg of await commons({ generator: 'categorymembers', gcmtitle: `Category:${cat(a)}`, gcmtype: 'file', gcmlimit: '100' })) {
@@ -160,7 +170,9 @@ await db.end()
 
 // ── Pagina da guardare ──────────────────────────────────────────────────────
 const tutte = [...trovate.values()]
-tutte.forEach((f, k) => { f.codice = `F${k + 1}` })
+tutte.forEach((f, k) => { f.codice ??= `F${k + 1}` })
+let ultimo = Math.max(0, ...tutte.map((f) => Number(String(f.codice).slice(1)) || 0))
+for (const f of tutte) if (!f.codice) f.codice = `F${++ultimo}`
 fs.writeFileSync(FOTO_JSON, JSON.stringify(tutte, null, 1), 'utf8')
 const gruppi = new Map()
 for (const f of tutte) {
