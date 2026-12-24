@@ -144,7 +144,8 @@ export default async function PartitaPage({
   const winner  = match.winner
   const loser   = match.loser
   const tourn   = match.tournament
-  const sets    = formatScore(match.score)
+  // solo i set veri: «RET», «W/O», «DEF» non sono set e sfalsavano le colonne
+  const sets    = formatScore(match.score).filter((x) => /^\d+-\d+/.test(x))
 
   const matchTitle  = `${winner ? playerFullName(winner) : 'N/D'} b. ${loser ? playerFullName(loser) : 'N/D'}`
   const tournLabel  = tourn?.name_it ?? tourn?.name ?? ''
@@ -347,20 +348,25 @@ export default async function PartitaPage({
                         fontVariantNumeric: 'tabular-nums',
                       }}
                     >
-                      {l}
-                      {tb !== null && (
-                        <sup style={{
-                          position: 'absolute',
-                          top: -2,
-                          right: -11,
-                          fontSize: 10,
-                          fontFamily: "var(--font-sans)",
-                          color: 'rgba(var(--ink-rgb),0.35)',
-                          fontWeight: 400,
-                        }}>
-                          {tb}
-                        </sup>
-                      )}
+                      {/* il punteggio del tie-break si attacca alla cifra, non al bordo della casella */}
+                      <span style={{ position: 'relative' }}>
+                        {l}
+                        {tb !== null && (
+                          <sup style={{
+                            position: 'absolute',
+                            top: -3,
+                            left: '100%',
+                            marginLeft: 1,
+                            fontSize: 11,
+                            lineHeight: 1,
+                            fontFamily: "var(--font-sans)",
+                            color: 'rgba(var(--ink-rgb),0.45)',
+                            fontWeight: 400,
+                          }}>
+                            {tb}
+                          </sup>
+                        )}
+                      </span>
                     </span>
                   )
                 })}
