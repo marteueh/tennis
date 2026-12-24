@@ -21,6 +21,9 @@
  *   node --env-file=.env.local database/cerca_telecronache.mjs            # solo resoconto
  *   node --env-file=.env.local database/cerca_telecronache.mjs --applica  # scrive gli abbinamenti
  *   … --cache   riusa i video dell'ultima ricerca (file CACHE), senza quota
+ *   … --ampia   ricerche per Slam e anno (1980-2002): ~9.300 unità, un giorno di quota
+ *   … --mail    manda resoconto ed elenco dei dubbi a NEWSLETTER_ADMIN_EMAIL (Brevo)
+ * I video trovati si aggiungono sempre a quelli delle ricerche precedenti (CACHE).
  *
  * Si scrivono solo i video in cui Tommasi e Clerici sono nominati: «telecronaca
  * italiana» da sola non basta (ci sono anche Scanagatta, Lombardi, la RAI…).
@@ -33,6 +36,14 @@ import postgres from 'postgres'
 import fs from 'node:fs'
 
 const APPLICA = process.argv.includes('--applica')
+const AMPIA = process.argv.includes('--ampia')
+const MAIL = process.argv.includes('--mail')
+// il resoconto si tiene anche in memoria, per la mail
+const resoconto = []
+for (const k of ['log', 'error']) {
+  const orig = console[k].bind(console)
+  console[k] = (...a) => { resoconto.push(a.join(' ')); orig(...a) }
+}
 const DA_CACHE = process.argv.includes('--cache')
 const CACHE = process.env.TELECRONACHE_CACHE || '/home/users/tennis/files/logs/telecronache-youtube.json'
 const DUBBI = process.env.TELECRONACHE_DUBBI || '/home/users/tennis/files/logs/telecronache-da-verificare.html'
@@ -76,7 +87,8 @@ async function yt(percorso, parametri) {
 const GIOCATORI = ['Sampras', 'Agassi', 'Becker', 'Edberg', 'Lendl', 'McEnroe', 'Borg', 'Connors', 'Wilander',
   'Courier', 'Ivanisevic', 'Chang', 'Muster', 'Kuerten', 'Rafter', 'Kafelnikov', 'Krajicek', 'Stich',
   'Camporese', 'Cane', 'Panatta', 'Gaudenzi', 'Furlan', 'Pescosolido', 'Noah', 'Mecir', 'Cash', 'Safin', 'Hewitt', 'Federer']
-const ricerche = [
+const ANNI = Array.from({ length: 23 }, (_, i) => 1980 + i)
+const ricerche = AMPIA ? Object.keys(SLAM).flatMap((s) => ANNI.map((a) => `Tommasi Clerici ${s} ${a}`)) : [
   'Tommasi Clerici telecronaca tennis',
   'telecronaca Tommasi Clerici finale',
   'Rino Tommasi Gianni Clerici partita completa',
@@ -89,11 +101,13 @@ const ricerche = [
 
 let video = new Map()
 let usate = 0
-if (DA_CACHE && fs.existsSync(CACHE)) {
+if (fs.existsSync(CACHE)) {
   video = new Map(JSON.parse(fs.readFileSync(CACHE, 'utf8')).map((v) => [v.id, v]))
-  console.log(`Video dalla ricerca precedente (${CACHE}): ${video.size}`)
-} else console.log(`Ricerche su YouTube: ${ricerche.length}`)
-for (const q of DA_CACHE && video.size ? [] : ricerche) {
+  console.log(`Video dalle ricerche precedenti: ${video.size}`)
+}
+const primaDellaRicerca = video.size
+if (!DA_CACHE) console.log(`Ricerche su YouTube: ${ricerche.length}`)
+for (const q of DA_CACHE ? [] : ricerche) {
   try {
     const d = await yt('search', { part: 'snippet', q, type: 'video', maxResults: '50', relevanceLanguage: 'it' })
     usate += 100
@@ -109,7 +123,10 @@ for (const q of DA_CACHE && video.size ? [] : ricerche) {
   }
   await sleep(300)
 }
-if (!DA_CACHE) fs.writeFileSync(CACHE, JSON.stringify([...video.values()]), 'utf8')
+if (!DA_CACHE) {
+  fs.writeFileSync(CACHE, JSON.stringify([...video.values()]), 'utf8')
+  console.log(`Video nuovi trovati da questa ricerca: ${video.size - primaDellaRicerca}`)
+}
 
 // ── 2. Le telecronache già in archivio ─────────────────────────────────────
 const partite = await db`
@@ -288,11 +305,12 @@ const righe = dubbi.sort((a, b) => a.video.titolo.localeCompare(b.video.titolo))
 <details><summary>descrizione</summary><pre>${esc(x.video.desc.slice(0, 600))}</pre></details>
 <br><code>${x.video.id}</code></td>
 <td>${x.candidate.map((p) => `<a href="https://stopvolley.it/partite/${p.slug}" target="_blank">${esc(nome(p))}</a>${p.youtube_tommasi_id ? ' <small>(ha già una telecronaca)</small>' : ''}`).join('<br>')}<br><small>${esc(x.motivo)}</small></td></tr>`).join('')
-fs.writeFileSync(DUBBI, `<!doctype html><meta charset="utf-8"><title>Telecronache da verificare</title>
+const tabellaDubbi = `<meta charset="utf-8"><title>Telecronache da verificare</title>
 <style>body{font:14px system-ui;margin:24px;max-width:1200px}td{vertical-align:top;padding:10px;border-bottom:1px solid #ddd}pre{white-space:pre-wrap;font-size:12px}</style>
 <h1>Telecronache Tommasi–Clerici da verificare (${dubbi.length})</h1>
 <p>Video con Tommasi e Clerici in cui il titolo non dice di quale Slam si tratti, o che corrispondono a più partite. Aprite il video e dite quali numeri sono giusti (e, se le partite possibili sono più di una, quale).</p>
-<table>${righe}</table>`, 'utf8')
+<table>${righe}</table>`
+fs.writeFileSync(DUBBI, `<!doctype html>${tabellaDubbi}`, 'utf8')
 console.log(`Elenco dei dubbi: ${DUBBI}`)
 
 if (APPLICA) {
@@ -318,3 +336,23 @@ if (APPLICA && validi.length) {
 }
 console.log(`Quota YouTube usata: circa ${usate} unità su 10.000.`)
 await db.end()
+
+if (MAIL) {
+  const a = process.env.NEWSLETTER_ADMIN_EMAIL, k = process.env.BREVO_API_KEY, da = process.env.NEWSLETTER_FROM_EMAIL
+  if (!a || !k || !da) console.error('mail non inviata: mancano destinatario o Brevo')
+  else {
+    const testo = resoconto.join('\n')
+    const html = `<h2>Ricerca telecronache Tommasi–Clerici</h2><pre style="font-size:12px;white-space:pre-wrap">${esc(testo)}</pre>`
+      + (dubbi.length ? tabellaDubbi.replace(/<title>.*?<\/title>/, '') : '<p>Nessun dubbio da controllare.</p>')
+    const res = await fetch('https://api.brevo.com/v3/smtp/email', {
+      method: 'POST',
+      headers: { 'api-key': k, 'content-type': 'application/json', accept: 'application/json' },
+      body: JSON.stringify({
+        sender: { email: da, name: 'Stopvolley archivio' }, to: [{ email: a }],
+        subject: `Telecronache Tommasi–Clerici: ${validi.length} scritte, ${dubbi.length} da controllare`,
+        textContent: testo, htmlContent: html, tags: ['telecronache'],
+      }),
+    }).catch((e) => ({ ok: false, statusText: e.message }))
+    console.log(res.ok ? 'Mail inviata.' : `mail non inviata: ${res.status ?? ''} ${res.statusText}`)
+  }
+}
