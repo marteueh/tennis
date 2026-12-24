@@ -20,10 +20,19 @@
  * Uso (sul server, dove ci sono la chiave e il database):
  *   node --env-file=.env.local database/cerca_telecronache.mjs            # solo resoconto
  *   node --env-file=.env.local database/cerca_telecronache.mjs --applica  # scrive gli abbinamenti
+ *   … --cache   riusa i video dell'ultima ricerca (file CACHE), senza quota
+ *
+ * Si scrivono solo i video in cui Tommasi o Clerici sono nominati: «telecronaca
+ * italiana» da sola non basta (ci sono anche Scanagatta, Lombardi, la RAI…).
+ * Con --anche-parziali si accettano i video divisi in parti («2/3»).
  */
 import postgres from 'postgres'
+import fs from 'node:fs'
 
 const APPLICA = process.argv.includes('--applica')
+const DA_CACHE = process.argv.includes('--cache')
+const ANCHE_PARZIALI = process.argv.includes('--anche-parziali')
+const CACHE = process.env.TELECRONACHE_CACHE || '/home/users/tennis/files/logs/telecronache-youtube.json'
 const KEY = process.env.YOUTUBE_API_KEY
 if (!KEY || !process.env.DATABASE_URL) {
   console.error('Mancano YOUTUBE_API_KEY o DATABASE_URL')
@@ -71,10 +80,13 @@ const ricerche = [
   ...['anni 80', '1990', '1992', '1994', '1996', '1998', '2000'].map((a) => `Tommasi Clerici tennis ${a}`),
 ]
 
-const video = new Map()
+let video = new Map()
 let usate = 0
-console.log(`Ricerche su YouTube: ${ricerche.length}`)
-for (const q of ricerche) {
+if (DA_CACHE && fs.existsSync(CACHE)) {
+  video = new Map(JSON.parse(fs.readFileSync(CACHE, 'utf8')).map((v) => [v.id, v]))
+  console.log(`Video dalla ricerca precedente (${CACHE}): ${video.size}`)
+} else console.log(`Ricerche su YouTube: ${ricerche.length}`)
+for (const q of DA_CACHE && video.size ? [] : ricerche) {
   try {
     const d = await yt('search', { part: 'snippet', q, type: 'video', maxResults: '50', relevanceLanguage: 'it' })
     usate += 100
@@ -90,6 +102,7 @@ for (const q of ricerche) {
   }
   await sleep(300)
 }
+if (!DA_CACHE) fs.writeFileSync(CACHE, JSON.stringify([...video.values()]), 'utf8')
 const italiani = [...video.values()].filter((v) => ITALIANO.test(`${v.titolo} ${v.desc}`))
 console.log(`Video trovati: ${video.size}, con indizi di telecronaca italiana: ${italiani.length}`)
 
@@ -133,7 +146,15 @@ for (const v of italiani) {
 
 // un video per partita, una partita per video; niente partite già con telecronaca
 const visti = new Set()
-const nuovi = abbinati.filter(({ video: v, partita: p }) => {
+// chi commenta e se è solo una parte della partita
+for (const a of abbinati) {
+  const tutto = `${a.video.titolo} ${a.video.desc}`
+  a.voci = [/tommasi/i.test(tutto) && 'Tommasi', /clerici/i.test(tutto) && 'Clerici'].filter(Boolean)
+  const parte = a.video.titolo.match(/\(?\b(\d)\s*\/\s*(\d)\b\)?/)
+  a.parte = parte && parte[2] !== '1' ? `${parte[1]}/${parte[2]}` : null
+}
+const esclusi = abbinati.filter((a) => a.voci.length === 0 || (a.parte && !ANCHE_PARZIALI))
+const nuovi = abbinati.filter((a) => !esclusi.includes(a)).filter(({ partita: p }) => {
   if (p.youtube_tommasi_id || visti.has(p.id)) return false
   visti.add(p.id)
   return true
@@ -151,8 +172,12 @@ for (let i = 0; i < nuovi.length; i += 50) {
 
 console.log(`\nScartati: ${JSON.stringify(scartati)}`)
 console.log(`Nuove telecronache abbinate: ${validi.length} (non incorporabili o private: ${nuovi.length - validi.length})\n`)
-for (const { video: v, partita: p } of validi.sort((a, b) => a.partita.year - b.partita.year)) {
-  console.log(`  ${p.year} ${p.torneo} ${p.round} ${p.w}–${p.l}  ←  «${v.titolo}» [${v.canale}]`)
+for (const { video: v, partita: p, voci } of validi.sort((a, b) => a.partita.year - b.partita.year)) {
+  console.log(`  ${p.year} ${p.torneo} ${p.round} ${p.w}–${p.l}  [${voci.join(' + ')}]  ←  «${v.titolo}»`)
+}
+console.log(`\nEsclusi (${esclusi.length}): senza Tommasi né Clerici, o solo una parte della partita`)
+for (const { video: v, partita: p, voci, parte } of esclusi) {
+  console.log(`  ${p.year} ${p.torneo} ${p.round} ${p.w}–${p.l}  [${voci.join(' + ') || 'altre voci'}${parte ? `, parte ${parte}` : ''}]  «${v.titolo}»`)
 }
 
 if (APPLICA && validi.length) {
