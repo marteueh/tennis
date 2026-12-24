@@ -354,9 +354,9 @@ export default async function PartitaPage({
                         {tb !== null && (
                           <sup style={{
                             position: 'absolute',
-                            top: -3,
+                            top: 1,
                             left: '100%',
-                            marginLeft: 1,
+                            marginLeft: -1,
                             fontSize: 11,
                             lineHeight: 1,
                             fontFamily: "var(--font-sans)",
