@@ -54,7 +54,7 @@ const SLAM = {
   'Wimbledon': /wimbledon/i,
   'US Open': /\bus\s*open|u\.s\.?\s*open|flushing|\buso\s*(19|20)?\d\d\b/i,
 }
-const ALTRI_TORNEI = /\b(masters|coppa davis|davis cup|roma|internazionali|monte[- ]?carlo|barcellona|barcelona|amburgo|hamburg|indian wells|miami|key biscayne|cincinnati|stoccarda|stuttgart|bercy|olimpiadi|olympic|grand slam cup|atp finals|esibizione|exhibition|los angeles|washington|indianapolis|queen'?s|halle|rotterdam|milano|milan|firenze|bologna|palermo|san marino|tokyo|stoccolma|stockholm|basilea|basel|vienna|lione|lyon|philadelphia|memphis|dubai|doha|kitzbuhel|gstaad|umag|toronto|montreal|canada|madrid|essen|munich|monaco|wct|dallas|compaq|world team cup|hopman|antwerp|anversa|sydney|adelaide|auckland|marsiglia|marseille|san jose|scottsdale|atlanta|long island|new haven|boston)\b/i
+const ALTRI_TORNEI = /\b(masters?|nabisco|coppa davis|davis cup|roma|internazionali|monte[- ]?carlo|barcellona|barcelona|amburgo|hamburg|indian wells|miami|key biscayne|cincinnati|stoccarda|stuttgart|bercy|olimpiadi|olympic|grand slam cup|atp finals|esibizione|exhibition|los angeles|washington|indianapolis|queen'?s|halle|rotterdam|milano|milan|firenze|bologna|palermo|san marino|tokyo|stoccolma|stockholm|basilea|basel|vienna|lione|lyon|philadelphia|memphis|dubai|doha|kitzbuhel|gstaad|umag|toronto|montreal|canada|madrid|essen|munich|monaco|wct|dallas|compaq|world team cup|hopman|antwerp|anversa|sydney|adelaide|auckland|marsiglia|marseille|san jose|scottsdale|atlanta|long island|new haven|boston)\b/i
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
 const norm = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
