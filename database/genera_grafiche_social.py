@@ -60,6 +60,14 @@ def marchio(d, cx, y, altezza, colore=INCHIOSTRO, colore_righe=ORO):
     return ys + altezza * 0.3
 
 
+def salva(img, nome, **opz):
+    """Salva; se il file è aperto in un altro programma (Windows lo blocca) lo dice e va avanti."""
+    try:
+        img.save(OUT / nome, **opz)
+    except OSError:
+        print(f'{nome}: aperto in un altro programma, non riscritto')
+
+
 def grana(img, forza=6):
     """Leggera grana da carta stampata."""
     import random
@@ -78,10 +86,7 @@ centra(d, "L'archivio del tennis degli anni d'oro", corsivo(40), W / 2, fondo + 
 centra(d, 'TUTTE LE PARTITE DEGLI SLAM  ·  STATISTICHE  ·  VIDEO  ·  TOMMASI E CLERICI', serif(21, True), W / 2, fondo + 112, ACCENTO, spaziatura=2.2)
 centra(d, 'stopvolley.it', serif(26), W / 2, H - 70, ORO, spaziatura=1.5)
 img = grana(img)
-try:
-    img.save(OUT / 'facebook-copertina-A.png')
-except OSError:
-    print('copertina A aperta altrove: non riscritta')
+salva(img, 'facebook-copertina-A.png')
 
 # ── Copertina B: ritratti d'epoca ai lati, testo al centro ──────────────────
 crediti_tutti = json.loads((RADICE / 'database' / 'foto_epoca.json').read_text(encoding='utf-8'))
@@ -132,7 +137,7 @@ centra(d, 'Da Borg a Sampras, da Cash a Edberg', serif(22), cx, fondo + 128, ORO
 centra(d, 'SLAM  ·  STATISTICHE  ·  VIDEO', serif(19, True), cx, fondo + 168, ACCENTO, spaziatura=2.2)
 centra(d, 'stopvolley.it', serif(24), cx, H - 62, ORO, spaziatura=1.5)
 img = grana(img)
-img.save(OUT / 'facebook-copertina.png')
+salva(img, 'facebook-copertina.png')
 righe = ['Foto, da sinistra:'] + [f'{n}: {credito(f)}' for f, n in SINISTRA + DESTRA]
 (OUT / 'crediti-copertina.txt').write_text('\n'.join(righe) + '\n', encoding='utf-8')
 
@@ -156,7 +161,7 @@ for slug, segno, didascalia, fondo_col in HIGHLIGHT:
     f = bebas(altezza)
     bb = d.textbbox((0, 0), segno, font=f)
     d.text((540 - (bb[0] + bb[2]) / 2, 960 - (bb[1] + bb[3]) / 2), segno, font=f, fill=CARTA)
-    img.save(OUT / f'highlight-{slug}.png')
+    salva(img, f'highlight-{slug}.png')
     # anteprima nel cerchio, come la mostra Instagram
     q = img.crop((0, 420, 1080, 1500)).resize((220, 220), Image.LANCZOS)
     maschera = Image.new('L', (220, 220), 0)
@@ -171,7 +176,36 @@ for i, (c, t) in enumerate(fogli):
     foglio.paste(c, (30 + i * 250, 30))
     w = df.textlength(t, font=serif(20))
     df.text((30 + i * 250 + 110 - w / 2, 265), t, font=serif(20), fill=INCHIOSTRO)
-foglio.save(OUT / 'anteprima-highlight.png')
+salva(foglio, 'anteprima-highlight.png')
 print('Grafiche in', OUT)
 for p in sorted(OUT.iterdir()):
     print(' ', p.name)
+
+# ── Storia di presentazione (Instagram, 1080x1920) ──────────────────────────
+# Le fasce in alto (~250 px, nome del profilo) e in basso (~250 px, risposta)
+# restano libere da testo importante.
+SW, SH = 1080, 1920
+img = Image.new('RGB', (SW, SH), CARTA)
+d = ImageDraw.Draw(img)
+d.rectangle([0, 0, SW, 12], fill=ACCENTO)
+ritratti = SINISTRA + DESTRA
+LR, Y0, HR = SW // 6, 250, 760
+for i, (file, _) in enumerate(ritratti):
+    img.paste(ritratto(file, LR, HR), (i * LR, Y0))
+for i in range(1, 6):
+    d.line([(i * LR, Y0), (i * LR, Y0 + HR)], fill=CARTA, width=4)
+d.rectangle([0, Y0 + HR, SW, Y0 + HR + 10], fill=ACCENTO)
+nomi = '   ·   '.join(n.upper() for _, n in ritratti)
+centra(d, nomi, serif(19, True), SW / 2, Y0 + HR + 30, ORO, spaziatura=1.5)
+fondo = marchio(d, SW / 2, 1095, 200)
+centra(d, "L'archivio del tennis", corsivo(54), SW / 2, fondo + 40, INCHIOSTRO)
+centra(d, "degli anni d'oro", corsivo(54), SW / 2, fondo + 108, INCHIOSTRO)
+centra(d, 'Da Borg a Sampras, da Cash a Edberg', serif(32), SW / 2, fondo + 200, ORO)
+centra(d, 'SLAM  ·  STATISTICHE  ·  VIDEO', serif(27, True), SW / 2, fondo + 262, ACCENTO, spaziatura=3)
+# indirizzo del sito in una fascia d'accento, sopra la zona della risposta
+d.rectangle([SW / 2 - 230, 1662, SW / 2 + 230, 1740], fill=ACCENTO)
+centra(d, 'STOPVOLLEY.IT', bebas(56), SW / 2, 1672, CARTA, spaziatura=4)
+centra(d, 'Foto: Croes / Anefo · Zambrano · Antin · Phelps — Wikimedia Commons', serif(17), SW / 2, Y0 - 34, (140, 130, 115))
+img = grana(img)
+salva(img, 'storia-presentazione.png')
+salva(img, 'storia-presentazione.jpg', quality=92)
