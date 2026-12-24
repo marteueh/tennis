@@ -19,6 +19,7 @@
 import postgres from 'postgres'
 import fs from 'node:fs'
 import path from 'node:path'
+import { componi, DOMANDE, urlCard, markdown } from './social_testi.mjs'
 
 const RADICE  = path.join(import.meta.dirname, '..')
 const CARTELLA = path.join(RADICE, 'social')
@@ -65,7 +66,7 @@ function giorno(base, offsetGiorni) {
 // ── Voce editoriale ─────────────────────────────────────────────────────
 
 const HASHTAG = {
-  base: ['#Stopvolley', '#TennisHistory', '#ArchivioTennis'],
+  base: ['#Stopvolley', '#tennis', '#TennisVintage', '#TennisHistory', '#ArchivioTennis'],
   stat: ['#TennisStats', '#GrandSlam'],
   match: ['#ClassicTennis', '#GrandSlam'],
   cultura: ['#CulturaPop', '#TennisStyle'],
@@ -98,14 +99,6 @@ const tag = (tipo, anno, torneo) =>
  */
 const TESTI = JSON.parse(fs.readFileSync(path.join(RADICE, 'social', 'testi.json'), 'utf8'))
 
-// la riga del link cambia a rotazione: deve contenere «link in bio → indirizzo»,
-// che su Facebook viene sostituito dall'indirizzo cliccabile
-const RIGHE_LINK = {
-  match: ['Scheda e video: link in bio → {u}', 'Per rivederla: link in bio → {u}', 'Il video è sul sito, link in bio → {u}'],
-  stat: ['La scheda della partita: link in bio → {u}', 'Tutti i numeri: link in bio → {u}', 'Il tabellino completo, link in bio → {u}'],
-  player: ['Tutte le sue partite: link in bio → {u}'],
-}
-const giroLink = { match: 0, stat: 0, player: 0 }
 
 // Scambi di posizione nel calendario (18/12/2026): nelle prime settimane solo
 // card con foto d'epoca, quindi Courier–Edberg e Kim–Kafelnikov escono dopo.
@@ -589,24 +582,7 @@ const SCHEMA = [
 
 // ── Interazione ─────────────────────────────────────────────────────────
 
-/** Domande in chiusura di didascalia, a rotazione per rubrica. */
-const DOMANDE = {
-  match: [
-    'Dove eravate quel giorno? Raccontatecelo nei commenti.',
-    "L'avete vista in diretta? Con chi, e dove?",
-    'Per chi tifavate, quel giorno?',
-    'Qual è la prima immagine che vi torna in mente di questa partita?',
-  ],
-  stat: [
-    'Ve lo ricordavate? Ditecelo nei commenti.',
-    'Quale altro numero di quegli anni vi è rimasto in testa?',
-    'Lo sapevate? Taggate chi se lo ricorda.',
-  ],
-  player: [
-    'Qual è la sua partita che non dimenticate?',
-    'Era il vostro giocatore? Raccontateci perché.',
-  ],
-}
+// le domande a rotazione stanno in social_testi.mjs
 
 const pagina = (p) => `https://${SITO}/${p.tipo === 'player' ? 'giocatori' : 'partite'}/${p.slug}`
 const conUtm = (url, fonte, mezzo, campagna) =>
@@ -620,29 +596,6 @@ function storia(p) {
   return `Domanda aperta «${DOMANDE.player[0]}». Poi la card con adesivo link → ${link}`
 }
 
-function urlCard(post) {
-  const p = new URLSearchParams()
-  p.set('t', post.tipo)
-  p.set('f', post.formato)
-  p.set('k', post.rubrica.toUpperCase())
-  if (post.numero)      p.set('n', post.numero)
-  if (post.titolo)      p.set('h', post.titolo)
-  if (post.sottotitolo) p.set('s', post.sottotitolo)
-  if (post.tipo === 'match') {
-    p.set('winner', post.vincitore)
-    p.set('loser', post.sconfitto)
-    // sigle per esteso: sulla card «RET» non lo capisce chi non segue il tennis
-    p.set('score', post.punteggio.replace(/\bRET\b/, 'ritiro').replace(/\bW\/O\b/, 'a tavolino').replace(/\bDEF\b/, 'squalifica'))
-    p.set('tourn', post.torneo)
-    p.set('year', String(post.anno))
-    p.set('round', post.turno)
-  }
-  if (post.foto) {
-    p.set('foto', post.foto)
-    p.set('cred', post.credFoto)
-  }
-  return `/api/social?${p.toString()}`
-}
 
 async function main() {
   fs.mkdirSync(CARTELLA, { recursive: true })
@@ -663,7 +616,7 @@ async function main() {
 
   const settimane = []
   const fatti = []
-  const conta = { match: 0, stat: 0, player: 0 }
+  const giro = {}
 
   // la partita più nota del tema che non ripeta giocatori dei quattro post
   // precedenti; prima quelle in evidenza (video e scheda curata)
@@ -734,22 +687,10 @@ async function main() {
           const f = fotoEpoca(scritto.foto.slug)
           if (f) Object.assign(p, { foto: f.foto, fotoNome: scritto.foto.nome, credFoto: `${scritto.foto.nome} · ${f.credito}`.slice(0, 140) })
         }
-        const righe = RIGHE_LINK[p.tipo]
-        const riga = righe[giroLink[p.tipo]++ % righe.length].replace('{u}', pagina(p).replace('https://', ''))
-        p.didascalia = `${scritto.testo}\n\n${riga}`
       }
-      const domande = DOMANDE[p.tipo]
-      const domandaGirata = domande[conta[p.tipo]++ % domande.length]
-      p.domanda = scritto?.domanda ?? domandaGirata
-      const crediti = p.foto ? `Foto: ${p.credFoto}.` : ''
-      const base = p.didascalia
-      p.didascalia = [base, p.domanda, crediti].filter(Boolean).join('\n\n')
-      // su Facebook i link nel testo sono cliccabili: al posto di «link in bio» l'indirizzo vero
-      p.didascaliaFacebook = [
-        base.replace(/[Ll]ink in bio → \S+/, conUtm(pagina(p), 'facebook', 'social', p.data)),
-        p.domanda, crediti,
-      ].filter(Boolean).join('\n\n')
-      p.linkBio = conUtm(pagina(p), 'instagram', 'bio', p.data)
+      // didascalie, domanda con invito a commentare e messaggio della card
+      p.testoBase = contenuto.didascalia
+      componi(p, scritto, giro)
       p.storia = storia(p)
       p.card = urlCard(p)
       post.push(p)
@@ -774,35 +715,6 @@ async function main() {
   console.log(`  social/calendario.json — input per genera_card_social.mjs`)
 }
 
-function markdown(settimane) {
-  const righe = [
-    '# Calendario social — Stopvolley',
-    '',
-    `Generato il ${new Date().toISOString().slice(0, 10)} da \`database/genera_calendario_social.mjs\`.`,
-    'Ogni didascalia usa solo dati presenti in archivio. Dove serve una rifinitura umana è segnalato.',
-    '',
-  ]
-  for (const s of settimane) {
-    righe.push(`## Settimana ${s.numero} — dal ${s.lunedi} · ${s.tema}`, '')
-    for (const p of s.post) {
-      righe.push(`### ${p.data} · ${p.giorno} ${p.ora} · ${p.rubrica}`)
-      righe.push('')
-      righe.push(`**Card**: \`${p.card}\` (${p.formato})`)
-      righe.push('')
-      righe.push('```')
-      righe.push(p.didascalia)
-      righe.push('')
-      righe.push(p.hashtag)
-      righe.push('```')
-      righe.push('', '**Facebook** (link cliccabile):', '', '```', p.didascaliaFacebook, '', p.hashtag, '```')
-      righe.push('', `**Link in bio** (Instagram, da mettere in cima quel giorno): ${p.linkBio}`)
-      righe.push('', `**Storia**: ${p.storia}`)
-      if (p.daRifinire) righe.push('', `> Da rifinire: ${p.daRifinire}`)
-      righe.push('')
-    }
-  }
-  return righe.join('\n')
-}
 
 try {
   await main()

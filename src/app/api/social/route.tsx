@@ -71,6 +71,8 @@ export async function GET(req: NextRequest) {
   const titolo  = searchParams.get('h') ?? ''
   const sotto   = searchParams.get('s') ?? ''
   const nota    = searchParams.get('nota') ?? ''
+  // messaggio: la frase del post, grande, al centro della card (formato editoriale)
+  const messaggio = (searchParams.get('m') ?? '').slice(0, 160)
 
   const winner  = searchParams.get('winner') ?? ''
   const loser   = searchParams.get('loser')  ?? ''
@@ -361,6 +363,98 @@ export async function GET(req: NextRequest) {
       </div>
     )
     corpo = conFoto(testoStat)
+  }
+
+  // ── Formato editoriale (dal 24/12/2026) ────────────────────────────────
+  // Con il messaggio: foto a tutta larghezza in alto, poi il fatto (numero o
+  // risultato) e la frase in corpo grande, in fondo l'invito a commentare.
+  // Pensato per lo schermo del telefono: nessun testo sotto i 30 px.
+  if (messaggio !== '' && (tipo === 'stat' || tipo === 'match' || tipo === 'player')) {
+    const W = formato.w, H = formato.h
+    const M = 68
+    const corpoMsg = messaggio.length <= 60 ? 72 : messaggio.length <= 100 ? 62 : 54
+    const scuroEd = tipo === 'player'
+    const fondo = scuroEd ? INK : PAPER
+    const inchiostro = scuroEd ? '#FFFFFF' : INK
+    const smorzato = scuroEd ? 'rgba(255,255,255,0.6)' : MUTED
+    const contesto = tipo === 'match' ? [tourn, year, round].filter(Boolean).join(' · ') : sotto
+
+    let fatto: React.ReactNode
+    if (tipo === 'stat') {
+      fatto = (
+        <div style={{ display: 'flex', flexDirection: 'column' }}>
+          <span style={{ fontSize: numero.length > 4 ? 150 : 200, color: ACCENT, lineHeight: 0.82, fontFamily: bebas }}>{numero}</span>
+          {titolo !== '' && (
+            <span style={{ fontSize: 48, color: inchiostro, lineHeight: 1.02, fontFamily: bebas, letterSpacing: '0.02em', marginTop: 14 }}>
+              {titolo.toUpperCase()}
+            </span>
+          )}
+        </div>
+      )
+    } else if (tipo === 'match') {
+      const cognome = (n: string) => n.split(' ').slice(-1)[0] ?? n
+      fatto = (
+        <div style={{ display: 'flex', flexDirection: 'column' }}>
+          <span style={{ fontSize: 100, color: ACCENT, lineHeight: 0.92, fontFamily: bebas }}>{cognome(winner).toUpperCase()}</span>
+          <span style={{ fontSize: 38, color: smorzato, fontFamily: serif, fontStyle: 'italic', margin: '6px 0 4px' }}>batte</span>
+          <span style={{ fontSize: 100, color: inchiostro, lineHeight: 0.92, fontFamily: bebas }}>{cognome(loser).toUpperCase()}</span>
+          {score !== '' && (
+            <span style={{ fontSize: 56, color: inchiostro, fontFamily: bebas, letterSpacing: '0.06em', marginTop: 10 }}>{score}</span>
+          )}
+        </div>
+      )
+    } else {
+      fatto = (
+        <div style={{ display: 'flex', flexDirection: 'column' }}>
+          <span style={{ fontSize: 104, color: '#FFFFFF', lineHeight: 0.9, fontFamily: bebas }}>{titolo.toUpperCase()}</span>
+          {numero !== '' && <span style={{ fontSize: 104, color: ACCENT, lineHeight: 0.9, fontFamily: bebas }}>{numero}</span>}
+        </div>
+      )
+    }
+
+    // in alto: a sinistra il fatto, a destra la foto in verticale (i ritratti
+    // d'epoca sono verticali: una fascia orizzontale taglierebbe i volti)
+    const altoTesta = foto ? Math.round(H * 0.5) : 0
+    const largFoto = 430
+    return new ImageResponse(
+      (
+        <div style={{ display: 'flex', flexDirection: 'column', width: W, height: H, background: fondo, position: 'relative' }}>
+          <div style={{ display: 'flex', position: 'absolute', top: 0, left: 0, right: 0, height: 10, background: ACCENT }} />
+          <div style={{ display: 'flex', minHeight: altoTesta }}>
+            <div style={{ display: 'flex', flexDirection: 'column', flex: 1, padding: `64px ${M}px 0 ${M}px`, justifyContent: 'space-between' }}>
+              <div style={{ display: 'flex', flexDirection: 'column' }}>
+                <span style={{ fontSize: 30, letterSpacing: '0.24em', color: ACCENT, fontFamily: bebas }}>STOPVOLLEY</span>
+                <span style={{ fontSize: 36, letterSpacing: '0.14em', color: inchiostro, fontFamily: bebas, marginTop: 6 }}>{kicker}</span>
+              </div>
+              <div style={{ display: 'flex', flexDirection: 'column', paddingBottom: 8 }}>
+                {contesto !== '' && (
+                  <span style={{ fontSize: 30, lineHeight: 1.15, letterSpacing: '0.06em', color: smorzato, fontFamily: bebas, marginBottom: 16 }}>{contesto.toUpperCase()}</span>
+                )}
+                {fatto}
+              </div>
+            </div>
+            {foto && (
+              <div style={{ display: 'flex', flexDirection: 'column', width: largFoto, height: altoTesta, position: 'relative' }}>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={foto} width={largFoto} height={altoTesta} style={{ objectFit: 'cover', objectPosition: 'center 20%' }} alt="" />
+                <div style={{ position: 'absolute', left: 0, right: 0, bottom: 0, display: 'flex', padding: '30px 16px 10px', backgroundImage: 'linear-gradient(to bottom, rgba(0,0,0,0), rgba(0,0,0,0.6))' }}>
+                  <span style={{ fontSize: 15, lineHeight: 1.3, color: 'rgba(255,255,255,0.9)', fontFamily: serif }}>{`Foto: ${credito}`}</span>
+                </div>
+              </div>
+            )}
+          </div>
+          <div style={{ display: 'flex', flexDirection: 'column', flex: 1, padding: `0 ${M}px`, justifyContent: 'center' }}>
+            <div style={{ display: 'flex', width: 120, height: 6, background: ACCENT, marginBottom: 30 }} />
+            <span style={{ fontSize: corpoMsg, lineHeight: 1.22, color: inchiostro, fontFamily: serif, fontWeight: 600 }}>{messaggio}</span>
+          </div>
+          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', height: 104, padding: `0 ${M}px`, background: scuroEd ? ACCENT : INK }}>
+            <span style={{ fontSize: 38, color: '#FFFFFF', fontFamily: bebas, letterSpacing: '0.06em' }}>VOI COSA RICORDATE? SCRIVETELO NEI COMMENTI</span>
+            <span style={{ fontSize: 30, color: scuroEd ? '#FFFFFF' : 'rgba(255,255,255,0.55)', fontFamily: bebas, letterSpacing: '0.1em' }}>STOPVOLLEY.IT</span>
+          </div>
+        </div>
+      ),
+      { width: W, height: H, fonts }
+    )
   }
 
   return new ImageResponse(
