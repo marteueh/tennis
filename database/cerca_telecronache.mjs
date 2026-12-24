@@ -49,10 +49,10 @@ const db = postgres(process.env.DATABASE_URL, { max: 1 })
 
 const ITALIANO = /\b(tommasi|clerici|tele\s*\+|tele\s*piu|telepiù|telecronaca|commento italiano|in italiano)\b/i
 const SLAM = {
-  'Australian Open': /australian\s*open|melbourne|kooyong|flinders/i,
+  'Australian Open': /australian\s*open|melbourne|kooyong|flinders|\bao\s*(19|20)?\d\d\b/i,
   'Roland Garros': /roland[- ]?garros|french\s*open|parigi|\bparis\b/i,
   'Wimbledon': /wimbledon/i,
-  'US Open': /\bus\s*open|u\.s\.?\s*open|flushing/i,
+  'US Open': /\bus\s*open|u\.s\.?\s*open|flushing|\buso\s*(19|20)?\d\d\b/i,
 }
 const ALTRI_TORNEI = /\b(masters|coppa davis|davis cup|roma|internazionali|monte[- ]?carlo|barcellona|barcelona|amburgo|hamburg|indian wells|miami|key biscayne|cincinnati|stoccarda|stuttgart|bercy|olimpiadi|olympic|grand slam cup|atp finals|esibizione|exhibition|los angeles|washington|indianapolis|queen'?s|halle|rotterdam|milano|milan|firenze|bologna|palermo|san marino|tokyo|stoccolma|stockholm|basilea|basel|vienna|lione|lyon|philadelphia|memphis|dubai|doha|kitzbuhel|gstaad|umag|toronto|montreal|canada|madrid|essen|munich|monaco|wct|dallas|compaq|world team cup|hopman|antwerp|anversa|sydney|adelaide|auckland|marsiglia|marseille|san jose|scottsdale|atlanta|long island|new haven|boston)\b/i
 
@@ -215,7 +215,10 @@ for (const a of accettati) {
 const proposte = []   // { partita, parti: [{id,n,di,titolo}], canale, tipo }
 for (const lista of perPartita.values()) {
   const p = lista[0].partita
-  const intero = lista.find((a) => !a.parte)
+  // una partita che ha già una telecronaca in più parti si completa con le sue
+  // parti; per le altre si preferisce un video intero
+  const giaParte = p.youtube_tommasi_id && lista.find((a) => a.video.id === p.youtube_tommasi_id && a.parte)
+  const intero = !giaParte && lista.find((a) => !a.parte)
   let scelta
   if (intero) scelta = { parti: [{ id: intero.video.id, n: 1, di: 1, titolo: intero.video.titolo }], canale: intero.video.canale }
   else {
@@ -226,7 +229,8 @@ for (const lista of perPartita.values()) {
       if (!gruppi.has(k)) gruppi.set(k, new Map())
       if (!gruppi.get(k).has(a.parte.n)) gruppi.get(k).set(a.parte.n, a)
     }
-    const [, migliore] = [...gruppi.entries()].sort((x, y) => y[1].size - x[1].size)[0]
+    const ordinati = [...gruppi.entries()].sort((x, y) => y[1].size - x[1].size)
+    const [, migliore] = (giaParte && ordinati.find(([k]) => k === `${giaParte.video.canale}|${giaParte.parte.di ?? '?'}`)) || ordinati[0]
     const parti = [...migliore.values()].sort((x, y) => x.parte.n - y.parte.n)
     scelta = { parti: parti.map((a) => ({ id: a.video.id, n: a.parte.n, di: a.parte.di, titolo: a.video.titolo })), canale: parti[0].video.canale }
   }
