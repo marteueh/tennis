@@ -153,7 +153,10 @@ for (const a of abbinati) {
   const parte = a.video.titolo.match(/\(?\b(\d)\s*\/\s*(\d)\b\)?/)
   a.parte = parte && parte[2] !== '1' ? `${parte[1]}/${parte[2]}` : null
 }
-const esclusi = abbinati.filter((a) => a.voci.length === 0 || (a.parte && !ANCHE_PARZIALI))
+// sul sito il blocco si chiama «Tommasi · Clerici»: servono tutti e due
+// (con --anche-solo-tommasi basta uno dei due)
+const SOLO_UNO = process.argv.includes('--anche-solo-tommasi')
+const esclusi = abbinati.filter((a) => a.voci.length < (SOLO_UNO ? 1 : 2) || (a.parte && !ANCHE_PARZIALI))
 const nuovi = abbinati.filter((a) => !esclusi.includes(a)).filter(({ partita: p }) => {
   if (p.youtube_tommasi_id || visti.has(p.id)) return false
   visti.add(p.id)
@@ -175,7 +178,7 @@ console.log(`Nuove telecronache abbinate: ${validi.length} (non incorporabili o 
 for (const { video: v, partita: p, voci } of validi.sort((a, b) => a.partita.year - b.partita.year)) {
   console.log(`  ${p.year} ${p.torneo} ${p.round} ${p.w}–${p.l}  [${voci.join(' + ')}]  ←  «${v.titolo}»`)
 }
-console.log(`\nEsclusi (${esclusi.length}): senza Tommasi né Clerici, o solo una parte della partita`)
+console.log(`\nEsclusi (${esclusi.length}): senza la coppia Tommasi e Clerici, o solo una parte della partita`)
 for (const { video: v, partita: p, voci, parte } of esclusi) {
   console.log(`  ${p.year} ${p.torneo} ${p.round} ${p.w}–${p.l}  [${voci.join(' + ') || 'altre voci'}${parte ? `, parte ${parte}` : ''}]  «${v.titolo}»`)
 }
