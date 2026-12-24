@@ -2,8 +2,8 @@
 Grafiche fisse dei canali social di Stopvolley, con i colori e i caratteri del sito.
 
   social/grafiche/facebook-copertina-A.png   copertina Pagina FB, solo tipografia
-  social/grafiche/facebook-copertina-B.png   copertina Pagina FB con i ritratti d'epoca
-  social/grafiche/crediti-copertina-B.txt     crediti delle foto (da incollare nella descrizione)
+  social/grafiche/facebook-copertina-wilander-edberg.png   copertina Pagina FB con i ritratti d'epoca
+  social/grafiche/crediti-copertina-wilander-edberg.txt     crediti delle foto (da incollare nella descrizione)
   social/grafiche/highlight-*.png            copertine delle storie in evidenza di Instagram
   social/grafiche/anteprima-*.png            come appaiono (area visibile da telefono, cerchio)
 
@@ -78,7 +78,10 @@ centra(d, "L'archivio del tennis degli anni d'oro", corsivo(40), W / 2, fondo + 
 centra(d, 'TUTTE LE PARTITE DEGLI SLAM  ·  STATISTICHE  ·  VIDEO  ·  TOMMASI E CLERICI', serif(21, True), W / 2, fondo + 112, ACCENTO, spaziatura=2.2)
 centra(d, 'stopvolley.it', serif(26), W / 2, H - 70, ORO, spaziatura=1.5)
 img = grana(img)
-img.save(OUT / 'facebook-copertina-A.png')
+try:
+    img.save(OUT / 'facebook-copertina-A.png')
+except OSError:
+    print('copertina A aperta altrove: non riscritta')
 
 # ── Copertina B: ritratti d'epoca ai lati, testo al centro ──────────────────
 crediti_tutti = json.loads((RADICE / 'database' / 'foto_epoca.json').read_text(encoding='utf-8'))
@@ -89,7 +92,7 @@ def credito(file):
                 return x['credito']
     return ''
 
-SINISTRA = [('bjorn-borg-2.jpg', 'Borg'), ('john-mcenroe.jpg', 'McEnroe'), ('jimmy-connors-2.jpg', 'Connors')]
+SINISTRA = [('bjorn-borg-2.jpg', 'Borg'), ('john-mcenroe.jpg', 'McEnroe'), ('mats-wilander.jpg', 'Wilander')]
 DESTRA = [('ivan-lendl.jpg', 'Lendl'), ('boris-becker.jpg', 'Becker'), ('pete-sampras.jpg', 'Sampras')]
 
 def ritratto(file, w, h):
@@ -118,15 +121,17 @@ cx = W / 2
 fondo = marchio(d, cx, 150, 150)
 centra(d, "L'archivio del tennis", corsivo(36), cx, fondo + 30, INCHIOSTRO)
 centra(d, "degli anni d'oro", corsivo(36), cx, fondo + 76, INCHIOSTRO)
-centra(d, 'SLAM  ·  STATISTICHE  ·  VIDEO', serif(19, True), cx, fondo + 150, ACCENTO, spaziatura=2.2)
+# Edberg non ha foto libere dei suoi anni: lo si nomina nel testo
+centra(d, 'Da Borg a Sampras, da Wilander a Edberg', serif(22), cx, fondo + 128, ORO)
+centra(d, 'SLAM  ·  STATISTICHE  ·  VIDEO', serif(19, True), cx, fondo + 168, ACCENTO, spaziatura=2.2)
 centra(d, 'stopvolley.it', serif(24), cx, H - 62, ORO, spaziatura=1.5)
 img = grana(img)
-img.save(OUT / 'facebook-copertina-B.png')
+img.save(OUT / 'facebook-copertina-wilander-edberg.png')
 righe = ['Foto, da sinistra:'] + [f'{n}: {credito(f)}' for f, n in SINISTRA + DESTRA]
-(OUT / 'crediti-copertina-B.txt').write_text('\n'.join(righe) + '\n', encoding='utf-8')
+(OUT / 'crediti-copertina-wilander-edberg.txt').write_text('\n'.join(righe) + '\n', encoding='utf-8')
 
 # ── Anteprima copertine: area visibile da telefono ──────────────────────────
-for nome in ['A', 'B']:
+for nome in ['wilander-edberg']:
     c = Image.open(OUT / f'facebook-copertina-{nome}.png').convert('RGBA')
     velo = Image.new('RGBA', c.size, (0, 0, 0, 0))
     dv = ImageDraw.Draw(velo)
