@@ -4,8 +4,10 @@ import { revalidatePath } from 'next/cache'
 import { headers } from 'next/headers'
 import crypto from 'crypto'
 import DOMPurify from 'isomorphic-dompurify'
-import { auth } from '@/auth'
+import { auth, signIn } from '@/auth'
 import {
+  commentiRecentiDaIp,
+  utentePerEmail,
   createComment,
   getRecentUserCommentTimestamp,
   getUserApprovedCommentsCount,
@@ -13,7 +15,7 @@ import {
   getMatchBySlug,
 } from '@/lib/supabase'
 
-const TRUSTED_THRESHOLD = 5      // commenti approvati per diventare trusted
+import { TRUSTED_THRESHOLD } from '@/lib/commenti'
 const RATE_LIMIT_SECONDS = 60    // tempo minimo tra commenti dello stesso utente
 const MAX_LENGTH = 2000          // caratteri massimi per commento
 const MIN_LENGTH = 3
@@ -96,4 +98,66 @@ export async function postComment(matchSlug: string, formData: FormData): Promis
 
   revalidatePath(`/partite/${matchSlug}`)
   return { success: true, status }
+}
+
+// ── «Scrivi prima, conferma dopo» ───────────────────────────────────────
+//
+// Chi non ha fatto l'accesso scrive il commento, lascia nome ed email e lo
+// invia. Il commento si salva come 'unconfirmed' (invisibile anche in
+// moderazione) e parte un'email di accesso di Auth.js che riporta a
+// /commenti/conferma: aprendo il link la persona entra nel sito e il commento
+// passa in moderazione (o esce subito, se l'autore è già fidato).
+// Nessun commento confermato senza che il titolare dell'email apra il link.
+
+const LIMITE_OSPITE_IP = 3       // commenti da confermare per impronta IP…
+const FINESTRA_OSPITE_MIN = 30   // …in questa finestra di minuti
+const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/
+
+export interface CommentoOspiteResult {
+  success: boolean
+  email?: string
+  error?: string
+}
+
+export async function postCommentOspite(matchSlug: string, formData: FormData): Promise<CommentoOspiteResult> {
+  // campo trappola: invisibile alle persone, i programmi automatici lo riempiono
+  if ((formData.get('sito') as string ?? '').trim() !== '') return { success: true }
+
+  const email = (formData.get('email') as string ?? '').trim().toLowerCase()
+  if (!EMAIL_RE.test(email) || email.length > 200) return { success: false, error: 'Controlla l\'indirizzo email.' }
+  if (formData.get('consenso') !== 'on') {
+    return { success: false, error: 'Per inviare il commento serve il consenso al trattamento dell\'email.' }
+  }
+
+  const nome = sanitizeBody(formData.get('nome') as string ?? '').replace(/\s+/g, ' ').slice(0, 40) || null
+  const body = sanitizeBody(formData.get('body') as string ?? '')
+  if (body.length < MIN_LENGTH) return { success: false, error: `Il commento è troppo corto (min ${MIN_LENGTH} caratteri).` }
+  if (body.length > MAX_LENGTH) return { success: false, error: `Il commento è troppo lungo (max ${MAX_LENGTH} caratteri).` }
+
+  const ipHash = await getClientIpHash()
+  if (ipHash && (await commentiRecentiDaIp(ipHash, FINESTRA_OSPITE_MIN)) >= LIMITE_OSPITE_IP) {
+    return { success: false, error: 'Hai inviato diversi commenti da poco: riprova fra mezz\'ora.' }
+  }
+
+  const match = await getMatchBySlug(matchSlug)
+  if (!match) return { success: false, error: 'Partita non trovata.' }
+
+  const user = await utentePerEmail(email, nome)
+  if (user.role === 'banned') return { success: false, error: 'Questo indirizzo non può commentare.' }
+
+  const id = await createComment({ match_id: match.id, user_id: user.id, body, status: 'unconfirmed', ip_hash: ipHash })
+
+  // Email di accesso: lib/email-accesso.ts riconosce la destinazione
+  // /commenti/conferma e manda il testo «conferma il tuo commento».
+  try {
+    const url = await signIn('nodemailer', { email, redirectTo: `/commenti/conferma?c=${id}`, redirect: false })
+    if (typeof url === 'string' && url.includes('error=')) throw new Error(url)
+  } catch (e) {
+    console.error('[commenti] invio conferma non riuscito:', (e as Error).message?.slice(0, 120))
+    return {
+      success: false,
+      error: 'Non siamo riusciti a mandarti l\'email di conferma (forse troppe richieste in poco tempo). Riprova fra un\'ora.',
+    }
+  }
+  return { success: true, email }
 }

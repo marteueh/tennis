@@ -1,9 +1,9 @@
 'use client'
 
-import { useState, useTransition } from 'react'
+import { useEffect, useState, useTransition } from 'react'
 import Link from 'next/link'
 import { useSession } from 'next-auth/react'
-import { postComment } from '@/app/partite/[slug]/comments-actions'
+import { postComment, postCommentOspite } from '@/app/partite/[slug]/comments-actions'
 import type { Comment } from '@/lib/types'
 
 interface Props {
@@ -22,13 +22,39 @@ export function Comments({ matchSlug, initialComments, hasPendingFromUser }: Pro
   const [success, setSuccess] = useState<string | null>(null)
   const [isPending, startTransition] = useTransition()
 
-  const charsLeft = 2000 - body.length
+  const [inAttesaEmail, setInAttesaEmail] = useState<string | null>(null)
 
-  function submit(e: React.FormEvent) {
+  const charsLeft = 2000 - body.length
+  const ospite = session.status === 'unauthenticated'
+
+  // Ritorno dal link di conferma dell'email: /partite/…?commento=confermato#commenti
+  useEffect(() => {
+    const esito = new URLSearchParams(window.location.search).get('commento')
+    if (esito === 'confermato') {
+      setPending(true)
+      setSuccess('Email confermata, grazie. Il commento sarà visibile dopo l\'approvazione della redazione.')
+    } else if (esito === 'pubblicato') {
+      setSuccess('Email confermata: il commento è pubblicato.')
+    }
+  }, [])
+
+  function submit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault()
     setError(null); setSuccess(null)
-    const fd = new FormData()
-    fd.append('body', body)
+    const fd = new FormData(e.currentTarget)
+    fd.set('body', body)
+    if (ospite) {
+      startTransition(async () => {
+        const result = await postCommentOspite(matchSlug, fd)
+        if (result.success) {
+          setBody('')
+          setInAttesaEmail(result.email ?? '')
+        } else {
+          setError(result.error ?? 'Errore inatteso.')
+        }
+      })
+      return
+    }
     startTransition(async () => {
       const result = await postComment(matchSlug, fd)
       if (result.success) {
@@ -58,30 +84,25 @@ export function Comments({ matchSlug, initialComments, hasPendingFromUser }: Pro
         </div>
       )}
 
-      {/* Form commento */}
+      {/* Form commento: chi non ha fatto l'accesso scrive subito e conferma dopo via email */}
       {session.status === 'loading' ? (
         <div style={{ fontSize: 12, color: 'var(--muted)' }}>...</div>
-      ) : session.status !== 'authenticated' ? (
+      ) : inAttesaEmail !== null ? (
         <div style={{
-          padding: '14px 18px',
-          background: 'rgba(var(--accent-rgb),0.04)',
+          padding: '16px 18px',
+          background: 'rgba(var(--accent-rgb),0.05)',
           border: '1px solid rgba(var(--accent-rgb),0.15)',
           borderLeft: '3px solid var(--accent)',
           borderRadius: '0 2px 2px 0',
         }}>
-          <p style={{ fontSize: 13, color: 'var(--ink)', marginBottom: 8 }}>
-            Vuoi commentare questa partita?
+          <p style={{ fontSize: 14, fontWeight: 500, color: 'var(--ink)', marginBottom: 6 }}>
+            Quasi fatto: controlla la tua email.
           </p>
-          <Link
-            href={`/auth/signin?callbackUrl=/partite/${matchSlug}`}
-            style={{
-              fontFamily: "var(--font-sans)", fontSize: 11, fontWeight: 600,
-              letterSpacing: '0.08em', textTransform: 'uppercase',
-              color: 'var(--accent)', textDecoration: 'none',
-            }}
-          >
-            Accedi con un click →
-          </Link>
+          <p style={{ fontSize: 13, lineHeight: 1.65, color: 'var(--muted)' }}>
+            Abbiamo scritto a <strong style={{ color: 'var(--ink)' }}>{inAttesaEmail}</strong>. Apri il link
+            «Conferma il commento»: il commento passa alla redazione e tu resti dentro il sito, così la prossima
+            volta non serve confermare. Se non la trovi, guarda in Spam o Promozioni.
+          </p>
         </div>
       ) : (
         <form onSubmit={submit}>
@@ -89,6 +110,7 @@ export function Comments({ matchSlug, initialComments, hasPendingFromUser }: Pro
             value={body}
             onChange={e => setBody(e.target.value)}
             placeholder="Condividi un ricordo, un'osservazione, una correzione..."
+            aria-label="Il tuo commento"
             rows={4}
             maxLength={2000}
             disabled={isPending}
@@ -100,9 +122,42 @@ export function Comments({ matchSlug, initialComments, hasPendingFromUser }: Pro
               resize: 'vertical',
             }}
           />
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginTop: 8 }}>
+
+          {ospite && (
+            <div style={{ marginTop: 10 }}>
+              <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
+                <input name="nome" type="text" maxLength={40} autoComplete="name" disabled={isPending}
+                  placeholder="Nome con cui firmare (facoltativo)" aria-label="Nome con cui firmare"
+                  style={{ ...CAMPO, flex: '1 1 200px' }} />
+                <input name="email" type="email" required maxLength={200} autoComplete="email" disabled={isPending}
+                  placeholder="La tua email (non viene pubblicata)" aria-label="La tua email"
+                  style={{ ...CAMPO, flex: '1 1 240px' }} />
+              </div>
+              {/* campo trappola per i programmi automatici: nascosto alle persone */}
+              <input name="sito" type="text" tabIndex={-1} autoComplete="off" aria-hidden="true"
+                style={{ position: 'absolute', left: -9999, width: 1, height: 1, opacity: 0 }} />
+              <label style={{ display: 'flex', gap: 8, alignItems: 'flex-start', marginTop: 10, fontSize: 12, lineHeight: 1.55, color: 'var(--muted)' }}>
+                <input name="consenso" type="checkbox" required disabled={isPending} style={{ marginTop: 3 }} />
+                <span>
+                  Ti mandiamo un&apos;email per confermare che l&apos;indirizzo è tuo; dopo la conferma il commento
+                  passa alla redazione. L&apos;email non viene mai mostrata.{' '}
+                  <Link href="/privacy" style={{ color: 'var(--ink)' }}>Informativa privacy</Link>
+                </span>
+              </label>
+            </div>
+          )}
+
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginTop: 10, gap: 12, flexWrap: 'wrap' }}>
             <span style={{ fontSize: 11, color: charsLeft < 100 ? 'var(--gold)' : 'var(--muted)' }}>
               {charsLeft} caratteri
+              {ospite && (
+                <>
+                  {' · '}
+                  <Link href={`/auth/signin?callbackUrl=/partite/${matchSlug}`} style={{ color: 'var(--muted)' }}>
+                    hai già un account? Accedi
+                  </Link>
+                </>
+              )}
             </span>
             <button
               type="submit"
@@ -118,7 +173,7 @@ export function Comments({ matchSlug, initialComments, hasPendingFromUser }: Pro
                 opacity: body.trim().length < 3 ? 0.5 : 1,
               }}
             >
-              {isPending ? 'Invio...' : 'Pubblica commento'}
+              {isPending ? 'Invio...' : ospite ? 'Invia commento' : 'Pubblica commento'}
             </button>
           </div>
 
@@ -190,3 +245,6 @@ function CommentItem({ comment }: { comment: Comment }) {
     </article>
   )
 }
+
+
+const CAMPO: React.CSSProperties = { width: '100%', fontSize: 14, padding: '9px 12px', border: '1px solid rgba(var(--ink-rgb),0.15)', borderRadius: 2, boxSizing: 'border-box' as const, color: 'var(--ink)', fontFamily: 'var(--font-sans)', background: '#FFFFFF' }

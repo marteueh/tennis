@@ -619,7 +619,7 @@ export default async function PartitaPage({
       <NewsletterBox titolo="Ti è piaciuta questa partita? Ogni mese ne riscopriamo una." fonte="scheda-partita" />
 
       {/* Commenti */}
-      <section style={{ maxWidth: 760, margin: '0 auto 48px' }}>
+      <section id="commenti" style={{ maxWidth: 760, margin: '0 auto 48px', scrollMarginTop: 80 }}>
         <p
           style={{
             fontFamily: "var(--font-sans)",

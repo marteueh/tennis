@@ -12,7 +12,7 @@
  *      conferme di iscrizione comprese.
  */
 import { randomBytes } from 'node:crypto'
-import { getDb } from '@/lib/supabase'
+import { getDb, pulisciCommentiNonConfermati } from '@/lib/supabase'
 import { PUBLIC_URL } from '@/lib/site'
 import { inviaEmail, brevoConfigurato, BrevoNonConfigurato } from '@/lib/brevo'
 import { generaContenuto, oggettoNumero, MESI, type Contenuto } from './contenuti'
@@ -301,5 +301,7 @@ export async function cicloGiornaliero(adesso = new Date()) {
   }
   esito.lotto = await inviaLotto(oggi)
   esito.nonConfermatiCancellati = await pulisciNonConfermati()
+  // i commenti mai confermati (e gli utenti nati solo per loro) non si tengono oltre 7 giorni
+  esito.commentiNonConfermati = await pulisciCommentiNonConfermati()
   return esito
 }

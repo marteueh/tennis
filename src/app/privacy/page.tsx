@@ -113,11 +113,14 @@ export default function PrivacyPage() {
 
       <h2 style={TITOLO}>Account e commenti</h2>
       <p style={TESTO}>
-        Per commentare le partite accedi con il tuo indirizzo email: ti mandiamo
-        un link di accesso (spedito tramite Brevo) valido 24 ore. Conserviamo
-        l&apos;indirizzo email, la data di registrazione e i commenti che scrivi.
-        I commenti sono pubblici e firmati come «Utente»: il tuo indirizzo email
-        non viene mai mostrato. Di ogni commento conserviamo anche un&apos;impronta
+        Per commentare una partita scrivi il commento e lasci il tuo indirizzo
+        email (e, se vuoi, il nome con cui firmare): ti mandiamo un link (spedito
+        tramite Brevo) valido 24 ore che conferma l&apos;indirizzo, ti fa entrare nel
+        sito e passa il commento alla redazione. I commenti mai confermati vengono
+        cancellati dopo 7 giorni, insieme all&apos;indirizzo se non lo usi per altro.
+        Conserviamo l&apos;indirizzo email, il nome scelto, la data di registrazione e
+        i commenti che scrivi. I commenti sono pubblici e firmati con il nome che
+        hai scelto, oppure «Utente»: il tuo indirizzo email non viene mai mostrato. Di ogni commento conserviamo anche un&apos;impronta
         cifrata dell&apos;indirizzo IP (non l&apos;IP in chiaro), usata solo per
         contrastare lo spam. La base giuridica è l&apos;erogazione del servizio che
         richiedi registrandoti.

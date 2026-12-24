@@ -110,7 +110,7 @@ export interface Comment {
   match_id: number
   user_id: number
   body: string
-  status: 'pending' | 'approved' | 'rejected' | 'flagged'
+  status: 'unconfirmed' | 'pending' | 'approved' | 'rejected' | 'flagged'
   parent_id: number | null
   created_at: string
   updated_at: string

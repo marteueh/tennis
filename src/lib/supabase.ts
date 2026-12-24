@@ -634,7 +634,7 @@ export async function createComment(params: {
   match_id: number
   user_id: number
   body: string
-  status: 'pending' | 'approved'
+  status: 'unconfirmed' | 'pending' | 'approved'
   ip_hash: string | null
   parent_id?: number | null
 }): Promise<number> {
@@ -646,6 +646,60 @@ export async function createComment(params: {
     RETURNING id
   `
   return rows[0].id
+}
+
+// ── Commenti di chi non ha ancora fatto l'accesso («scrivi prima, conferma dopo») ──
+
+/**
+ * Utente per email: se non esiste lo crea senza emailVerified (lo imposterà
+ * Auth.js quando aprirà il link). Il nome si scrive solo se manca, così un
+ * ospite non può rinominare un account esistente.
+ */
+export async function utentePerEmail(email: string, nome: string | null): Promise<{ id: number; role: UserRole }> {
+  const db = getDb()
+  const [u] = await db<{ id: number; role: UserRole }[]>`
+    INSERT INTO users (email, name) VALUES (${email}, ${nome})
+    ON CONFLICT (email) DO UPDATE SET name = COALESCE(users.name, EXCLUDED.name)
+    RETURNING id, role`
+  return u
+}
+
+/** Quanti commenti sono partiti da questa impronta IP negli ultimi minuti (antispam). */
+export async function commentiRecentiDaIp(ipHash: string, minuti: number): Promise<number> {
+  const db = getDb()
+  const [r] = await db<{ n: number }[]>`
+    SELECT count(*)::int AS n FROM comments
+    WHERE ip_hash = ${ipHash} AND created_at > NOW() - make_interval(mins => ${minuti})`
+  return r.n
+}
+
+export async function commentoDaConfermare(id: number): Promise<{ id: number; user_id: number; status: string; body: string; match_slug: string } | null> {
+  const db = getDb()
+  const [r] = await db`
+    SELECT c.id, c.user_id, c.status, c.body, m.slug AS match_slug
+    FROM comments c JOIN matches m ON m.id = c.match_id
+    WHERE c.id = ${id}`
+  return (r as { id: number; user_id: number; status: string; body: string; match_slug: string }) ?? null
+}
+
+export async function impostaStatoCommento(id: number, status: 'pending' | 'approved'): Promise<void> {
+  const db = getDb()
+  await db`UPDATE comments SET status = ${status}, updated_at = NOW() WHERE id = ${id} AND status = 'unconfirmed'`
+}
+
+/**
+ * Pulizia giornaliera: commenti mai confermati dopo 7 giorni, poi gli utenti
+ * creati solo per quei commenti (mai entrati, senza altri commenti).
+ */
+export async function pulisciCommentiNonConfermati(): Promise<{ commenti: number; utenti: number }> {
+  const db = getDb()
+  const c = await db`DELETE FROM comments WHERE status = 'unconfirmed' AND created_at < NOW() - INTERVAL '7 days'`
+  const u = await db`
+    DELETE FROM users u
+    WHERE u."emailVerified" IS NULL AND u.role = 'user' AND u.created_at < NOW() - INTERVAL '7 days'
+      AND NOT EXISTS (SELECT 1 FROM comments c WHERE c.user_id = u.id)
+      AND NOT EXISTS (SELECT 1 FROM sessions s WHERE s."userId" = u.id)`
+  return { commenti: c.count, utenti: u.count }
 }
 
 // ── Admin: comments moderation ────────────────────────────────────────
