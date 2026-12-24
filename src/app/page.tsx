@@ -7,7 +7,12 @@ import { SectionDivider } from '@/components/SectionDivider'
 import { NewsletterForm } from '@/components/NewsletterForm'
 import { HeroDuoCarousel } from '@/components/HeroDuoCarousel'
 import { getFeaturedMatches } from '@/lib/supabase'
+import { stagioneSlam, settimanaAssoluta, mescola, type Stagione } from '@/lib/stagione'
 import type { Match } from '@/lib/types'
+
+// la scelta delle partite segue la stagione degli Slam e cambia ogni settimana:
+// la pagina si rigenera ogni ora invece di restare quella del giorno del rilascio
+export const revalidate = 3600
 
 export const metadata: Metadata = {
   alternates: { canonical: '/' },
@@ -51,17 +56,32 @@ const MOCK_FEATURED: Match[] = [
   },
 ]
 
-async function getFeatured(): Promise<Match[]> {
+const conVideo = (m: Match) => Boolean(m.youtube_video_id || m.youtube_tommasi_id)
+
+/**
+ * Le dieci partite in evidenza: quelle dello Slam di stagione, mescolate con
+ * un seme settimanale (cambiano il lunedì), in testa una con il video. Se lo
+ * Slam ne ha meno di dieci si completa con le altre.
+ */
+async function getFeatured(stagione: Stagione): Promise<Match[]> {
   try {
-    const data = await getFeaturedMatches(10)
-    return data.length > 0 ? data : MOCK_FEATURED
+    const tutte = await getFeaturedMatches(200)
+    if (tutte.length === 0) return MOCK_FEATURED
+    const seme = settimanaAssoluta()
+    const delTorneo = stagione.torneo ? tutte.filter((m) => m.tournament?.name === stagione.torneo) : tutte
+    const altre = tutte.filter((m) => !delTorneo.includes(m))
+    const scelte = [...mescola(delTorneo, seme), ...mescola(altre, seme)].slice(0, 10)
+    const prima = scelte.findIndex(conVideo)
+    if (prima > 0) scelte.unshift(...scelte.splice(prima, 1))
+    return scelte
   } catch {
     return MOCK_FEATURED
   }
 }
 
 export default async function HomePage() {
-  const featured = await getFeatured()
+  const stagione = stagioneSlam()
+  const featured = await getFeatured(stagione)
 
   return (
     <>
@@ -217,7 +237,7 @@ export default async function HomePage() {
               }}
             >
               <span style={{ display: 'inline-block', width: 20, height: 1, background: 'var(--muted)', opacity: 0.4 }} />
-              Partite in evidenza
+              {stagione.occhiello}
             </p>
             <h2
               style={{
@@ -227,7 +247,7 @@ export default async function HomePage() {
                 lineHeight: 1.2,
               }}
             >
-              Le partite della settimana
+              {stagione.titolo}
             </h2>
           </div>
           <Link
