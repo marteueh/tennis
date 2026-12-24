@@ -8,6 +8,7 @@ import {
   impostaStatoCommento,
 } from '@/lib/supabase'
 import { TRUSTED_THRESHOLD } from '@/lib/commenti'
+import { avvisaCommentoDaModerare } from '@/lib/avviso-commenti'
 
 export const metadata = { title: 'Conferma del commento', robots: { index: false } }
 export const dynamic = 'force-dynamic'
@@ -31,6 +32,7 @@ export default async function ConfermaCommento({ searchParams }: { searchParams:
         user?.role === 'admin' || user?.role === 'trusted' ||
         (await getUserApprovedCommentsCount(userId)) >= TRUSTED_THRESHOLD
       await impostaStatoCommento(id, fidato ? 'approved' : 'pending')
+      if (!fidato) await avvisaCommentoDaModerare(id)
       redirect(`/partite/${commento.match_slug}?commento=${fidato ? 'pubblicato' : 'confermato'}#commenti`)
     }
     redirect(`/partite/${commento.match_slug}#commenti`)

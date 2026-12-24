@@ -16,6 +16,7 @@ import {
 } from '@/lib/supabase'
 
 import { TRUSTED_THRESHOLD } from '@/lib/commenti'
+import { avvisaCommentoDaModerare } from '@/lib/avviso-commenti'
 const RATE_LIMIT_SECONDS = 60    // tempo minimo tra commenti dello stesso utente
 const MAX_LENGTH = 2000          // caratteri massimi per commento
 const MIN_LENGTH = 3
@@ -88,13 +89,14 @@ export async function postComment(matchSlug: string, formData: FormData): Promis
 
   const ipHash = await getClientIpHash()
 
-  await createComment({
+  const id = await createComment({
     match_id: match.id,
     user_id: userId,
     body,
     status,
     ip_hash: ipHash,
   })
+  if (status === 'pending') await avvisaCommentoDaModerare(id)
 
   revalidatePath(`/partite/${matchSlug}`)
   return { success: true, status }
