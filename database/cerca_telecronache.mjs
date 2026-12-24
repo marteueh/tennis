@@ -224,7 +224,7 @@ for (const lista of perPartita.values()) {
   else {
     // stesso canale e stesso numero di parti; si sceglie il gruppo più completo
     const gruppi = new Map()
-    for (const a of lista) {
+    for (const a of lista.filter((x) => x.parte)) {
       const k = `${a.video.canale}|${a.parte.di ?? '?'}`
       if (!gruppi.has(k)) gruppi.set(k, new Map())
       if (!gruppi.get(k).has(a.parte.n)) gruppi.get(k).set(a.parte.n, a)
