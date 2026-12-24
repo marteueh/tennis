@@ -209,3 +209,34 @@ centra(d, 'Foto: Croes / Anefo · Zambrano · Antin · Phelps — Wikimedia Comm
 img = grana(img)
 salva(img, 'storia-presentazione.png')
 salva(img, 'storia-presentazione.jpg', quality=92)
+
+# ── Banner Instagram: tre post che formano una riga della griglia ───────────
+# Ogni post è 1080x1350 (4:5, il massimo consentito); nella griglia Instagram
+# ne mostra il centro in 3:4 (1012 px di larghezza): l'immagine intera è quindi
+# 3 x 1012 = 3036 px, e ogni post ne prende 34 px in più per lato.
+GW, GH, FIN, MARG = 3036, 1350, 1012, 34
+img = Image.new('RGB', (GW + 2 * MARG, GH), CARTA)
+d = ImageDraw.Draw(img)
+LB = (FIN + MARG) // 3           # tre ritratti per lato
+for i, (file, _) in enumerate(SINISTRA):
+    img.paste(ritratto(file, LB, GH), (i * LB, 0))
+for i, (file, _) in enumerate(DESTRA):
+    img.paste(ritratto(file, LB, GH), (GW + 2 * MARG - (3 - i) * LB, 0))
+for x in [LB, 2 * LB, GW + 2 * MARG - 2 * LB, GW + 2 * MARG - LB]:
+    d.line([(x, 0), (x, GH)], fill=CARTA, width=6)
+d.rectangle([3 * LB, 0, 3 * LB + 14, GH], fill=ACCENTO)
+d.rectangle([GW + 2 * MARG - 3 * LB - 14, 0, GW + 2 * MARG - 3 * LB, GH], fill=ACCENTO)
+cx = (GW + 2 * MARG) / 2
+fondo = marchio(d, cx, 300, 230)
+centra(d, "L'archivio del tennis", corsivo(58), cx, fondo + 50, INCHIOSTRO)
+centra(d, "degli anni d'oro", corsivo(58), cx, fondo + 124, INCHIOSTRO)
+centra(d, 'Da Borg a Sampras, da Cash a Edberg', serif(34), cx, fondo + 230, ORO)
+centra(d, 'SLAM  ·  STATISTICHE  ·  VIDEO', serif(30, True), cx, fondo + 300, ACCENTO, spaziatura=3)
+img = grana(img)
+for i, nome in enumerate(['sinistra', 'centro', 'destra']):
+    salva(img.crop((i * FIN, 0, i * FIN + FIN + 2 * MARG, GH)).convert('RGB'), f'banner-instagram-{i + 1}-{nome}.jpg', quality=92)
+# anteprima: come appare la prima riga della griglia (centri 3:4, 3 px di spazio)
+prev = Image.new('RGB', (3 * FIN + 6, GH), (255, 255, 255))
+for i in range(3):
+    prev.paste(img.crop((MARG + i * FIN, 0, MARG + (i + 1) * FIN, GH)), (i * (FIN + 3), 0))
+salva(prev.resize((prev.width // 3, prev.height // 3), Image.LANCZOS), 'anteprima-banner-instagram.jpg', quality=90)
