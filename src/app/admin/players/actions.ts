@@ -1,5 +1,7 @@
 'use server'
 
+import { richiediAdmin } from '@/lib/admin'
+
 import { revalidatePath } from 'next/cache'
 import { updatePlayerEditorial } from '@/lib/supabase'
 
@@ -9,6 +11,7 @@ function strOrNull(v: FormDataEntryValue | null): string | null {
 }
 
 export async function savePlayerEditorial(formData: FormData) {
+  await richiediAdmin()
   const id   = parseInt(formData.get('id') as string, 10)
   const slug = formData.get('slug') as string
   await updatePlayerEditorial({

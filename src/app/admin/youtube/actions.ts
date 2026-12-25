@@ -1,5 +1,7 @@
 'use server'
 
+import { richiediAdmin } from '@/lib/admin'
+
 import { revalidatePath } from 'next/cache'
 import { updateYoutubeData } from '@/lib/supabase'
 
@@ -16,6 +18,7 @@ function extractVideoId(input: string): string | null {
 }
 
 export async function saveYoutube(formData: FormData) {
+  await richiediAdmin()
   const id      = Number(formData.get('id'))
   const raw     = (formData.get('youtube_url') as string ?? '').trim()
   const channel = (formData.get('youtube_channel') as string ?? '').trim() || null
@@ -25,6 +28,7 @@ export async function saveYoutube(formData: FormData) {
 }
 
 export async function removeYoutube(formData: FormData) {
+  await richiediAdmin()
   const id = Number(formData.get('id'))
   await updateYoutubeData({ id, youtube_video_id: null, youtube_channel: null })
   revalidatePath('/admin/youtube')

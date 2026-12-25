@@ -1,5 +1,7 @@
 'use server'
 
+import { richiediAdmin } from '@/lib/admin'
+
 import { revalidatePath } from 'next/cache'
 import {
   createCulturalImpact,
@@ -34,6 +36,7 @@ function revalidateContext(kind: string, id: number) {
 }
 
 export async function saveCulturalImpact(formData: FormData) {
+  await richiediAdmin()
   const idRaw = strOrNull(formData.get('id'))
   const id    = idRaw ? parseInt(idRaw, 10) : null
 
@@ -63,6 +66,7 @@ export async function saveCulturalImpact(formData: FormData) {
 }
 
 export async function deleteCulturalImpactAction(formData: FormData) {
+  await richiediAdmin()
   const id = parseInt(formData.get('id') as string, 10)
   const contextKind = formData.get('context_kind') as string
   const contextId   = parseInt(formData.get('context_id') as string, 10)
@@ -134,6 +138,7 @@ function buildAdDescription({ title, brand, year }: { title: string; brand: stri
 }
 
 export async function addCommercialFromUrl(formData: FormData): Promise<{ ok: boolean; error?: string }> {
+  await richiediAdmin()
   const contextKind = formData.get('context_kind') as string
   const contextId   = parseInt(formData.get('context_id') as string, 10)
 

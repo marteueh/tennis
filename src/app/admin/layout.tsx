@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
 import type { ReactNode } from 'react'
+import { proteggiPaginaAdmin } from '@/lib/admin'
 
 export const metadata: Metadata = { title: 'Admin — Stopvolley' }
 
@@ -14,7 +15,9 @@ const NAV = [
   { href: '/admin/clerici',     label: 'Clerici' },
 ]
 
-export default function AdminLayout({ children }: { children: ReactNode }) {
+export default async function AdminLayout({ children }: { children: ReactNode }) {
+  // tutta l'area admin solo per gli amministratori
+  await proteggiPaginaAdmin()
   return (
     <div style={{ background: '#FAFAF8', minHeight: '100vh' }}>
       <nav

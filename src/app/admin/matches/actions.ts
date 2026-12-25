@@ -1,5 +1,7 @@
 'use server'
 
+import { richiediAdmin } from '@/lib/admin'
+
 import { revalidatePath } from 'next/cache'
 import { redirect } from 'next/navigation'
 import { updateMatchEditorial, updateMatchTelecronaca } from '@/lib/supabase'
@@ -27,6 +29,7 @@ function extractVideoId(input: string | null): string | null {
  * delle parti. Se una riga non è un link valido non si salva niente.
  */
 export async function saveTelecronaca(formData: FormData) {
+  await richiediAdmin()
   const id   = parseInt(formData.get('id') as string, 10)
   const slug = formData.get('slug') as string
   const righe = String(formData.get('video') ?? '').split(/\r?\n/).map((r) => r.trim()).filter(Boolean)
@@ -49,6 +52,7 @@ export async function saveTelecronaca(formData: FormData) {
 }
 
 export async function saveMatchEditorial(formData: FormData) {
+  await richiediAdmin()
   const id   = parseInt(formData.get('id') as string, 10)
   const slug = formData.get('slug') as string
   const videoInput = strOrNull(formData.get('youtube_url'))
