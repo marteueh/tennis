@@ -1,3 +1,4 @@
+import { proteggiPaginaAdmin } from '@/lib/admin'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { getMatchBySlug, getCulturalImpactsForMatch } from '@/lib/supabase'
@@ -14,6 +15,7 @@ interface Props {
 }
 
 export default async function AdminMatchEditPage({ params, searchParams }: Props) {
+  await proteggiPaginaAdmin()   // prima di leggere qualsiasi dato
   const { slug } = await params
   const { errore, salvato } = await searchParams
   const match = await getMatchBySlug(slug)

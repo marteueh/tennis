@@ -1,3 +1,4 @@
+import { proteggiPaginaAdmin } from '@/lib/admin'
 import Link from 'next/link'
 import { getAdminPlayers } from '@/lib/supabase'
 import type { Player } from '@/lib/types'
@@ -9,6 +10,7 @@ interface Props {
 }
 
 export default async function AdminPlayersListPage({ searchParams }: Props) {
+  await proteggiPaginaAdmin()   // prima di leggere qualsiasi dato
   const { q } = await searchParams
   let players: Player[] = []
   let error: string | null = null

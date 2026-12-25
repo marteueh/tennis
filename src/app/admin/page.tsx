@@ -1,9 +1,11 @@
+import { proteggiPaginaAdmin } from '@/lib/admin'
 import Link from 'next/link'
 import { getAdminCounts, type AdminCounts } from '@/lib/supabase'
 
 export const dynamic = 'force-dynamic'
 
 export default async function AdminDashboard() {
+  await proteggiPaginaAdmin()   // prima di leggere qualsiasi dato
   let counts: AdminCounts | null = null
   let error: string | null = null
   try {

@@ -1,3 +1,4 @@
+import { proteggiPaginaAdmin } from '@/lib/admin'
 import Link from 'next/link'
 import { getTournaments } from '@/lib/supabase'
 import { SURFACE_LABELS } from '@/lib/types'
@@ -5,6 +6,7 @@ import { SURFACE_LABELS } from '@/lib/types'
 export const dynamic = 'force-dynamic'
 
 export default async function AdminTournamentsListPage() {
+  await proteggiPaginaAdmin()   // prima di leggere qualsiasi dato
   const tournaments = await getTournaments().catch(() => [])
 
   return (

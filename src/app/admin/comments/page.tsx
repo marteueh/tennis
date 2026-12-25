@@ -1,3 +1,4 @@
+import { proteggiPaginaAdmin } from '@/lib/admin'
 import Link from 'next/link'
 import { auth } from '@/auth'
 import { redirect } from 'next/navigation'
@@ -26,6 +27,7 @@ interface Props {
 }
 
 export default async function AdminCommentsPage({ searchParams }: Props) {
+  await proteggiPaginaAdmin()   // prima di leggere qualsiasi dato
   const session = await auth()
   if (!session?.user?.id || session.user.role !== 'admin') {
     redirect('/auth/signin?callbackUrl=/admin/comments')

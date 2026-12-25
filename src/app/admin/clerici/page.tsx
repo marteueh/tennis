@@ -1,3 +1,4 @@
+import { proteggiPaginaAdmin } from '@/lib/admin'
 import type { Metadata } from 'next'
 import { getAdminClericiMatches, type AdminClericiRow } from '@/lib/supabase'
 import { saveClerici } from './actions'
@@ -28,6 +29,7 @@ const STATUS_CONFIG = {
 }
 
 export default async function AdminClericiPage() {
+  await proteggiPaginaAdmin()   // prima di leggere qualsiasi dato
   let matches: AdminClericiRow[] = []
   let error: string | null = null
 

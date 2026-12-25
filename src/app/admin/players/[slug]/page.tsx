@@ -1,3 +1,4 @@
+import { proteggiPaginaAdmin } from '@/lib/admin'
 import Link from 'next/link'
 import Image from 'next/image'
 import { notFound } from 'next/navigation'
@@ -14,6 +15,7 @@ interface Props {
 }
 
 export default async function AdminPlayerEditPage({ params }: Props) {
+  await proteggiPaginaAdmin()   // prima di leggere qualsiasi dato
   const { slug } = await params
   const player = await getPlayerBySlug(slug)
   if (!player) notFound()

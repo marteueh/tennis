@@ -1,3 +1,4 @@
+import { proteggiPaginaAdmin } from '@/lib/admin'
 import Link from 'next/link'
 import { getAdminMatches, type AdminMatchRow } from '@/lib/supabase'
 
@@ -18,6 +19,7 @@ interface Props {
 }
 
 export default async function AdminMatchesListPage({ searchParams }: Props) {
+  await proteggiPaginaAdmin()   // prima di leggere qualsiasi dato
   const { q, year, t, r, video, tele } = await searchParams
   const yearNum = year ? parseInt(year, 10) : undefined
   const qualcosa = !!(q || year || t || r || video || tele)

@@ -1,3 +1,4 @@
+import { proteggiPaginaAdmin } from '@/lib/admin'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { getAdminYoutubeMatches, type AdminYoutubeRow } from '@/lib/supabase'
@@ -23,6 +24,7 @@ interface Props {
 }
 
 export default async function AdminYoutubePage({ searchParams }: Props) {
+  await proteggiPaginaAdmin()   // prima di leggere qualsiasi dato
   const { tourn = '', con } = await searchParams
   const withVideo = con === '1'
 

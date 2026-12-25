@@ -1,3 +1,4 @@
+import { proteggiPaginaAdmin } from '@/lib/admin'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { getTournamentBySlug, getCulturalImpactsForTournament } from '@/lib/supabase'
@@ -12,6 +13,7 @@ interface Props {
 }
 
 export default async function AdminTournamentEditPage({ params }: Props) {
+  await proteggiPaginaAdmin()   // prima di leggere qualsiasi dato
   const { slug } = await params
   const tournament = await getTournamentBySlug(slug)
   if (!tournament) notFound()
