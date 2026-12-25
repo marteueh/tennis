@@ -66,7 +66,7 @@ function descrizionePartita(m: Match, winner: string, loser: string, tourn: stri
   const turno = ROUND_LABELS[m.round] ?? m.round
   const contenuti = [
     m.w_ace != null ? 'statistiche della partita' : 'risultato',
-    m.youtube_tommasi_id ? 'video con la telecronaca di Tommasi e Clerici' : m.youtube_video_id ? 'video' : '',
+    m.youtube_tommasi_id ? `video con la telecronaca di ${m.youtube_tommasi_voci ?? 'Tommasi e Clerici'}` : m.youtube_video_id ? 'video' : '',
     'schede dei due giocatori',
   ].filter(Boolean)
   const elenco = contenuti.length > 1 ? `${contenuti.slice(0, -1).join(', ')} e ${contenuti.at(-1)}` : contenuti[0]
@@ -406,6 +406,7 @@ export default async function PartitaPage({
                 tommasiVideoId={match.youtube_tommasi_id}
                 tommasiChannel={match.youtube_tommasi_channel}
                 tommasiParti={match.youtube_tommasi_parti}
+                tommasiVoci={match.youtube_tommasi_voci}
                 title={matchTitle}
                 tournament={tournLabel}
                 year={match.year}

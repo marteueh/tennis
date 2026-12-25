@@ -136,6 +136,7 @@ export async function getMatchesConTelecronaca(): Promise<Match[]> {
     LEFT JOIN players l ON l.id = m.loser_id
     LEFT JOIN tournaments t ON t.id = m.tournament_id
     WHERE m.youtube_tommasi_id IS NOT NULL
+      AND (m.youtube_tommasi_voci IS NULL OR m.youtube_tommasi_voci ~* '(tommasi|clerici)')
     ORDER BY m.year DESC, m.match_date DESC NULLS LAST
   `
   return rows as unknown as Match[]
@@ -455,18 +456,38 @@ export interface AdminMatchRow {
   loser_name: string
   match_date: string | null
   youtube_video_id: string | null
+  youtube_tommasi_id: string | null
+  youtube_tommasi_voci: string | null
   editorial_note_it: string | null
   featured: boolean
+  score: string | null
 }
 
-export async function getAdminMatches(params: { search?: string; year?: number; limit?: number } = {}): Promise<AdminMatchRow[]> {
+/**
+ * Ricerca nell'admin. «testo» può contenere cognomi (anche parziali, senza
+ * accenti) e un anno: «sampras agassi 1995» trova Sampras–Agassi del 1995.
+ */
+export async function getAdminMatches(params: {
+  search?: string; year?: number; tournament?: string; round?: string
+  video?: 'con' | 'senza'; telecronaca?: 'con' | 'senza'; limit?: number
+} = {}): Promise<AdminMatchRow[]> {
   const db = getDb()
-  const { search, year, limit = 200 } = params
-  const term = search ? `%${search.toLowerCase()}%` : null
+  const { search, tournament, round, video, telecronaca, limit = 300 } = params
+  let { year } = params
+  const parole: string[] = []
+  for (const p of (search ?? '').toLowerCase().split(/\s+/).filter(Boolean)) {
+    if (/^(19|20)\d\d$/.test(p) && !year) year = Number(p)
+    else parole.push(p)
+  }
+  // senza accenti da entrambe le parti (niente estensione unaccent sul server)
+  const DA = 'áàäâãåéèëêíìïîóòöôõøúùüûñçšžćčýłő', A = 'aaaaaaeeeeiiiiooooooouuuuncszccylo'
+  const senza = (t: string) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ø/g, 'o').replace(/ł/g, 'l')
+  const nomi = db`translate(LOWER(w.first_name || ' ' || w.last_name || ' ' || l.first_name || ' ' || l.last_name), ${DA}, ${A})`
+  const condNomi = parole.map((p) => db`AND ${nomi} LIKE ${'%' + senza(p) + '%'}`)
   const rows = await db`
     SELECT
-      m.id, m.slug, m.year, m.round, m.match_date,
-      m.youtube_video_id, m.editorial_note_it, m.featured,
+      m.id, m.slug, m.year, m.round, m.match_date, m.score,
+      m.youtube_video_id, m.youtube_tommasi_id, m.youtube_tommasi_voci, m.editorial_note_it, m.featured,
       t.name AS tournament_name,
       w.first_name || ' ' || w.last_name AS winner_name,
       l.first_name || ' ' || l.last_name AS loser_name
@@ -475,10 +496,14 @@ export async function getAdminMatches(params: { search?: string; year?: number; 
     JOIN players     l ON l.id = m.loser_id
     JOIN tournaments t ON t.id = m.tournament_id
     WHERE 1=1
-      ${term ? db`AND LOWER(w.first_name || ' ' || w.last_name || ' ' || l.first_name || ' ' || l.last_name) LIKE ${term}` : db``}
+      ${condNomi.reduce((a, c) => db`${a} ${c}`, db``)}
       ${year ? db`AND m.year = ${year}` : db``}
-    ORDER BY m.year DESC,
-      CASE m.round WHEN 'F' THEN 1 WHEN 'SF' THEN 2 WHEN 'QF' THEN 3 WHEN 'R16' THEN 4 ELSE 5 END
+      ${tournament ? db`AND t.slug = ${tournament}` : db``}
+      ${round ? db`AND m.round = ${round}` : db``}
+      ${video === 'con' ? db`AND m.youtube_video_id IS NOT NULL` : video === 'senza' ? db`AND m.youtube_video_id IS NULL` : db``}
+      ${telecronaca === 'con' ? db`AND m.youtube_tommasi_id IS NOT NULL` : telecronaca === 'senza' ? db`AND m.youtube_tommasi_id IS NULL` : db``}
+    ORDER BY m.year DESC, t.name,
+      CASE m.round WHEN 'F' THEN 1 WHEN 'SF' THEN 2 WHEN 'QF' THEN 3 WHEN 'R16' THEN 4 WHEN 'R32' THEN 5 WHEN 'R64' THEN 6 ELSE 7 END
     LIMIT ${limit}
   `
   return rows as unknown as AdminMatchRow[]
@@ -499,6 +524,27 @@ export async function updateMatchEditorial(params: {
       editorial_note_it = ${params.editorial_note_it},
       featured          = ${params.featured}
     WHERE id = ${params.id}
+  `
+}
+
+/** Telecronaca italiana inserita a mano: uno o più video (le parti, in ordine). */
+export async function updateMatchTelecronaca(params: {
+  id: number
+  parti: string[]              // id video YouTube, in ordine; vuoto = togli la telecronaca
+  channel: string | null
+  voci: string | null          // null = Tommasi e Clerici
+}): Promise<void> {
+  const db = getDb()
+  const { id, parti, channel, voci } = params
+  const json = parti.length > 1 ? parti.map((v, i) => ({ id: v, n: i + 1, di: parti.length })) : null
+  await db`
+    UPDATE matches SET
+      youtube_tommasi_id          = ${parti[0] ?? null},
+      youtube_tommasi_parti       = ${json ? db.json(json) : null},
+      youtube_tommasi_channel     = ${parti.length ? channel : null},
+      youtube_tommasi_voci        = ${parti.length ? voci : null},
+      youtube_tommasi_searched_at = NOW()
+    WHERE id = ${id}
   `
 }
 

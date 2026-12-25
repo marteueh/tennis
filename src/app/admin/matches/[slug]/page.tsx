@@ -3,17 +3,19 @@ import { notFound } from 'next/navigation'
 import { getMatchBySlug, getCulturalImpactsForMatch } from '@/lib/supabase'
 import type { CulturalImpact } from '@/lib/types'
 import { ROUND_LABELS } from '@/lib/types'
-import { saveMatchEditorial } from '../actions'
+import { saveMatchEditorial, saveTelecronaca } from '../actions'
 import { CulturalImpactsManager } from '../../_components/CulturalImpactsManager'
 
 export const dynamic = 'force-dynamic'
 
 interface Props {
   params: Promise<{ slug: string }>
+  searchParams: Promise<{ errore?: string; salvato?: string }>
 }
 
-export default async function AdminMatchEditPage({ params }: Props) {
+export default async function AdminMatchEditPage({ params, searchParams }: Props) {
   const { slug } = await params
+  const { errore, salvato } = await searchParams
   const match = await getMatchBySlug(slug)
   if (!match) notFound()
 
@@ -95,6 +97,55 @@ export default async function AdminMatchEditPage({ params }: Props) {
         </form>
       </Section>
 
+      <Section title="Telecronaca italiana (Tommasi, Clerici o altre voci)">
+        <div id="telecronaca" style={{ scrollMarginTop: 80 }} />
+        {errore && (
+          <p style={{ ...avviso, background: '#FEF2F2', color: '#991B1B' }}>
+            Non salvato: questa riga non è un link YouTube valido — «{errore}»
+          </p>
+        )}
+        {salvato === 'telecronaca' && <p style={{ ...avviso, background: 'rgba(34,197,94,0.1)', color: '#166534' }}>Telecronaca salvata.</p>}
+        {(() => {
+          const parti = match.youtube_tommasi_parti?.length
+            ? match.youtube_tommasi_parti.map((x) => x.id)
+            : match.youtube_tommasi_id ? [match.youtube_tommasi_id] : []
+          return (
+            <form action={saveTelecronaca} style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+              <input type="hidden" name="id" value={match.id} />
+              <input type="hidden" name="slug" value={match.slug} />
+              {parti.length > 0 && (
+                <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
+                  {parti.map((v, i) => (
+                    <a key={v} href={`https://www.youtube.com/watch?v=${v}`} target="_blank" style={{ fontSize: 11, color: 'var(--muted)', textDecoration: 'none' }}>
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img src={`https://i.ytimg.com/vi/${v}/mqdefault.jpg`} alt="" width={160} style={{ display: 'block', marginBottom: 2 }} />
+                      {parti.length > 1 ? `Parte ${i + 1}` : 'Video'} ↗
+                    </a>
+                  ))}
+                </div>
+              )}
+              <div>
+                <label style={labelStyle}>Link YouTube — uno per riga; se la partita è divisa in più video, in ordine (parte 1, 2, 3…)</label>
+                <textarea
+                  name="video" rows={4} defaultValue={parti.map((v) => `https://www.youtube.com/watch?v=${v}`).join('\n')}
+                  placeholder={'https://www.youtube.com/watch?v=...\nhttps://www.youtube.com/watch?v=...'}
+                  style={{ ...inputStyle, resize: 'vertical', fontFamily: 'monospace', fontSize: 12 }}
+                />
+              </div>
+              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 12 }}>
+                <Field label="Commentatori (vuoto = Rino Tommasi e Gianni Clerici)" name="voci" defaultValue={match.youtube_tommasi_voci ?? ''} placeholder="es. Rino Tommasi e Ubaldo Scanagatta" />
+                <Field label="Canale YouTube (opzionale)" name="canale" defaultValue={match.youtube_tommasi_channel ?? ''} placeholder="es. Pete Sampras Memories" />
+              </div>
+              <p style={{ fontSize: 11, color: 'var(--muted)', lineHeight: 1.5 }}>
+                Svuotando i link si toglie la telecronaca dalla scheda. Le telecronache con altre voci compaiono nella scheda
+                ma non nei blocchi «Tommasi e Clerici» della home e delle Voci narranti.
+              </p>
+              <button type="submit" style={primaryButton}>Salva telecronaca</button>
+            </form>
+          )
+        })()}
+      </Section>
+
       <Section title="Riquadri culturali (libri, film, pubblicità...)">
         <CulturalImpactsManager
           items={impacts}
@@ -120,6 +171,8 @@ function Section({ title, children }: { title: string; children: React.ReactNode
     </section>
   )
 }
+
+const avviso: React.CSSProperties = { fontSize: 13, padding: '10px 14px', borderRadius: 2, marginBottom: 12 }
 
 const labelStyle: React.CSSProperties = {
   display: 'block', fontSize: 9, fontWeight: 500, letterSpacing: '0.12em',

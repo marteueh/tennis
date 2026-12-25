@@ -8,13 +8,15 @@ interface MatchVideoProps {
   tommasiVideoId?: string | null
   tommasiChannel?: string | null
   tommasiParti?: { id: string; n: number; di: number | null }[] | null
+  /** chi commenta; null = Tommasi e Clerici */
+  tommasiVoci?: string | null
   title: string
   tournament?: string
   year?: number
 }
 
 export function MatchVideo({
-  videoId, tommasiVideoId, tommasiChannel, tommasiParti,
+  videoId, tommasiVideoId, tommasiChannel, tommasiParti, tommasiVoci,
   title, tournament = '', year = 0,
 }: MatchVideoProps) {
   // Se è disponibile la versione italiana, di default mostriamo quella (esperienza editoriale italiana)
@@ -74,7 +76,7 @@ export function MatchVideo({
               borderRadius: 2, cursor: 'pointer',
             }}
           >
-            Telecronaca Tommasi/Clerici
+            {tommasiVoci ? 'Telecronaca italiana' : 'Telecronaca Tommasi/Clerici'}
           </button>
         </div>
       )}
@@ -143,7 +145,7 @@ export function MatchVideo({
         fontSize: 11, color: 'rgba(var(--ink-rgb),0.35)', letterSpacing: '0.04em',
       }}>
         {version === 'tommasi' && tommasiVideoId
-          ? <>Telecronaca di Rino Tommasi e Gianni Clerici · canale {tommasiChannel ?? 'YouTube'} · embed in Privacy Enhanced Mode</>
+          ? <>Telecronaca di {tommasiVoci ?? 'Rino Tommasi e Gianni Clerici'} · canale {tommasiChannel ?? 'YouTube'} · embed in Privacy Enhanced Mode</>
           : <>Video: canale YouTube ufficiale · embedato tramite YouTube IFrame API (Privacy Enhanced Mode)</>}
       </p>
     </div>
