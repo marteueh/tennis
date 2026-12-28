@@ -7,12 +7,13 @@ import { MatchVideo } from '@/components/MatchVideo'
 import { ClericiVoice } from '@/components/ClericiVoice'
 import { CulturalImpactSection } from '@/components/CulturalImpactCard'
 import { StatsBlock } from '@/components/StatBar'
+import { ScoreCard } from '@/components/ScoreCard'
 import { SectionDivider } from '@/components/SectionDivider'
 import { Comments } from '@/components/Comments'
 import { TrackMatchView } from '@/components/ViewTrackers'
 import { auth } from '@/auth'
 import {
-  getMatchBySlug, getCulturalImpactsForMatch,
+  getMatchBySlug, getAltrePartite, getCulturalImpactsForMatch,
   getApprovedCommentsForMatch, getUserPendingCommentForMatch,
 } from '@/lib/supabase'
 import type { CulturalImpact, Comment } from '@/lib/types'
@@ -125,6 +126,11 @@ export default async function PartitaPage({
   let culturalItems: CulturalImpact[] = []
   try {
     culturalItems = await getCulturalImpactsForMatch(match.id)
+  } catch { /* DB non disponibile */ }
+
+  let altrePartite: Match[] = []
+  try {
+    altrePartite = await getAltrePartite(match)
   } catch { /* DB non disponibile */ }
 
   let comments: Comment[] = []
@@ -630,6 +636,23 @@ export default async function PartitaPage({
       </div>
 
       <SectionDivider />
+
+      {/* Altre partite: il secondo clic per chi arriva da Google o dai social su una scheda sola */}
+      {altrePartite.length > 0 && (
+        <section aria-labelledby="altre-partite" style={{ marginBottom: 48 }}>
+          <h2
+            id="altre-partite"
+            style={{ fontFamily: "var(--font-serif)", fontSize: 26, lineHeight: 1.2, color: 'var(--ink)', marginBottom: 20 }}
+          >
+            Altre partite
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3" style={{ gap: 16 }}>
+            {altrePartite.map((m) => (
+              <ScoreCard key={m.id} match={m} />
+            ))}
+          </div>
+        </section>
+      )}
 
       {/* Newsletter: chi arriva da Google su una partita è il lettore da trattenere */}
       <NewsletterBox titolo="Ti è piaciuta questa partita? Ogni mese ne riscopriamo una." fonte="scheda-partita" />

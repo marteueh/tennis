@@ -160,6 +160,70 @@ export async function getMatchBySlug(slug: string): Promise<Match | null> {
   return (rows[0] as unknown as Match) ?? null
 }
 
+/**
+ * Partite da proporre in fondo a una scheda, senza ripetizioni e in quest'ordine:
+ *  1. gli altri confronti tra gli stessi due giocatori (massimo 3)
+ *  2. le altre partite dei due nella stessa edizione del torneo (massimo 2)
+ *  3. le loro finali, semifinali e partite con video (anni più vicini)
+ *  4. le finali dello stesso torneo (anni più vicini)
+ *  5. le altre partite dei due
+ */
+export async function getAltrePartite(match: Match, limit = 6): Promise<Match[]> {
+  const db = getDb()
+  const due = [match.winner_id, match.loser_id].filter((x): x is number => x != null)
+  const rows = await db`
+    WITH candidate AS (
+      SELECT
+        m.id, m.year, m.round,
+        (m.youtube_video_id IS NOT NULL OR m.youtube_tommasi_id IS NOT NULL) AS video,
+        CASE
+          WHEN m.winner_id = ANY(${due}::int[]) AND m.loser_id = ANY(${due}::int[]) THEN 1
+          WHEN m.winner_id = ANY(${due}::int[]) OR m.loser_id = ANY(${due}::int[]) THEN
+            CASE
+              WHEN m.tournament_id = ${match.tournament_id} AND m.year = ${match.year} THEN 2
+              WHEN m.round IN ('F', 'SF') OR m.youtube_video_id IS NOT NULL OR m.youtube_tommasi_id IS NOT NULL THEN 3
+              ELSE 5
+            END
+          ELSE 4
+        END AS gruppo
+      FROM matches m
+      WHERE m.id <> ${match.id}
+        AND m.score NOT LIKE '%W/O%'
+        AND (
+          m.winner_id = ANY(${due}::int[])
+          OR m.loser_id = ANY(${due}::int[])
+          OR (m.tournament_id = ${match.tournament_id} AND m.round = 'F')
+        )
+    ), ordinate AS (
+      SELECT id, gruppo, ROW_NUMBER() OVER (
+        PARTITION BY gruppo
+        ORDER BY
+          video DESC,
+          CASE round WHEN 'F' THEN 0 WHEN 'SF' THEN 1 WHEN 'QF' THEN 2 WHEN 'R16' THEN 3 ELSE 4 END,
+          ABS(year - ${match.year}), id
+      ) AS posto
+      FROM candidate
+    ), scelte AS (
+      SELECT id, gruppo, posto FROM ordinate
+      WHERE NOT (gruppo = 1 AND posto > 3) AND NOT (gruppo = 2 AND posto > 2)
+      ORDER BY gruppo, posto
+      LIMIT ${limit}
+    )
+    SELECT
+      m.*,
+      row_to_json(w.*) AS winner,
+      row_to_json(l.*) AS loser,
+      row_to_json(t.*) AS tournament
+    FROM scelte s
+    JOIN matches m ON m.id = s.id
+    LEFT JOIN players w ON w.id = m.winner_id
+    LEFT JOIN players l ON l.id = m.loser_id
+    LEFT JOIN tournaments t ON t.id = m.tournament_id
+    ORDER BY s.gruppo, s.posto
+  `
+  return rows as unknown as Match[]
+}
+
 export async function getMatches(params: {
   year?: number
   tournamentSlug?: string
