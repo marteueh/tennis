@@ -159,10 +159,26 @@ export default function PrivacyPage() {
 
       <h2 style={TITOLO}>Registri del server</h2>
       <p style={TESTO}>
-        Come ogni sito, il server registra le richieste ricevute (indirizzo IP,
-        pagina, data e ora, browser) per motivi di sicurezza e per risolvere
-        malfunzionamenti. Questi registri non vengono usati per altri scopi e sono
-        conservati per il tempo strettamente necessario.
+        Come ogni sito, il server registra le richieste ricevute: indirizzo IP,
+        pagina richiesta, data e ora, pagina di provenienza, browser e sistema
+        operativo. Questi registri servono alla sicurezza e a risolvere i
+        malfunzionamenti. Li usiamo anche per contare le visite: quante persone
+        arrivano, da dove, quali pagine leggono, e per distinguerle dai programmi
+        automatici.
+      </p>
+      <p style={TESTO}>
+        Dopo circa una settimana le ultime cifre dell&apos;indirizzo IP vengono
+        sostituite da uno zero; dopo circa cinque settimane i registri vengono
+        cancellati. Tutto avviene in automatico. Il pannello di gestione del server
+        ne ricava anche statistiche mensili, che comprendono gli indirizzi IP dei
+        visitatori e restano sul server finché non le cancelliamo.
+      </p>
+      <p style={TESTO}>
+        Non usiamo questi dati per risalire all&apos;identità di chi visita il sito,
+        non li colleghiamo agli iscritti alla newsletter o agli account e non li
+        usiamo per fare pubblicità. La base giuridica è il nostro legittimo
+        interesse a tenere il sito sicuro e a capire se l&apos;archivio viene letto;
+        puoi opporti scrivendo all&apos;indirizzo indicato in questa pagina.
       </p>
 
       <h2 style={TITOLO}>Per quanto tempo</h2>
