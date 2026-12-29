@@ -301,14 +301,14 @@ Foto: Andre Agassi · Wikigo / Wikimedia Commons (CC BY 3.0).
 
 ### 2027-01-12 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=4x5&k=IL+NUMERO&n=n.234&h=contro+il+numero+4.+Ha+vinto+lui.&s=Alex+Kim+%E2%80%94+Australian+Open+2002%2C+secondo+turno&m=Un+laureato+di+Stanford%2C+numero+234+del+mondo%2C+elimina+Kafelnikov.&foto=%2Fplayers%2Fyevgeny-kafelnikov.jpg&cred=Yevgeny+Kafelnikov+%C2%B7+%D0%9C%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D0%B5%D1%80%D1%81%D1%82%D0%B2%D0%BE+%D1%81%D0%BF%D0%BE%D1%80%D1%82%D0%B0+%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B8+%D0%A2%D0%B0%D1%82%D0%B0%D1%80%D1%81%D1%82%D0%B0%D0%BD+%2F+Wikimedia+Commons+%28CC+BY+4.0%29` (4x5)
+**Card**: `/api/social?t=stat&f=4x5&k=IL+NUMERO&n=n.234&h=contro+il+numero+4.+Ha+vinto+lui.&s=Alex+Kim+%E2%80%94+Australian+Open+2002%2C+secondo+turno&m=Dal+tennis+universitario+di+Stanford%2C+numero+234+del+mondo%2C+elimina+Kafelnikov.&foto=%2Fplayers%2Fyevgeny-kafelnikov.jpg&cred=Yevgeny+Kafelnikov+%C2%B7+%D0%9C%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D0%B5%D1%80%D1%81%D1%82%D0%B2%D0%BE+%D1%81%D0%BF%D0%BE%D1%80%D1%82%D0%B0+%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B8+%D0%A2%D0%B0%D1%82%D0%B0%D1%80%D1%81%D1%82%D0%B0%D0%BD+%2F+Wikimedia+Commons+%28CC+BY+4.0%29` (4x5)
 
 ```
-Alex Kim veniva dalle qualificazioni e da una laurea in economia a Stanford. Numero 234 del mondo.
+Alex Kim veniva dalle qualificazioni e, prima ancora, dalla squadra universitaria di Stanford. Numero 234 del mondo.
 
 Kafelnikov era la testa di serie numero 4 e aveva vinto a Melbourne nel 1999. 6-3 7-5 6-3, in tre set.
 
-Con quella sconfitta, per la prima volta in 97 anni di torneo, nessuna delle prime cinque teste di serie arrivava al terzo turno.
+Quell'anno nessuna delle prime cinque teste di serie arrivò al terzo turno.
 
 💬 La sorpresa più grande che avete visto in uno Slam?
 Raccontatecelo qui sotto 👇
@@ -325,11 +325,11 @@ Foto: Yevgeny Kafelnikov · Министерство спорта Республ
 **Facebook** (link cliccabile):
 
 ```
-Alex Kim veniva dalle qualificazioni e da una laurea in economia a Stanford. Numero 234 del mondo.
+Alex Kim veniva dalle qualificazioni e, prima ancora, dalla squadra universitaria di Stanford. Numero 234 del mondo.
 
 Kafelnikov era la testa di serie numero 4 e aveva vinto a Melbourne nel 1999. 6-3 7-5 6-3, in tre set.
 
-Con quella sconfitta, per la prima volta in 97 anni di torneo, nessuna delle prime cinque teste di serie arrivava al terzo turno.
+Quell'anno nessuna delle prime cinque teste di serie arrivò al terzo turno.
 
 💬 La sorpresa più grande che avete visto in uno Slam?
 Raccontatecelo qui sotto 👇
@@ -604,7 +604,7 @@ Foto: Pete Sampras · James Phelps from USA / Wikimedia Commons (CC BY 2.0).
 **Card**: `/api/social?t=stat&f=4x5&k=IL+NUMERO&n=30&h=ace.+E+fuori+al+primo+turno.&s=Gustavo+Kuerten+%E2%80%94+Australian+Open+2000%2C+primo+turno&m=Tre+match+point%2C+30+ace.+Kuerten+perde+lo+stesso%2C+al+primo+turno.&foto=%2Ffoto-epoca%2Fgustavo-kuerten.jpg&cred=Gustavo+Kuerten+%C2%B7+Steff+%2F+Wikimedia+Commons+%28CC+BY+2.5%29` (4x5)
 
 ```
-Guga Kuerten, testa di serie numero 5. Primo turno contro Albert Portas, numero 90 del mondo.
+Guga Kuerten, testa di serie numero 5. Primo turno contro Albert Portas, numero 91 del mondo.
 
 Kuerten vince i primi due set. Al tie-break del quarto ha tre match point. Li perde tutti, e perde anche il quinto.
 
@@ -625,7 +625,7 @@ Foto: Gustavo Kuerten · Steff / Wikimedia Commons (CC BY 2.5).
 **Facebook** (link cliccabile):
 
 ```
-Guga Kuerten, testa di serie numero 5. Primo turno contro Albert Portas, numero 90 del mondo.
+Guga Kuerten, testa di serie numero 5. Primo turno contro Albert Portas, numero 91 del mondo.
 
 Kuerten vince i primi due set. Al tie-break del quarto ha tre match point. Li perde tutti, e perde anche il quinto.
 
@@ -952,7 +952,7 @@ Foto: Darren Cahill · Jay Clark / Wikimedia Commons (CC BY 2.0).
 **Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento+%C2%B7+2h54&m=Courier+vince+la+finale+e+si+tuffa+nel+fiume+Yarra.&winner=Jim+Courier&loser=Stefan+Edberg&score=6-3+3-6+6-4+6-2&tourn=Australian+Open&year=1992&round=finale&foto=%2Fplayers%2Fjim-courier.jpg&cred=Jim+Courier+%C2%B7+Wknight94+%2F+Wikimedia+Commons+%28CC+BY-SA+3.0%29` (4x5)
 
 ```
-Finale 1992. Jim Courier batte il campione uscente Stefan Edberg in quattro set, 6-3 3-6 6-4 6-2.
+Finale 1992. Jim Courier batte Stefan Edberg, numero 1 del mondo, in quattro set, 6-3 3-6 6-4 6-2.
 
 Poi esce dallo stadio e si tuffa nel fiume Yarra. Un mese dopo è numero 1 del mondo.
 
@@ -973,7 +973,7 @@ Foto: Jim Courier · Wknight94 / Wikimedia Commons (CC BY-SA 3.0).
 **Facebook** (link cliccabile):
 
 ```
-Finale 1992. Jim Courier batte il campione uscente Stefan Edberg in quattro set, 6-3 3-6 6-4 6-2.
+Finale 1992. Jim Courier batte Stefan Edberg, numero 1 del mondo, in quattro set, 6-3 3-6 6-4 6-2.
 
 Poi esce dallo stadio e si tuffa nel fiume Yarra. Un mese dopo è numero 1 del mondo.
 
@@ -1106,7 +1106,7 @@ Foto: Mats Wilander · Autore sconosciuto / Wikimedia Commons (Public domain).
 ```
 Terzo turno 1998, Àlex Corretja contro l'argentino Hernán Gumy.
 
-Il primo set dura poco, 6-1. Poi tre set e due tie-break, e un quinto che finisce 9-7.
+Il primo set dura poco, 6-1. Poi tre set tiratissimi, uno al tie-break, e un quinto che finisce 9-7.
 
 5 ore e 31 minuti: allora la partita più lunga nella storia del Roland Garros. Corretja arriverà fino alla finale.
 
@@ -1127,7 +1127,7 @@ Foto: Alex Corretja · Alvaro Gandara Astray / Wikimedia Commons (CC BY 2.0).
 ```
 Terzo turno 1998, Àlex Corretja contro l'argentino Hernán Gumy.
 
-Il primo set dura poco, 6-1. Poi tre set e due tie-break, e un quinto che finisce 9-7.
+Il primo set dura poco, 6-1. Poi tre set tiratissimi, uno al tie-break, e un quinto che finisce 9-7.
 
 5 ore e 31 minuti: allora la partita più lunga nella storia del Roland Garros. Corretja arriverà fino alla finale.
 
@@ -2545,12 +2545,12 @@ Foto: Mark Philippoussis · Hameltion / Wikimedia Commons (CC BY-SA 4.0).
 
 ### 2027-06-20 · domenica 11:00 · La partita
 
-**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=erba&m=Becker+difende+Wimbledon.+Lendl%2C+numero+1%2C+sull%27erba+non+vincer%C3%A0+mai.&winner=Boris+Becker&loser=Ivan+Lendl&score=6-4+6-3+7-5&tourn=Wimbledon&year=1986&round=finale&foto=%2Ffoto-epoca%2Fboris-becker.jpg&cred=Boris+Becker+%C2%B7+Mauritz+Antin+%2F+Wikimedia+Commons+%28CC+BY+4.0%29` (4x5)
+**Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=erba&m=Becker+difende+Wimbledon.+Lendl%2C+numero+1%2C+qui+non+vincer%C3%A0+mai.&winner=Boris+Becker&loser=Ivan+Lendl&score=6-4+6-3+7-5&tourn=Wimbledon&year=1986&round=finale&foto=%2Ffoto-epoca%2Fboris-becker.jpg&cred=Boris+Becker+%C2%B7+Mauritz+Antin+%2F+Wikimedia+Commons+%28CC+BY+4.0%29` (4x5)
 
 ```
 Un anno prima, a 17 anni, Becker aveva vinto Wimbledon da non testa di serie. Ora lo difende.
 
-In finale c'è Lendl, numero 1 del mondo, che sull'erba non ha mai vinto niente. 6-4 6-3 7-5.
+In finale c'è Lendl, numero 1 del mondo, che Wimbledon non l'ha mai vinto. 6-4 6-3 7-5.
 
 Lendl a Wimbledon arriverà in finale ancora una volta, nel 1987. Mai il titolo.
 
@@ -2571,7 +2571,7 @@ Foto: Boris Becker · Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 ```
 Un anno prima, a 17 anni, Becker aveva vinto Wimbledon da non testa di serie. Ora lo difende.
 
-In finale c'è Lendl, numero 1 del mondo, che sull'erba non ha mai vinto niente. 6-4 6-3 7-5.
+In finale c'è Lendl, numero 1 del mondo, che Wimbledon non l'ha mai vinto. 6-4 6-3 7-5.
 
 Lendl a Wimbledon arriverà in finale ancora una volta, nel 1987. Mai il titolo.
 
@@ -3497,12 +3497,12 @@ Foto: Ivan Lendl · Mauritz Antin / Wikimedia Commons (CC BY 4.0).
 
 ### 2027-08-24 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=4x5&k=IL+NUMERO&n=5h26&h=La+partita+pi%C3%B9+lunga+di+New+York&s=Stefan+Edberg+b.+Michael+Chang+%E2%80%94+US+Open+1992&m=Servizio+e+vol%C3%A9e+contro+chi+riprende+tutto%3A+5+ore+e+26+minuti%2C+in+due+giorni.&foto=%2Fplayers%2Fstefan-edberg.jpg&cred=Stefan+Edberg+%C2%B7+Robin+Fritzson+%2F+Wikimedia+Commons+%28CC+BY+3.0%29` (4x5)
+**Card**: `/api/social?t=stat&f=4x5&k=IL+NUMERO&n=5h26&h=La+partita+pi%C3%B9+lunga+di+New+York&s=Stefan+Edberg+b.+Michael+Chang+%E2%80%94+US+Open+1992&m=Servizio+e+vol%C3%A9e+contro+chi+riprende+tutto%3A+5+ore+e+26+minuti+di+semifinale.&foto=%2Fplayers%2Fstefan-edberg.jpg&cred=Stefan+Edberg+%C2%B7+Robin+Fritzson+%2F+Wikimedia+Commons+%28CC+BY+3.0%29` (4x5)
 
 ```
 Semifinale degli US Open 1992. Stefan Edberg contro Michael Chang, servizio e volée contro chi riprende tutto.
 
-5 ore e 26 minuti, 60 game, due giorni per la pioggia. Per 32 anni è la partita più lunga nella storia del torneo.
+5 ore e 26 minuti, 60 game. Per 32 anni è la partita più lunga nella storia del torneo.
 
 Il giorno dopo Edberg giocava la finale. E la vinceva.
 
@@ -3523,7 +3523,7 @@ Foto: Stefan Edberg · Robin Fritzson / Wikimedia Commons (CC BY 3.0).
 ```
 Semifinale degli US Open 1992. Stefan Edberg contro Michael Chang, servizio e volée contro chi riprende tutto.
 
-5 ore e 26 minuti, 60 game, due giorni per la pioggia. Per 32 anni è la partita più lunga nella storia del torneo.
+5 ore e 26 minuti, 60 game. Per 32 anni è la partita più lunga nella storia del torneo.
 
 Il giorno dopo Edberg giocava la finale. E la vinceva.
 
@@ -3597,14 +3597,14 @@ Foto: Andre Agassi · Héctor Maffuche / Wikimedia Commons (Public domain).
 
 ### 2027-08-31 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=4x5&k=IL+NUMERO&n=n.155&h=Korda%2C+ancora+al+primo+turno&s=Bernd+Karbacher+%E2%80%94+US+Open+1998%2C+primo+turno&m=Due+Slam+di+fila+fuori+al+primo+turno+con+un+qualificato%3A+Korda%2C+di+nuovo.&foto=%2Fplayers%2Fpetr-korda.jpg&cred=Petr+Korda+%C2%B7+Hameltion+%2F+Wikimedia+Commons+%28CC+BY-SA+4.0%29` (4x5)
+**Card**: `/api/social?t=stat&f=4x5&k=IL+NUMERO&n=n.155&h=Korda%2C+ancora+al+primo+turno&s=Bernd+Karbacher+%E2%80%94+US+Open+1998%2C+primo+turno&m=Prima+Parigi%2C+poi+New+York%3A+Korda+di+nuovo+fuori+al+primo+turno+con+un+qualificato.&foto=%2Fplayers%2Fpetr-korda.jpg&cred=Petr+Korda+%C2%B7+Hameltion+%2F+Wikimedia+Commons+%28CC+BY-SA+4.0%29` (4x5)
 
 ```
 Ricordate Zabaleta che a Parigi aveva eliminato Korda al primo turno? A New York succede di nuovo.
 
 Bernd Karbacher, tedesco, numero 155 del mondo, uscito dalle qualificazioni. Perde il primo set 2-6, poi 6-3 6-2 6-1.
 
-Korda era il campione degli Australian Open. Due Slam di fila fuori al primo turno con un qualificato.
+Korda era il campione degli Australian Open. Due volte in tre mesi fuori al primo turno con un qualificato. In mezzo, i quarti a Wimbledon.
 
 💬 Il campione più sfortunato di quegli anni?
 Scrivetelo nei commenti 👇
@@ -3625,7 +3625,7 @@ Ricordate Zabaleta che a Parigi aveva eliminato Korda al primo turno? A New York
 
 Bernd Karbacher, tedesco, numero 155 del mondo, uscito dalle qualificazioni. Perde il primo set 2-6, poi 6-3 6-2 6-1.
 
-Korda era il campione degli Australian Open. Due Slam di fila fuori al primo turno con un qualificato.
+Korda era il campione degli Australian Open. Due volte in tre mesi fuori al primo turno con un qualificato. In mezzo, i quarti a Wimbledon.
 
 💬 Il campione più sfortunato di quegli anni?
 Scrivetelo nei commenti 👇
@@ -3704,7 +3704,7 @@ Wayne Arthurs, mancino australiano, è uno dei servizi più difficili da leggere
 
 Primo turno contro Àlex Corretja, testa di serie numero 13. Due set avanti, due set pari, poi il tie-break del quinto: 8-6 per Arthurs.
 
-Nel nostro archivio nessuna partita degli US Open conta più ace dei suoi 38.
+Nel nostro archivio solo una partita degli US Open conta più ace dei suoi 38: i 49 di Krajicek, nello stesso torneo.
 
 💬 Il tie-break al quinto set: emozione o lotteria?
 Raccontatecelo qui sotto 👇
@@ -3725,7 +3725,7 @@ Wayne Arthurs, mancino australiano, è uno dei servizi più difficili da leggere
 
 Primo turno contro Àlex Corretja, testa di serie numero 13. Due set avanti, due set pari, poi il tie-break del quinto: 8-6 per Arthurs.
 
-Nel nostro archivio nessuna partita degli US Open conta più ace dei suoi 38.
+Nel nostro archivio solo una partita degli US Open conta più ace dei suoi 38: i 49 di Krajicek, nello stesso torneo.
 
 💬 Il tie-break al quinto set: emozione o lotteria?
 Raccontatecelo qui sotto 👇
@@ -3952,7 +3952,7 @@ Pete Sampras ha 19 anni e 28 giorni. In finale batte Andre Agassi 6-4 6-3 6-2.
 
 Il più giovane vincitore nella storia degli US Open.
 
-È la prima finale Slam tra i due. Nei dieci anni dopo ne giocheranno altre quattro.
+È la prima finale Slam tra i due. Nei dodici anni dopo ne giocheranno altre quattro.
 
 💬 Chi l'aveva capito, nel 1990, che Sampras sarebbe diventato Sampras?
 La vostra risposta nei commenti 👇
@@ -3973,7 +3973,7 @@ Pete Sampras ha 19 anni e 28 giorni. In finale batte Andre Agassi 6-4 6-3 6-2.
 
 Il più giovane vincitore nella storia degli US Open.
 
-È la prima finale Slam tra i due. Nei dieci anni dopo ne giocheranno altre quattro.
+È la prima finale Slam tra i due. Nei dodici anni dopo ne giocheranno altre quattro.
 
 💬 Chi l'aveva capito, nel 1990, che Sampras sarebbe diventato Sampras?
 La vostra risposta nei commenti 👇
@@ -4048,7 +4048,7 @@ Foto: John McEnroe · Rob Croes for Anefo / Wikimedia Commons (CC0).
 **Card**: `/api/social?t=match&f=4x5&k=LA+PARTITA&s=cemento+%C2%B7+2h25&m=Serve+e+vol%C3%A9e+e+sorriso%3A+il+primo+Slam+di+Pat+Rafter.&winner=Patrick+Rafter&loser=Greg+Rusedski&score=6-3+6-2+4-6+7-5&tourn=US+Open&year=1997&round=finale&foto=%2Fplayers%2Fpatrick-rafter.png&cred=Patrick+Rafter+%C2%B7+Tourism+Victoria+from+Australia+%2F+Wikimedia+Commons+%28CC+BY+2.0%29` (4x5)
 
 ```
-Pat Rafter, australiano, serve e volée e sorriso. Greg Rusedski, il primo britannico in una finale Slam dal 1938.
+Pat Rafter, australiano, serve e volée e sorriso. Greg Rusedski, il primo britannico in una finale Slam da vent'anni.
 
 Rafter vince 6-3 6-2 4-6 7-5. Il suo primo Slam.
 
@@ -4069,7 +4069,7 @@ Foto: Patrick Rafter · Tourism Victoria from Australia / Wikimedia Commons (CC 
 **Facebook** (link cliccabile):
 
 ```
-Pat Rafter, australiano, serve e volée e sorriso. Greg Rusedski, il primo britannico in una finale Slam dal 1938.
+Pat Rafter, australiano, serve e volée e sorriso. Greg Rusedski, il primo britannico in una finale Slam da vent'anni.
 
 Rafter vince 6-3 6-2 4-6 7-5. Il suo primo Slam.
 
@@ -4104,7 +4104,7 @@ Justin Gimelstob, americano, contro il belga Christophe Rochus.
 
 Perde il primo set, poi vince i tre successivi. Gli ace sono 35, più di otto a set.
 
-Nell'archivio degli US Open solo una partita ne conta di più.
+Nel nostro archivio solo tre partite degli US Open ne contano di più.
 
 💬 Altezza e servizio: conta tutto o conta poco?
 Raccontatecelo qui sotto 👇
@@ -4125,7 +4125,7 @@ Justin Gimelstob, americano, contro il belga Christophe Rochus.
 
 Perde il primo set, poi vince i tre successivi. Gli ace sono 35, più di otto a set.
 
-Nell'archivio degli US Open solo una partita ne conta di più.
+Nel nostro archivio solo tre partite degli US Open ne contano di più.
 
 💬 Altezza e servizio: conta tutto o conta poco?
 Raccontatecelo qui sotto 👇

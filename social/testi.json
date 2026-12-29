@@ -16,15 +16,15 @@
   "messaggio": "5 ore e 11 minuti: Camporese porta Becker fino al 14-12 del quinto set."
  },
  "match:jim-courier-vs-stefan-edberg-australian-open-1992-f": {
-  "testo": "Finale 1992. Jim Courier batte il campione uscente Stefan Edberg in quattro set, 6-3 3-6 6-4 6-2.\n\nPoi esce dallo stadio e si tuffa nel fiume Yarra. Un mese dopo è numero 1 del mondo.\n\nIl tennis da fondo campo, potente e martellante, si prende il cemento: è l'inizio di un'altra epoca.",
+  "testo": "Finale 1992. Jim Courier batte Stefan Edberg, numero 1 del mondo, in quattro set, 6-3 3-6 6-4 6-2.\n\nPoi esce dallo stadio e si tuffa nel fiume Yarra. Un mese dopo è numero 1 del mondo.\n\nIl tennis da fondo campo, potente e martellante, si prende il cemento: è l'inizio di un'altra epoca.",
   "domanda": "Il tuffo nello Yarra: ve lo ricordavate?",
   "messaggio": "Courier vince la finale e si tuffa nel fiume Yarra."
  },
  "stat:upset:alex-kim-vs-yevgeny-kafelnikov-australian-open-2002-r64": {
   "titolo": "contro il numero 4. Ha vinto lui.",
-  "testo": "Alex Kim veniva dalle qualificazioni e da una laurea in economia a Stanford. Numero 234 del mondo.\n\nKafelnikov era la testa di serie numero 4 e aveva vinto a Melbourne nel 1999. 6-3 7-5 6-3, in tre set.\n\nCon quella sconfitta, per la prima volta in 97 anni di torneo, nessuna delle prime cinque teste di serie arrivava al terzo turno.",
+  "testo": "Alex Kim veniva dalle qualificazioni e, prima ancora, dalla squadra universitaria di Stanford. Numero 234 del mondo.\n\nKafelnikov era la testa di serie numero 4 e aveva vinto a Melbourne nel 1999. 6-3 7-5 6-3, in tre set.\n\nQuell'anno nessuna delle prime cinque teste di serie arrivò al terzo turno.",
   "domanda": "La sorpresa più grande che avete visto in uno Slam?",
-  "messaggio": "Un laureato di Stanford, numero 234 del mondo, elimina Kafelnikov."
+  "messaggio": "Dal tennis universitario di Stanford, numero 234 del mondo, elimina Kafelnikov."
  },
  "match:andre-agassi-vs-pete-sampras-australian-open-1995-f": {
   "testo": "Prima volta di Agassi agli Australian Open. Testa rasata, bandana in fronte, e la vittoria alla prima partecipazione.\n\nIn finale c'è Sampras, il numero 1. Agassi perde il primo set e poi non lo lascia più respirare: 4-6 6-1 7-6 6-4.\n\nLa loro seconda finale Slam, dopo quella degli US Open 1990. Con questa, uno a uno.",
@@ -57,7 +57,7 @@
  },
  "stat:ace_sconfitto:albert-portas-vs-gustavo-kuerten-australian-open-2000-r128": {
   "titolo": "ace. E fuori al primo turno.",
-  "testo": "Guga Kuerten, testa di serie numero 5. Primo turno contro Albert Portas, numero 90 del mondo.\n\nKuerten vince i primi due set. Al tie-break del quarto ha tre match point. Li perde tutti, e perde anche il quinto.\n\n30 ace, nel tabellino. Non sono serviti.",
+  "testo": "Guga Kuerten, testa di serie numero 5. Primo turno contro Albert Portas, numero 91 del mondo.\n\nKuerten vince i primi due set. Al tie-break del quarto ha tre match point. Li perde tutti, e perde anche il quinto.\n\n30 ace, nel tabellino. Non sono serviti.",
   "domanda": "Guga sul cemento: lo avete mai visto dal vivo?",
   "messaggio": "Tre match point, 30 ace. Kuerten perde lo stesso, al primo turno."
  },
@@ -121,7 +121,7 @@
  },
  "stat:durata:alex-corretja-vs-hernan-gumy-roland-garros-1998-r32": {
   "titolo": "Il match più lungo di Parigi",
-  "testo": "Terzo turno 1998, Àlex Corretja contro l'argentino Hernán Gumy.\n\nIl primo set dura poco, 6-1. Poi tre set e due tie-break, e un quinto che finisce 9-7.\n\n5 ore e 31 minuti: allora la partita più lunga nella storia del Roland Garros. Corretja arriverà fino alla finale.",
+  "testo": "Terzo turno 1998, Àlex Corretja contro l'argentino Hernán Gumy.\n\nIl primo set dura poco, 6-1. Poi tre set tiratissimi, uno al tie-break, e un quinto che finisce 9-7.\n\n5 ore e 31 minuti: allora la partita più lunga nella storia del Roland Garros. Corretja arriverà fino alla finale.",
   "domanda": "Cinque ore e mezza davanti alla TV: vi è mai successo?",
   "messaggio": "5 ore e 31 minuti: allora la partita più lunga nella storia del Roland Garros."
  },
@@ -277,9 +277,9 @@
   "messaggio": "20-18 al quinto: 38 game, allora il set decisivo più lungo di Wimbledon."
  },
  "match:boris-becker-vs-ivan-lendl-wimbledon-1986-f": {
-  "testo": "Un anno prima, a 17 anni, Becker aveva vinto Wimbledon da non testa di serie. Ora lo difende.\n\nIn finale c'è Lendl, numero 1 del mondo, che sull'erba non ha mai vinto niente. 6-4 6-3 7-5.\n\nLendl a Wimbledon arriverà in finale ancora una volta, nel 1987. Mai il titolo.",
+  "testo": "Un anno prima, a 17 anni, Becker aveva vinto Wimbledon da non testa di serie. Ora lo difende.\n\nIn finale c'è Lendl, numero 1 del mondo, che Wimbledon non l'ha mai vinto. 6-4 6-3 7-5.\n\nLendl a Wimbledon arriverà in finale ancora una volta, nel 1987. Mai il titolo.",
   "domanda": "Lendl senza Wimbledon: il più grande «quasi» della storia?",
-  "messaggio": "Becker difende Wimbledon. Lendl, numero 1, sull'erba non vincerà mai."
+  "messaggio": "Becker difende Wimbledon. Lendl, numero 1, qui non vincerà mai."
  },
  "stat:upset:pat-cash-vs-mats-wilander-wimbledon-1986-r16": {
   "titolo": "Tre settimane dopo l'appendicite",
@@ -379,9 +379,9 @@
  },
  "stat:durata:stefan-edberg-vs-michael-chang-us-open-1992-sf": {
   "titolo": "La partita più lunga di New York",
-  "testo": "Semifinale degli US Open 1992. Stefan Edberg contro Michael Chang, servizio e volée contro chi riprende tutto.\n\n5 ore e 26 minuti, 60 game, due giorni per la pioggia. Per 32 anni è la partita più lunga nella storia del torneo.\n\nIl giorno dopo Edberg giocava la finale. E la vinceva.",
+  "testo": "Semifinale degli US Open 1992. Stefan Edberg contro Michael Chang, servizio e volée contro chi riprende tutto.\n\n5 ore e 26 minuti, 60 game. Per 32 anni è la partita più lunga nella storia del torneo.\n\nIl giorno dopo Edberg giocava la finale. E la vinceva.",
   "domanda": "Edberg e Chang: due stili opposti. Voi da che parte stavate?",
-  "messaggio": "Servizio e volée contro chi riprende tutto: 5 ore e 26 minuti, in due giorni."
+  "messaggio": "Servizio e volée contro chi riprende tutto: 5 ore e 26 minuti di semifinale."
  },
  "match:andre-agassi-vs-michael-stich-us-open-1994-f": {
   "testo": "Andre Agassi agli US Open 1994 non è testa di serie. È numero 20 del mondo, reduce da un'operazione al polso.\n\nIn finale batte Michael Stich: 6-1 7-6 7-5.\n\nIl primo giocatore senza testa di serie a vincere gli US Open in era Open.",
@@ -390,9 +390,9 @@
  },
  "stat:upset:bernd-karbacher-vs-petr-korda-us-open-1998-r128": {
   "titolo": "Korda, ancora al primo turno",
-  "testo": "Ricordate Zabaleta che a Parigi aveva eliminato Korda al primo turno? A New York succede di nuovo.\n\nBernd Karbacher, tedesco, numero 155 del mondo, uscito dalle qualificazioni. Perde il primo set 2-6, poi 6-3 6-2 6-1.\n\nKorda era il campione degli Australian Open. Due Slam di fila fuori al primo turno con un qualificato.",
+  "testo": "Ricordate Zabaleta che a Parigi aveva eliminato Korda al primo turno? A New York succede di nuovo.\n\nBernd Karbacher, tedesco, numero 155 del mondo, uscito dalle qualificazioni. Perde il primo set 2-6, poi 6-3 6-2 6-1.\n\nKorda era il campione degli Australian Open. Due volte in tre mesi fuori al primo turno con un qualificato. In mezzo, i quarti a Wimbledon.",
   "domanda": "Il campione più sfortunato di quegli anni?",
-  "messaggio": "Due Slam di fila fuori al primo turno con un qualificato: Korda, di nuovo."
+  "messaggio": "Prima Parigi, poi New York: Korda di nuovo fuori al primo turno con un qualificato."
  },
  "match:lleyton-hewitt-vs-pete-sampras-us-open-2001-f": {
   "testo": "Per arrivare in finale Sampras ha battuto Rafter, Agassi in una notte di quattro tie-break, e Safin.\n\nIn finale c'è Lleyton Hewitt, 20 anni. 7-6 6-1 6-1, un'ora e 54 minuti.\n\nIl primo Slam di Hewitt. Sampras si prenderà la rivincita un anno dopo, sullo stesso campo, con l'ultimo titolo della carriera.",
@@ -400,7 +400,7 @@
  },
  "stat:ace:wayne-arthurs-vs-alex-corretja-us-open-1999-r128": {
   "titolo": "ace. Tie-break al quinto.",
-  "testo": "Wayne Arthurs, mancino australiano, è uno dei servizi più difficili da leggere del circuito.\n\nPrimo turno contro Àlex Corretja, testa di serie numero 13. Due set avanti, due set pari, poi il tie-break del quinto: 8-6 per Arthurs.\n\nNel nostro archivio nessuna partita degli US Open conta più ace dei suoi 38.",
+  "testo": "Wayne Arthurs, mancino australiano, è uno dei servizi più difficili da leggere del circuito.\n\nPrimo turno contro Àlex Corretja, testa di serie numero 13. Due set avanti, due set pari, poi il tie-break del quinto: 8-6 per Arthurs.\n\nNel nostro archivio solo una partita degli US Open conta più ace dei suoi 38: i 49 di Krajicek, nello stesso torneo.",
   "domanda": "Il tie-break al quinto set: emozione o lotteria?",
   "messaggio": "38 ace e un tie-break al quinto: Arthurs elimina Corretja."
  },
@@ -426,7 +426,7 @@
   "messaggio": "5 ore e un minuto: l'ultima sfida Slam tra Lendl e Becker."
  },
  "match:pete-sampras-vs-andre-agassi-us-open-1990-f": {
-  "testo": "Pete Sampras ha 19 anni e 28 giorni. In finale batte Andre Agassi 6-4 6-3 6-2.\n\nIl più giovane vincitore nella storia degli US Open.\n\nÈ la prima finale Slam tra i due. Nei dieci anni dopo ne giocheranno altre quattro.",
+  "testo": "Pete Sampras ha 19 anni e 28 giorni. In finale batte Andre Agassi 6-4 6-3 6-2.\n\nIl più giovane vincitore nella storia degli US Open.\n\nÈ la prima finale Slam tra i due. Nei dodici anni dopo ne giocheranno altre quattro.",
   "domanda": "Chi l'aveva capito, nel 1990, che Sampras sarebbe diventato Sampras?",
   "messaggio": "19 anni e 28 giorni: il più giovane vincitore nella storia degli US Open."
  },
@@ -437,13 +437,13 @@
   "messaggio": "Con le scarpe vecchie e consumate, un qualificato batte McEnroe a New York."
  },
  "match:patrick-rafter-vs-greg-rusedski-us-open-1997-f": {
-  "testo": "Pat Rafter, australiano, serve e volée e sorriso. Greg Rusedski, il primo britannico in una finale Slam dal 1938.\n\nRafter vince 6-3 6-2 4-6 7-5. Il suo primo Slam.\n\nL'anno dopo lo vincerà ancora, contro Philippoussis.",
+  "testo": "Pat Rafter, australiano, serve e volée e sorriso. Greg Rusedski, il primo britannico in una finale Slam da vent'anni.\n\nRafter vince 6-3 6-2 4-6 7-5. Il suo primo Slam.\n\nL'anno dopo lo vincerà ancora, contro Philippoussis.",
   "domanda": "Rafter: il giocatore più simpatico del circuito?",
   "messaggio": "Serve e volée e sorriso: il primo Slam di Pat Rafter."
  },
  "stat:ace:justin-gimelstob-vs-christophe-rochus-us-open-2000-r128": {
   "titolo": "ace. Più di otto a set.",
-  "testo": "Justin Gimelstob, americano, contro il belga Christophe Rochus.\n\nPerde il primo set, poi vince i tre successivi. Gli ace sono 35, più di otto a set.\n\nNell'archivio degli US Open solo una partita ne conta di più.",
+  "testo": "Justin Gimelstob, americano, contro il belga Christophe Rochus.\n\nPerde il primo set, poi vince i tre successivi. Gli ace sono 35, più di otto a set.\n\nNel nostro archivio solo tre partite degli US Open ne contano di più.",
   "domanda": "Altezza e servizio: conta tutto o conta poco?",
   "messaggio": "35 ace, più di otto a set."
  },
