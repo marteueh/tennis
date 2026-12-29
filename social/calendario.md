@@ -1,6 +1,6 @@
 ﻿# Calendario social — Stopvolley
 
-Generato il 2026-12-24 da `database/genera_calendario_social.mjs`.
+Generato il 2026-12-29 da `database/genera_calendario_social.mjs`.
 Ogni didascalia usa solo dati presenti in archivio. Dove serve una rifinitura umana è segnalato.
 
 ## Settimana 1 — dal 2026-12-21 · Australian Open
@@ -108,7 +108,7 @@ Il bolognese Omar Camporese, 22 anni, contro Boris Becker. Terzo turno, Melbourn
 
 Due tie-break a Becker, poi Camporese gli lascia zero game nel terzo set e vince anche il quarto. Al quinto non c'è tie-break: si va avanti fino al 14-12.
 
-5 ore e 11 minuti, record del torneo per più di vent'anni. Nove giorni dopo Becker vinceva il titolo e diventava numero 1 del mondo per la prima volta.
+5 ore e 11 minuti, record del torneo per diciott'anni, fino a Nadal–Verdasco del 2009. Nove giorni dopo Becker vinceva il titolo e diventava numero 1 del mondo per la prima volta.
 
 💬 Vi ricordate Camporese? Che giocatore era?
 Raccontatecelo qui sotto 👇
@@ -129,7 +129,7 @@ Il bolognese Omar Camporese, 22 anni, contro Boris Becker. Terzo turno, Melbourn
 
 Due tie-break a Becker, poi Camporese gli lascia zero game nel terzo set e vince anche il quarto. Al quinto non c'è tie-break: si va avanti fino al 14-12.
 
-5 ore e 11 minuti, record del torneo per più di vent'anni. Nove giorni dopo Becker vinceva il titolo e diventava numero 1 del mondo per la prima volta.
+5 ore e 11 minuti, record del torneo per diciott'anni, fino a Nadal–Verdasco del 2009. Nove giorni dopo Becker vinceva il titolo e diventava numero 1 del mondo per la prima volta.
 
 💬 Vi ricordate Camporese? Che giocatore era?
 Raccontatecelo qui sotto 👇
