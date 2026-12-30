@@ -2,6 +2,8 @@ import { ImageResponse } from '@vercel/og'
 import type { NextRequest } from 'next/server'
 import { readFile } from 'node:fs/promises'
 import path from 'node:path'
+import jpeg from 'jpeg-js'
+import { PNG } from 'pngjs'
 import { ANTEPRIMA, RIQUADRO_FOTO, leggiFoto } from '@/lib/anteprima'
 
 /**
@@ -39,30 +41,10 @@ async function caricaFont(nome: string): Promise<ArrayBuffer | null> {
   }
 }
 
-/**
- * Foto già ritagliata alla misura esatta: sharp riduce molto meglio del
- * motore che compone l'immagine. Il taglio tiene la parte alta, dove sta il volto.
- */
 async function preparaFoto(percorso: string): Promise<string | null> {
   const dati = await leggiFoto(percorso)
   if (!dati) return null
-  try {
-    const { default: sharp } = await import('sharp')
-    const { w, h } = RIQUADRO_FOTO
-    const { width = 0, height = 0 } = await sharp(dati).metadata()
-    const scala = Math.max(w / width, h / height)
-    const L = Math.max(w, Math.round(width * scala))
-    const H = Math.max(h, Math.round(height * scala))
-    const pronta = await sharp(dati)
-      .resize(L, H, { fit: 'fill', kernel: 'lanczos3' })
-      .extract({ left: Math.round((L - w) / 2), top: Math.round((H - h) * 0.15), width: w, height: h })
-      .flatten({ background: PAPER })
-      .jpeg({ quality: 95, chromaSubsampling: '4:4:4' })
-      .toBuffer()
-    return `data:image/jpeg;base64,${pronta.toString('base64')}`
-  } catch {
-    return null
-  }
+  return `data:image/${percorso.endsWith('.png') ? 'png' : 'jpeg'};base64,${dati.toString('base64')}`
 }
 
 /** Corpo più grande che fa stare il testo su una riga (Bebas: circa 0,41 em a lettera). */
@@ -150,7 +132,7 @@ export async function GET(req: NextRequest) {
         {foto && (
           <div style={{ display: 'flex', width: RIQUADRO_FOTO.w, height: RIQUADRO_FOTO.h, position: 'relative' }}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={foto} width={RIQUADRO_FOTO.w} height={RIQUADRO_FOTO.h} alt="" />
+            <img src={foto} width={RIQUADRO_FOTO.w} height={RIQUADRO_FOTO.h} style={{ objectFit: 'cover', objectPosition: 'center 15%' }} alt="" />
             <div style={{ position: 'absolute', left: 0, right: 0, bottom: 0, display: 'flex', padding: '36px 16px 10px', backgroundImage: 'linear-gradient(to bottom, rgba(0,0,0,0), rgba(0,0,0,0.7))' }}>
               <span style={{ fontSize: 15, lineHeight: 1.3, color: 'rgba(255,255,255,0.92)', fontFamily: serif }}>{`Foto: ${cred}`}</span>
             </div>
@@ -162,16 +144,16 @@ export async function GET(req: NextRequest) {
     { ...ANTEPRIMA, fonts },
   )
 
+  // jpeg-js e pngjs sono solo JavaScript: sharp sul server non si carica.
+  // jpeg-js non riduce il colore, quindi i bordi delle scritte rosse restano netti.
+  const originale = Buffer.from(await png.arrayBuffer())
+  const memoria = 'public, immutable, no-transform, max-age=31536000'
   try {
-    const { default: sharp } = await import('sharp')
-    // 4:4:4: senza, i bordi delle scritte rosse sbavano
-    const jpg = await sharp(Buffer.from(await png.clone().arrayBuffer()))
-      .jpeg({ quality: 90, chromaSubsampling: '4:4:4', mozjpeg: true })
-      .toBuffer()
-    return new Response(new Uint8Array(jpg), {
-      headers: { 'content-type': 'image/jpeg', 'cache-control': 'public, immutable, no-transform, max-age=31536000' },
-    })
-  } catch {
-    return png
+    const { data, width, height } = PNG.sync.read(originale)
+    const jpg = jpeg.encode({ data, width, height }, 90).data
+    return new Response(new Uint8Array(jpg), { headers: { 'content-type': 'image/jpeg', 'cache-control': memoria } })
+  } catch (e) {
+    console.error('anteprima: conversione in JPEG non riuscita', e)
+    return new Response(new Uint8Array(originale), { headers: { 'content-type': 'image/png', 'cache-control': 'public, max-age=3600' } })
   }
 }

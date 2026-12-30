@@ -13,7 +13,7 @@ import { playerFullName } from '@/lib/utils'
  * VERSIONE va aumentata a ogni modifica della grafica: le immagini restano in
  * cache un anno e i social le riscaricano solo se l'indirizzo cambia.
  */
-const VERSIONE = '2'
+const VERSIONE = '3'
 
 export const ANTEPRIMA = { width: 1200, height: 630 }
 /** Riquadro della foto dentro l'anteprima. */
@@ -46,6 +46,28 @@ export async function leggiFoto(percorso: string): Promise<Buffer | null> {
   }
 }
 
+/**
+ * Larghezza e altezza lette dall'intestazione del file. Niente sharp: sul
+ * server non si carica (processore senza le istruzioni che richiede).
+ */
+function misure(b: Buffer): { width: number; height: number } | null {
+  if (b.length > 24 && b.readUInt32BE(0) === 0x89504e47) {
+    return { width: b.readUInt32BE(16), height: b.readUInt32BE(20) }
+  }
+  if (b.length < 4 || b.readUInt16BE(0) !== 0xffd8) return null
+  for (let i = 2; i + 9 < b.length;) {
+    if (b[i] !== 0xff) return null
+    const segno = b[i + 1]
+    if (segno === 0xff) { i++; continue } // byte di riempimento
+    // SOF0–SOF15, esclusi DHT (C4), JPG (C8) e DAC (CC)
+    if (segno >= 0xc0 && segno <= 0xcf && ![0xc4, 0xc8, 0xcc].includes(segno)) {
+      return { width: b.readUInt16BE(i + 7), height: b.readUInt16BE(i + 5) }
+    }
+    i += 2 + b.readUInt16BE(i + 2)
+  }
+  return null
+}
+
 const esiti = new Map<string, Promise<boolean>>()
 /** La foto riempie il riquadro senza sgranarsi? (risposta tenuta in memoria) */
 function abbastanzaGrande(percorso: string): Promise<boolean> {
@@ -54,10 +76,9 @@ function abbastanzaGrande(percorso: string): Promise<boolean> {
     esito = (async () => {
       const dati = await leggiFoto(percorso)
       if (!dati) return false
-      const { default: sharp } = await import('sharp')
-      const { width = 0, height = 0 } = await sharp(dati).metadata()
-      if (!width || !height) return false
-      return Math.max(RIQUADRO_FOTO.w / width, RIQUADRO_FOTO.h / height)
+      const m = misure(dati)
+      if (!m?.width || !m.height) return false
+      return Math.max(RIQUADRO_FOTO.w / m.width, RIQUADRO_FOTO.h / m.height)
         <= (percorso.startsWith('/foto-epoca/') ? INGRANDIMENTO_MASSIMO_EPOCA : INGRANDIMENTO_MASSIMO)
     })().catch(() => false)
     esiti.set(percorso, esito)
