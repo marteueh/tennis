@@ -6,6 +6,7 @@ import { schedaGiocatore } from '@/lib/jsonld'
 import Image from 'next/image'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
+import { anteprimaGiocatore } from '@/lib/anteprima'
 import { ScoreCard } from '@/components/ScoreCard'
 import { SectionDivider } from '@/components/SectionDivider'
 import { CulturalImpactSection } from '@/components/CulturalImpactCard'
@@ -86,11 +87,7 @@ export async function generateMetadata({
   if (!data) return {}
   const { player } = data
   const name = playerFullName(player)
-  const ogParams = new URLSearchParams({
-    type:   'player',
-    player: name,
-    sub:    `${player.grand_slams} Grandi Slam · ${player.active_from ?? '?'}–${player.active_to ?? '?'}`,
-  })
+  const immagine = await anteprimaGiocatore(player)
 
   return {
     title: `${name} — statistiche di carriera ${player.active_from ?? ''}–${player.active_to ?? ''}`,
@@ -98,11 +95,11 @@ export async function generateMetadata({
     description: descrizioneGiocatore(player, name),
     openGraph: {
       title: name,
-      images: [{ url: `/api/og?${ogParams}`, width: 1200, height: 630, alt: name }],
+      images: [immagine],
     },
     twitter: {
       card: 'summary_large_image',
-      images: [`/api/og?${ogParams}`],
+      images: [immagine],
     },
   }
 }

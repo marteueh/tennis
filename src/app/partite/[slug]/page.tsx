@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
+import { anteprimaPartita } from '@/lib/anteprima'
 import { NewsletterBox } from '@/components/NewsletterBox'
 import { Condividi } from '@/components/Condividi'
 import { MatchVideo } from '@/components/MatchVideo'
@@ -88,15 +89,7 @@ export async function generateMetadata({
   const tourn  = match.tournament?.name ?? ''
   const title  = `${winner} b. ${loser} ${match.score} | ${ROUND_LABELS[match.round] ?? match.round} ${tourn} ${match.year}`
 
-  const ogParams = new URLSearchParams({
-    type:   'match',
-    winner,
-    loser,
-    score:  match.score ?? '',
-    tourn,
-    year:   String(match.year),
-    round:  ROUND_LABELS[match.round] ?? match.round,
-  })
+  const immagine = await anteprimaPartita(match, title)
 
   return {
     title,
@@ -105,11 +98,11 @@ export async function generateMetadata({
     openGraph: {
       title,
       type: 'article',
-      images: [{ url: `/api/og?${ogParams}`, width: 1200, height: 630, alt: title }],
+      images: [immagine],
     },
     twitter: {
       card: 'summary_large_image',
-      images: [`/api/og?${ogParams}`],
+      images: [immagine],
     },
   }
 }

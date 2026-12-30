@@ -1,6 +1,6 @@
 ﻿# Calendario social — Stopvolley
 
-Generato il 2026-12-29 da `database/genera_calendario_social.mjs`.
+Generato il 2026-12-30 da `database/genera_calendario_social.mjs`.
 Ogni didascalia usa solo dati presenti in archivio. Dove serve una rifinitura umana è segnalato.
 
 ## Settimana 1 — dal 2026-12-21 · Australian Open
@@ -2201,7 +2201,7 @@ Foto: Mats Wilander · Autore sconosciuto / Wikimedia Commons (Public domain).
 
 ### 2027-05-25 · martedì 19:30 · Il numero
 
-**Card**: `/api/social?t=stat&f=4x5&k=IL+NUMERO&n=n.152&h=il+numero+3.+In+tre+set.&s=Eric+Winogradsky+%E2%80%94+Roland+Garros+1987%2C+secondo+turno&m=Edberg+aveva+appena+vinto+due+Australian+Open.+Lo+batte+il+numero+152+del+mondo.&foto=%2Fplayers%2Feric-winogradsky.jpg&cred=Eric+Winogradsky+%C2%B7+Mamiejeanjean+%2F+Wikimedia+Commons+%28CC+BY-SA+3.0%29` (4x5)
+**Card**: `/api/social?t=stat&f=4x5&k=IL+NUMERO&n=n.152&h=il+numero+3.+In+tre+set.&s=Eric+Winogradsky+%E2%80%94+Roland+Garros+1987%2C+secondo+turno&m=Edberg+aveva+appena+vinto+due+Australian+Open.+Lo+batte+il+numero+152+del+mondo.&foto=%2Fplayers%2Fstefan-edberg.jpg&cred=Stefan+Edberg+%C2%B7+Robin+Fritzson+%2F+Wikimedia+Commons+%28CC+BY+3.0%29` (4x5)
 
 ```
 Stefan Edberg, numero 3 del mondo, ha appena vinto due Australian Open.
@@ -2215,7 +2215,7 @@ Scrivetelo nei commenti 👇
 
 Tutti i numeri della partita: link nel profilo, stopvolley.it
 
-Foto: Eric Winogradsky · Mamiejeanjean / Wikimedia Commons (CC BY-SA 3.0).
+Foto: Stefan Edberg · Robin Fritzson / Wikimedia Commons (CC BY 3.0).
 
 #Stopvolley #tennis #TennisVintage #TennisHistory #ArchivioTennis #Tennis80s #RolandGarros #TennisStats #GrandSlam
 
@@ -2236,7 +2236,7 @@ Scrivetelo nei commenti 👇
 
 ▶ Tutti i numeri della partita: https://stopvolley.it/partite/eric-winogradsky-vs-stefan-edberg-roland-garros-1987-r64?utm_source=facebook&utm_medium=social&utm_campaign=2027-05-25
 
-Foto: Eric Winogradsky · Mamiejeanjean / Wikimedia Commons (CC BY-SA 3.0).
+Foto: Stefan Edberg · Robin Fritzson / Wikimedia Commons (CC BY 3.0).
 
 #Stopvolley #tennis #TennisVintage #Tennis80s
 

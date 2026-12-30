@@ -3,11 +3,16 @@ import { JsonLd } from '@/components/JsonLd'
 import { schedaEdizione } from '@/lib/jsonld'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
+import { cache } from 'react'
+import { anteprimaEdizione } from '@/lib/anteprima'
 import { ScoreCard } from '@/components/ScoreCard'
 import { CulturalImpactSection } from '@/components/CulturalImpactCard'
 import { getTournamentBySlug, getMatchesByTournament, getCulturalImpactsForTournamentYear, getTournamentYears } from '@/lib/supabase'
 import type { Tournament, Match, CulturalImpact } from '@/lib/types'
 import { ROUND_LABELS } from '@/lib/types'
+
+// Metadati e pagina leggono le stesse partite: una sola interrogazione per visita
+const partiteEdizione = cache((slug: string, anno: number) => getMatchesByTournament(slug, anno))
 
 const ROUND_ORDER = ['F', 'SF', 'QF', 'R16', 'R32', 'R64', 'R128']
 
@@ -24,10 +29,14 @@ export async function generateMetadata({
   const { slug, anno } = await params
   const t = await getTournamentBySlug(slug).catch(() => null)
   const name = t?.name_it ?? t?.name ?? slug
+  const partite = t && /^\d{4}$/.test(anno) ? await partiteEdizione(slug, Number(anno)).catch(() => []) : []
+  const immagine = await anteprimaEdizione(`${name} ${anno}`, partite.find((m) => m.round === 'F')?.winner)
   return {
     title: `${name} ${anno} — Tabellone completo`,
     alternates: { canonical: `/tornei/${slug}/${anno}` },
     description: `${name} ${anno}: il tabellone completo dal primo turno alla finale, con risultati, statistiche e video.`,
+    openGraph: { siteName: 'Stopvolley', locale: 'it_IT', type: 'website', images: [immagine] },
+    twitter: { card: 'summary_large_image', images: [immagine] },
   }
 }
 
@@ -49,7 +58,7 @@ export default async function TorneoAnnoPage({
   try {
     tournament = await getTournamentBySlug(slug)
     if (tournament) {
-      matches = await getMatchesByTournament(slug, year)
+      matches = await partiteEdizione(slug, year)
       years = await getTournamentYears(slug)
     }
   } catch {

@@ -8,6 +8,7 @@ import { AuthProvider } from '@/components/AuthProvider'
 import { Analytics } from '@/components/Analytics'
 import { CookieBanner } from '@/components/CookieBanner'
 import { SITE_URL, indicizzabile } from '@/lib/site'
+import { ANTEPRIMA_SITO } from '@/lib/anteprima'
 
 const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID ?? ''
 
@@ -57,9 +58,11 @@ export const metadata: Metadata = {
     siteName: 'Stopvolley',
     locale: 'it_IT',
     type: 'website',
+    images: [ANTEPRIMA_SITO],
   },
   twitter: {
     card: 'summary_large_image',
+    images: [ANTEPRIMA_SITO],
   },
   robots: {
     index: indicizzabile,

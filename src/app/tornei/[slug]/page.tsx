@@ -3,6 +3,7 @@ import { JsonLd } from '@/components/JsonLd'
 import { schedaTorneo } from '@/lib/jsonld'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
+import { anteprimaTorneo } from '@/lib/anteprima'
 import { getTournamentBySlug, getTournamentYears, getCulturalImpactsForTournament } from '@/lib/supabase'
 import type { Tournament, CulturalImpact } from '@/lib/types'
 import { SURFACE_LABELS } from '@/lib/types'
@@ -100,22 +101,18 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!data) return {}
   const { tournament } = data
   const name = tournament.name_it ?? tournament.name
-  const ogParams = new URLSearchParams({
-    type: 'default',
-    winner: name,
-    sub: `${tournament.category} · ${tournament.city}`,
-  })
+  const immagine = await anteprimaTorneo(tournament.slug, name, 'Tutte le edizioni 1980–2002')
   return {
     title: `${name} — Storico 1980–2002`,
     alternates: { canonical: `/tornei/${tournament.slug}` },
     description: `${name} dal 1980 al 2002: tutte le edizioni con il tabellone completo, risultati, statistiche e video.`,
     openGraph: {
       title: name,
-      images: [{ url: `/api/og?${ogParams}`, width: 1200, height: 630, alt: name }],
+      images: [immagine],
     },
     twitter: {
       card: 'summary_large_image',
-      images: [`/api/og?${ogParams}`],
+      images: [immagine],
     },
   }
 }
